@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-28",
+ "number": 63,
+ "difficulty": "medium",
+ "final": "VAULT",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Alibi",
+   "answer": "GUARD",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "GUARDV",
+   "mutated": "GUARDV"
+  },
+  {
+   "id": 2,
+   "title": "House Edge",
+   "answer": "TUMBLER",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "TUAMBLER",
+   "mutated": "TUAMBLER"
+  },
+  {
+   "id": 3,
+   "title": "Getaway Driver",
+   "answer": "SHUFFLE",
+   "mechanism": "Tap code (audio)",
+   "transform": null,
+   "encoded": "SHUFFLEU",
+   "mutated": "SHUFFLEU"
+  },
+  {
+   "id": 4,
+   "title": "The Vault Door",
+   "answer": "PENTHOUSE",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "PLENTHOUSE",
+   "mutated": "PLENTHOUSE"
+  },
+  {
+   "id": 5,
+   "title": "Loaded Dice",
+   "answer": "CROWBAR",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "CROWBART",
+   "mutated": "CROWBART"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-11-28",
+ "number": 63,
+ "difficulty": "hard",
+ "final": "HEIST",
+ "metaType": "initials",
+ "explain": "The ciphertext is Vigenère-encrypted with the first letters of the feeder answers (in puzzle order) as the key.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Blind Spot",
+   "answer": "SHUFFLE",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "SHUFFLE",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Loaded Dice",
+   "answer": "CAMERA",
+   "mechanism": "Morse code",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "XZNVIZ",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Alibi",
+   "answer": "CHIPS",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "CHIPS",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Mark",
+   "answer": "BACCARAT",
+   "mechanism": "Braille as numbers",
+   "transform": "ROT13",
+   "encoded": "ONPPNENG",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Double Cross",
+   "answer": "VENTILATION",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "VENTILATION",
+   "mutated": null
+  }
+ ]
+}

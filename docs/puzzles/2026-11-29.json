@@ -1,0 +1,610 @@
+{
+ "date": "2026-11-29",
+ "difficulty": "hard",
+ "salt": "2026-11-29",
+ "number": 64,
+ "round": "The Bathysphere Logs",
+ "intro": "Eleven hundred metres down, the cable went slack and the radio went strange. What came back up the line was not speech. The divers have since taken to sorting the fragments by how they fit in the old brass rack beside the hatch, each sliver of static and half-heard tone laid into its own shallow groove, the way a watchmaker settles gears into a divided tray, and none of them speak of it in the morning.",
+ "echo": "Soldiers once lived for years in long ditches; the sea keeps one seven miles deep.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Sounding Line",
+   "flavor": "A sentence in disguise, and not a very good disguise.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "KZLH HZP FMTXDPX FLXXDPN KLV AMH WMGN MX VPFXPHV STH L VDAWGP KMXN VZLXR",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "3fc74a267738121b7af7d938d450db9a5bc483691f6408e877938aa720e41471",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Siphon",
+   "flavor": "No duplicates anywhere. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "ZX..Q....",
+      "....M.GZ.",
+      "I..O.G..Q",
+      ".....M.VG",
+      "...G...YZ",
+      "..Q......",
+      ".V.Q..M..",
+      "..O....G.",
+      "...V.IY.."
+     ],
+     "alphabet": "GIMOQVXYZ",
+     "marks": [
+      [
+       5,
+       4
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       2,
+       6
+      ]
+     ]
+    }
+   ],
+   "hash": "9f2cc864ccb735ef211ed495d7c133a2861dcff75494a4fdef55eef6352bb8c1",
+   "partials": {
+    "ee8658898a5568242df967a1312583f7167555f2570be66a71c5304f1136bee4": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Black Smoker",
+   "flavor": "Everything travels in pairs here, and no pair is ever a twin.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YT MC BO QY YT DU HQ TH MQ RS CQ ES YC TM NS MH ES HY TH KF TS YM PU HS BG XL OB TB GE OZ",
+     "wide": true
+    }
+   ],
+   "hash": "5cebae733d20dfa253badb8d1464b8e74c9242bae4d8058868cf69991b60e131",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "The Long Descent",
+   "flavor": "A snail wrote this.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "THELASTTHI",
+      "EFORETHELN",
+      "BSCHALLEIG",
+      "DA·····NNT",
+      "EW···REGEH",
+      "PDAEDTNEWE",
+      "YTROTAREPO"
+     ]
+    }
+   ],
+   "hash": "39ed1283a0d98cfb3f2053ed633655e2d5bfdfd1ec5cfb199135994d2463bbcd",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Lantern Hours",
+   "flavor": "The picture is worth exactly one word. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       3,
+       5,
+       1,
+       1,
+       4,
+       1,
+       1,
+       5,
+       1,
+       1,
+       1,
+       1,
+       4,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       5,
+       3
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       5,
+       1,
+       1,
+       4,
+       1,
+       5,
+       1,
+       1,
+       3,
+       1,
+       1,
+       1,
+       1,
+       4
+      ]
+     ],
+     "cols": [
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       3,
+       1
+      ],
+      [
+       0,
+       27,
+       0
+      ],
+      [
+       4,
+       26,
+       1
+      ],
+      [
+       4,
+       46,
+       0
+      ],
+      [
+       3,
+       0,
+       1
+      ],
+      [
+       3,
+       60,
+       0
+      ],
+      [
+       0,
+       60,
+       0
+      ],
+      [
+       3,
+       24,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "25bf6ab98db0066b5e7a8720f9412b2f98208a8adb5d1825c5cf76c9b19b23a4",
+   "partials": {
+    "5a5b7e5f0052924a9bcc86fbf17af4bc49f0467149ab7cac905de5184ce6f2fc": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Pressure Hull",
+   "flavor": "Everyone has a place. Everyone pays for it in their own name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Letitia",
+      "Griselda",
+      "Luciana",
+      "Tobias",
+      "Morgana",
+      "Leander",
+      "Evangeline"
+     ],
+     "clues": [
+      "Exactly 2 people sit between Letitia and Morgana.",
+      "Evangeline sits somewhere between Leander and Morgana.",
+      "Tobias sits somewhere between Leander and Morgana.",
+      "Exactly 3 people sit between Letitia and Luciana.",
+      "Griselda sits somewhere between Leander and Tobias.",
+      "Leander sits immediately to the right of Evangeline."
+     ],
+     "logic": [
+      [
+       "gap",
+       "LETITIA",
+       "MORGANA",
+       2
+      ],
+      [
+       "between",
+       "LEANDER",
+       "EVANGELINE",
+       "MORGANA"
+      ],
+      [
+       "between",
+       "LEANDER",
+       "TOBIAS",
+       "MORGANA"
+      ],
+      [
+       "gap",
+       "LETITIA",
+       "LUCIANA",
+       3
+      ],
+      [
+       "between",
+       "LEANDER",
+       "GRISELDA",
+       "TOBIAS"
+      ],
+      [
+       "right_of",
+       "LEANDER",
+       "EVANGELINE"
+      ]
+     ]
+    }
+   ],
+   "hash": "445f23576984fc4ca7b27aec41ed07d8c81f6ed256a0a55ac70ac1328c2e3722",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Bathysphere Logs",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 7,
+      "shade": 4
+     },
+     {
+      "len": 11,
+      "shade": 5
+     },
+     {
+      "len": 10,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 3
+     },
+     {
+      "len": 6,
+      "shade": 2
+     },
+     {
+      "len": 5,
+      "shade": 1
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "bc7c61b8b164fa9bdea04ad297e2fa2b3e9997c49d63e1d435fef0ad2162b304",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

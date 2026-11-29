@@ -1,0 +1,247 @@
+{
+ "date": "2026-11-29",
+ "difficulty": "easy",
+ "salt": "2026-11-29/easy",
+ "number": 64,
+ "round": "The Bathysphere Logs",
+ "intro": "Eleven hundred metres down, the cable went slack and the radio went strange. What came back up the line was not speech. In the darkened control room, the divers' handwritten log pages are pinned to the wall in neat rows, each page trimmed so its words sit flush in its own frame, no two rows the same size. The lieutenant says a good log is like a well-packed case: every entry has its place, and nothing is forced where it does not belong. The static on the speaker hums on, indifferent, as the crew waits for the sphere to surface and the last page to find its row.",
+ "echo": "Tennyson wrote that it sleeps below the thunders of the upper deep, and will rise only once.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Porthole",
+   "flavor": "Thumbs, patience, and no predictive text.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "44",
+      "999",
+      "3",
+      "777",
+      "666",
+      "8",
+      "44",
+      "33",
+      "777",
+      "6",
+      "2",
+      "555"
+     ],
+     "inline": true,
+     "variant": "keys"
+    }
+   ],
+   "hash": "59c07e37c5bcde2172a83bc5a1a424f3b3e3345fa8bb9c7dc155030aba2f22b9",
+   "partials": {},
+   "hints": [
+    "Old phone multi-tap: the digit is the key, and how many times it repeats picks the letter.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Phone multi-tap",
+   "length": 12
+  },
+  {
+   "id": 2,
+   "title": "The Long Descent",
+   "flavor": "A pub quiz where every answer is a count. Keep a tally, then keep counting.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Cards in one suit of a standard deck",
+      "Moons orbiting Earth",
+      "Holes on a full golf course",
+      "Players fielding for a baseball team",
+      "Moons orbiting Earth",
+      "Lines in a sonnet",
+      "Moons orbiting Earth"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "c6393b34b971e2c218eb8817289637b964ee6e1c3b62293a9c2e5225d628b2bb",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Number trivia",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Snow That Falls Upward",
+   "flavor": "All the right letters, all in the right words, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SHLUDO",
+      "TISH",
+      "ONTE",
+      "LFLA",
+      "ITNO",
+      "EHT",
+      "NORWG",
+      "HADNS",
+      "APLSEE",
+      "OGTEFR",
+      "ETH",
+      "WRDO",
+      "EIFHYSJLL"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "08bc27ba055dfa7fb06c851f7dad6515f87dc8c804f8ffd26a5a510bf2ebec35",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with J."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 9
+  },
+  {
+   "id": 4,
+   "title": "Siphon",
+   "flavor": "Turn the wheel until the words come back.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "ARANU CKKZ DQJP AJZO SEPD W OEJCHA SKNZ WJZ PDA SKNZ UKQ SWJP BNKI PDEO LWCA EO LHWJGPKJ",
+     "wide": true,
+     "solver": "substitution",
+     "wheel": true
+    }
+   ],
+   "hash": "3fc044fc9b34ec6172a5a7af030c4bdb7633551e2bbcab8e23de29ff6230f237",
+   "partials": {},
+   "hints": [
+    "Every letter of the sentence was shifted along the alphabet by the same amount. Find the shift; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Caesar shift",
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Hadal Zone",
+   "flavor": "Only one page of the book survived. Luckily, it was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Eleven hundred metres down, the cable went slack and the radio went strange. What came back up the line was not speech.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "8.1",
+      "2.1",
+      "11.2",
+      "13.3",
+      "8.5"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "f616eb53d76aea08d08389af1dc7355ce3730d4f26b2c64369830963aaca1676",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Book cipher",
+   "length": 5
+  },
+  {
+   "id": 6,
+   "title": "Black Smoker",
+   "flavor": "The typesetter dropped the tray. Every letter landed in the right column, at least.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "EIILT",
+      "FHRST",
+      "AEEH",
+      "AAINNY",
+      "DNOSS",
+      "GUWYY",
+      "ELOS",
+      "CEEFRU",
+      "ANOR",
+      "FHNTUW",
+      "AEHIN",
+      "DINRSV",
+      "CCEEH",
+      "AEHT",
+      "ADH"
+     ],
+     "mask": [
+      "..#...#...#....",
+      "#....#........#",
+      "....#...#....#.",
+      "......#.....#..",
+      ".#......#.....#",
+      "..#..........##"
+     ]
+    }
+   ],
+   "hash": "e3ef320d70fb8309d3632c82ca3dbed266b52c1c64264a26e3c79c174dcde455",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Drop quote",
+   "length": 10
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Bathysphere Logs",
+  "flavor": "Everything aboard the bathysphere has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 8,
+      "shade": 4
+     },
+     {
+      "len": 7,
+      "shade": 2
+     },
+     {
+      "len": 12,
+      "shade": 10
+     },
+     {
+      "len": 5,
+      "shade": 4
+     },
+     {
+      "len": 9,
+      "shade": 1
+     },
+     {
+      "len": 10,
+      "shade": 1
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "05940ae1d7d29d74ea0a638946b778887a828205a589b91091c7f6de2c13a4a6",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with K."
+  ]
+ },
+ "described": true
+}
