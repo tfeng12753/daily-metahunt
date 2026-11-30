@@ -1,0 +1,276 @@
+{
+ "date": "2026-11-30",
+ "difficulty": "easy",
+ "salt": "2026-11-30/easy",
+ "number": 65,
+ "round": "The Clockmaker's Will",
+ "intro": "The old clockmaker left his fortune to whichever apprentice could finish the last clock, though that clock has no face, no hands, and only fourteen drawers in a long wooden skirt. In the corner sits his type case, rubbed to a honey colour, with a compartment for every sort and every compartment a different width; a sort that is too tall stands out, a sort that is too short falls over, and only the right cavity holds it upright. The will tells the apprentices to sort the last clock's solutions as the clockmaker sorted his letters, by shape alone and never by meaning. When each solution stands in its own well, the wells with grey faces are the ones to gather, for they spell the name that was waiting inside the unfinished clock.",
+ "echo": "The oldest clock in the garden is useless after dark and honest all day.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Perpetual Calendar",
+   "flavor": "A signaller with no flags and no sense of time left these behind.",
+   "blocks": [
+    {
+     "type": "clocks",
+     "items": [
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       5
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       5,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "7ded76b4b15bac5e7e3a3ee937037b75c8478b79e5f511c05da07d24294a2ff8",
+   "partials": {},
+   "hints": [
+    "Each clock's two hands are the two arms of a flag-semaphore signaller (hand length doesn't matter).",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Semaphore clocks",
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "Complication",
+   "flavor": "All the right letters, all in the right words, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "IHST",
+      "PAEG",
+      "ASH",
+      "PETK",
+      "IST",
+      "SECERT",
+      "ORF",
+      "A",
+      "EVYR",
+      "OLGN",
+      "EIMT",
+      "NDA",
+      "AHTT",
+      "CETRES",
+      "SI",
+      "TSRPA"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "be2d76db62d202919ae60e9d6e13ffb17dbb032b6dcb556da42ece3d8dc58281",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Equation Of Time",
+   "flavor": "Up and down, up and down: four rows, one long sentence, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YSRUS COLTO OONWO TPZIB NEDNE LOHHW GTUAE FHSZE AABTO TTEES YUIRR ILLUT HROT",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "572c8b6a70b30e154c79674981b2a68ab7e1bcd80e404878efc3a865fe7d224a",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Fusee Chain",
+   "flavor": "Only one page of the book survived. Luckily, it was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The old clockmaker left everything to whichever apprentice could finish the last clock. It has no face, no hands, and fourteen drawers.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "13.4",
+      "11.2",
+      "22.6",
+      "2.1",
+      "18.1",
+      "16.2",
+      "5.10",
+      "8.4",
+      "3.7",
+      "8.2",
+      "7.2"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "ea8256d37e8ea3dc87e5b65008d46a489273953dabaee1d5835d6ec610033acf",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Book cipher",
+   "length": 11
+  },
+  {
+   "id": 5,
+   "title": "Remontoire",
+   "flavor": "How many? How many? How many? The answers go somewhere after that.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sides of a triangle",
+      "Moons orbiting Earth",
+      "Signs of the Western zodiac",
+      "Sides of a pentagon",
+      "Lines in a sonnet",
+      "Strings on a violin",
+      "Moons orbiting Earth",
+      "Holes on a full golf course"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "23f8f60929d73c3178eb3a8a190c396b85d3f8d9444800f1e89b27a5f9939993",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Number trivia",
+   "length": 8
+  },
+  {
+   "id": 6,
+   "title": "Escapement",
+   "flavor": "The chemist only ever shopped from the first twenty-six shelves.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "chlorine",
+      "scandium",
+      "hydrogen",
+      "argon",
+      "calcium",
+      "iron"
+     ]
+    }
+   ],
+   "hash": "e8218de6df4e7c182c542807d1316a2b3c3ec3014df43f9432ac64eec3316e66",
+   "partials": {},
+   "hints": [
+    "Each element's atomic number is a letter position (hydrogen = 1 = A).",
+    "To check you're on track: the answer begins with Q."
+   ],
+   "technique": "Atomic numbers",
+   "length": 6
+  },
+  {
+   "id": 7,
+   "title": "Jewelled Bearing",
+   "flavor": "Unjumble the kit list. You'll have one letter left over every time, and you'll want to keep those.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "BRRASO",
+      "ORNOTEMTEM",
+      "PNOGIRS",
+      "NSCODPE",
+      "EIWWHGT",
+      "IZEHANT",
+      "JLTWEE",
+      "OOTCRR",
+      "BZHLEE"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "44f454184756b592dd20f4bc4a43f325988c672411cb74e4fe87b95bc44e9b73",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Clockmaker's Will",
+  "flavor": "Everything in the workshop has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 11,
+      "shade": 4
+     },
+     {
+      "len": 8,
+      "shade": 5
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 5
+     },
+     {
+      "len": 7,
+      "shade": 2
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "3db78b832117af22cbec1d6a267aa6f9c375c3ed50f5744855e861965d902faf",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with S."
+  ]
+ },
+ "described": true
+}

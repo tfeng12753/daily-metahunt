@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-29",
+ "number": 64,
+ "difficulty": "hard",
+ "final": "TRENCH",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Sounding Line",
+   "answer": "SHARK",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "SHARK",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Siphon",
+   "answer": "BARNACLE",
+   "mechanism": "Letter sudoku",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "YZIMZXOV",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Black Smoker",
+   "answer": "ANCHOR",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "ANCHOR",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Long Descent",
+   "answer": "CHALLENGER",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "CHALLENGER",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Lantern Hours",
+   "answer": "LANTERNFISH",
+   "mechanism": "Nonogram",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "OZMGVIMURHS",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Pressure Hull",
+   "answer": "LOBSTER",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "LOBSTER",
+   "mutated": null
+  }
+ ]
+}

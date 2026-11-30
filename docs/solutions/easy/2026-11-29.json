@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-29",
+ "number": 64,
+ "difficulty": "easy",
+ "final": "KRAKEN",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Porthole",
+   "answer": "HYDROTHERMAL",
+   "mechanism": "Phone multi-tap",
+   "transform": null,
+   "encoded": "HYDROTHERMAL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "The Long Descent",
+   "answer": "MARIANA",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "MARIANA",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Snow That Falls Upward",
+   "answer": "JELLYFISH",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "JELLYFISH",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Siphon",
+   "answer": "PLANKTON",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "PLANKTON",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Hadal Zone",
+   "answer": "SHARK",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "SHARK",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Black Smoker",
+   "answer": "ANGLERFISH",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "ANGLERFISH",
+   "mutated": null
+  }
+ ]
+}

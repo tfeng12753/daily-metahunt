@@ -1,0 +1,260 @@
+{
+ "date": "2026-11-30",
+ "difficulty": "hard",
+ "salt": "2026-11-30",
+ "number": 65,
+ "round": "The Clockmaker's Will",
+ "intro": "The old clockmaker left everything to whichever apprentice could finish the last clock. It has no face, no hands, and fourteen drawers. The workshop keeps its own rituals: the apprentices oil the arbours before breakfast, wipe the pallets with chamois, and leave the benches as clean as a chapel. In the corner, the will lies beside a leather register where each apprentice has cut one private monogram, the same mark he stamps on the back of every movement he repairs. The master never explained what the register is for, only that the clock's hidden spring will stir once every mark has been gathered into the same hand.",
+ "echo": "The Athenians limited speeches in court with a jar of dripping water.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Beat Error",
+   "flavor": "Dressed overall, and saying far more than hello.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "J",
+      "E",
+      "W",
+      "E",
+      "L"
+     ]
+    }
+   ],
+   "hash": "5486b0b9421cb8acaa8cefd654bc7e765733b4df98d5067caaf2ca86cf802814",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Complication",
+   "flavor": "A familiar grid, an unfamiliar alphabet. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "G.N.D...V",
+      "VL.......",
+      ".D.U.L...",
+      "..U..N..G",
+      "......M..",
+      "D...X..N.",
+      "..IV....D",
+      "....NU.G.",
+      ".X.D...L."
+     ],
+     "alphabet": "DGILMNUVX",
+     "marks": [
+      [
+       6,
+       6
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "a0e52a28a87c05424d787f3d3c0f73ee15dae241808e7782e4291eba8c60d2ec",
+   "partials": {
+    "3c78753b3d3ea3a5211c7063aeeb52fec2f32c336872a173190a4e8fd158ae93": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Escapement",
+   "flavor": "One table, one arrangement that offends nobody, and a toll that rises seat by seat.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Hector",
+      "Jocasta",
+      "Abigail",
+      "Winifred",
+      "Agatha",
+      "Ariadne"
+     ],
+     "clues": [
+      "Agatha sits somewhere between Ariadne and Jocasta.",
+      "Exactly 3 people sit between Agatha and Winifred.",
+      "Ariadne sits somewhere between Abigail and Hector.",
+      "Ariadne sits somewhere between Abigail and Winifred.",
+      "Abigail sits somewhere to the left of Agatha."
+     ],
+     "logic": [
+      [
+       "between",
+       "ARIADNE",
+       "AGATHA",
+       "JOCASTA"
+      ],
+      [
+       "gap",
+       "AGATHA",
+       "WINIFRED",
+       3
+      ],
+      [
+       "between",
+       "ABIGAIL",
+       "ARIADNE",
+       "HECTOR"
+      ],
+      [
+       "between",
+       "ABIGAIL",
+       "ARIADNE",
+       "WINIFRED"
+      ],
+      [
+       "left_of",
+       "ABIGAIL",
+       "AGATHA"
+      ]
+     ]
+    }
+   ],
+   "hash": "f45e68c3c244036e5dd3574874e337a87a72f249d237768fd9f384810823d3a0",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Fusee Chain",
+   "flavor": "Take stock of everything you recognise.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the workshop."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "BEZELSD",
+      "TRCROWN",
+      "KOLLEBO",
+      "CTDNAHC",
+      "OOGEARE",
+      "TROBRAS",
+      "RAPLAID"
+     ],
+     "plain": true,
+     "words": [
+      "ARBOR",
+      "BELL",
+      "BEZEL",
+      "CROWN",
+      "DIAL",
+      "GEAR",
+      "HAND",
+      "ROTOR",
+      "SECOND",
+      "TOCK"
+     ]
+    }
+   ],
+   "hash": "2af0eeda19407bd9f00b90debf6eb668f03ff0a0acd7cd12dbf66d3b8794608b",
+   "partials": {},
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: ARBOR, BELL, BEZEL, CROWN, DIAL, GEAR, HAND, ROTOR, SECOND, TOCK."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Moonphase",
+   "flavor": "Matter, counted, and then spelled.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      6,
+      118
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "47ac891014e1e606ed8e6737315c7ba854e9c35559f0f5f7a310956ba125339d",
+   "partials": {},
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Grande Sonnerie",
+   "flavor": "Walk the fence; don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "IYUAR ATISN ECTEY UAELE DFUDH ASEWI HSIKF OCNED HSETN EHNOH VARAY ONTEN WRHCI TC",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "6a8510d29a0d6cc574d36043d7c16be986ed5b3343c62949ef8ca8c7dc177538",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Clockmaker's Will",
+  "flavor": "The last lock takes every signature at once.",
+  "blocks": [
+   {
+    "type": "mono",
+    "text": "LXAHURMDW",
+    "big": true
+   }
+  ],
+  "length": 9,
+  "hash": "122685f960379031952c921ae47268a4bb13c6888234303a2489d08b7d6e55c4",
+  "hints": [
+   "Blaise de Vigenère needed a key to open this. Has every answer signed its work?"
+  ]
+ },
+ "described": true
+}

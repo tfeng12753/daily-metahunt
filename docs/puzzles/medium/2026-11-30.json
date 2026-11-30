@@ -1,0 +1,250 @@
+{
+ "date": "2026-11-30",
+ "difficulty": "medium",
+ "salt": "2026-11-30/medium",
+ "number": 65,
+ "round": "The Clockmaker's Will",
+ "intro": "The old clockmaker left everything to whichever apprentice could finish the last clock, and the workshop has been holding its breath ever since. It has no face, no hands, and fourteen drawers, the deepest of them still smelling of oil and cedar. The only record kept in all that time is the foreman's ledger, bound in cracked calf and laid open by the bench; every line runs in two columns, and the ink in the right-hand one has faded faster than the left. Apprentices come and go with their screwdrivers, but nobody touches that book, and the oldest among them only says that the maker used to count things twice. The unfinished clock stays covered with a sheet that has never been washed, as if waiting for the last entry to be made.",
+ "echo": "Breguet put the whole escapement in a spinning cage, to cheat gravity.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Perpetual Calendar",
+   "flavor": "A voicemail with no voice.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "dtmf",
+     "groups": [
+      "22",
+      "33",
+      "9999",
+      "33",
+      "555"
+     ]
+    }
+   ],
+   "hash": "ab012d762208f32cdda573fae3fa9a308da54ef247fadee108cc16e3a0803d94",
+   "partials": {},
+   "hints": [
+    "Two frequencies at once is the sound of a phone key being pressed. What letters did those keys carry?",
+    "Old phone keypads: find each key, then press it the number of times shown to move along its letters."
+   ],
+   "length": 5
+  },
+  {
+   "id": 2,
+   "title": "Remontoire",
+   "flavor": "Only one page survived. It was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The old clockmaker left everything to whichever apprentice could finish the last clock. It has no face, no hands, and fourteen drawers.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "8.1",
+      "5.9",
+      "9.1",
+      "5.7",
+      "2.1",
+      "8.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "22d55d04c956d4bb9efaa858bbd3768d88cd9fde61bf95babdec24ace50cb1c3",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?",
+    "The first number finds a word on the page; the second finds a letter in it."
+   ],
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Grande Sonnerie",
+   "flavor": "Two forward, one across.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "PKVTCWYQ",
+      "EDTVKWCL",
+      "ZTRQITCY",
+      "MTESQTPL",
+      "LLKLDUXH",
+      "MTEMIECG",
+      "QIACDBXO",
+      "SEJKPDUQ"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from h2: Nf1 Ne3 Nc2 Nd4."
+    }
+   ],
+   "hash": "69bc1c7edf4492f442c2ac5e048a3d381582528527b744a5d0ae82f59702ca7f",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 4
+  },
+  {
+   "id": 4,
+   "title": "Moonphase",
+   "flavor": "Every flag on this line means something on its own. Together they mean one more thing.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "H",
+      "O",
+      "U",
+      "R"
+     ]
+    }
+   ],
+   "hash": "563b84f12a31a814791ea78c4d166ec5e6cbab487f2ad9449817a508a9223925",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?",
+    "International maritime signal flags: one letter each, left to right."
+   ],
+   "length": 4
+  },
+  {
+   "id": 5,
+   "title": "Power Reserve",
+   "flavor": "Components from a dead board, stripes and all.",
+   "blocks": [
+    {
+     "type": "resistors",
+     "items": [
+      [
+       "brown",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "blue",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "grey",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "yellow",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "violet",
+       "black",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "hash": "89db295808c6dbb7f2a904dd5b5889b2bef04ea8f0f2da997db6425acf0484e8",
+   "partials": {},
+   "hints": [
+    "Engineers read stripes like these as numbers. What number does each part give, and what is a number up to 26?",
+    "Resistor colour code: the first two bands are two digits; that number is a letter position."
+   ],
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Minute Repeater",
+   "flavor": "None of these clocks is broken. None of them tells the time. Unlucky for some: the letters were all nudged by the same unlucky amount.",
+   "blocks": [
+    {
+     "type": "clocks",
+     "items": [
+      [
+       7,
+       4
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       4,
+       3
+      ]
+     ]
+    }
+   ],
+   "hash": "f527d02dab14cff80bf3f2402af642b209b18551ac73339dd511bd6ced325376",
+   "partials": {
+    "02727dc771e24460c9905c82568d429bc59a375ba630ed142033e497c858d737": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that. And if what you get still isn't a word, reread the flavour text.",
+    "Flag semaphore: the two hands are the two arms, and each pair of angles is a letter. Then one more layer: Shift every letter 13 places (A↔N)."
+   ],
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Clockmaker's Will",
+  "flavor": "Someone underlined a few verses.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 6 v. 6",
+     "Ch. 2 v. 5",
+     "Ch. 4 v. 3",
+     "Ch. 2 v. 6",
+     "Ch. 1 v. 1",
+     "Ch. 5 v. 4",
+     "Ch. 3 v. 4",
+     "Ch. 3 v. 4",
+     "Ch. 2 v. 5",
+     "Ch. 2 v. 2"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 10,
+  "hash": "b039f187f229312a1f403bc3517ac3cdb2294756954826f27e5966249068c70d",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}
