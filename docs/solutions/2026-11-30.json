@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-30",
+ "number": 65,
+ "difficulty": "hard",
+ "final": "CLEPSYDRA",
+ "metaType": "initials",
+ "explain": "The ciphertext is Vigenère-encrypted with the first letters of the feeder answers (in puzzle order) as the key.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Beat Error",
+   "answer": "JEWEL",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "JEWEL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Complication",
+   "answer": "METRONOME",
+   "mechanism": "Letter sudoku",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "NVGILMLNV",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Escapement",
+   "answer": "WEIGHT",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "WEIGHT",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Fusee Chain",
+   "answer": "STRAP",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "STRAP",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Moonphase",
+   "answer": "COG",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "COG",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Grande Sonnerie",
+   "answer": "TICK",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "TICK",
+   "mutated": null
+  }
+ ]
+}

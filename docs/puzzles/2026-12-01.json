@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-01",
+ "difficulty": "hard",
+ "salt": "2026-12-01",
+ "number": 66,
+ "round": "Mission Control, Night Shift",
+ "intro": "The probe was declared lost in 1994. Last night, it phoned home, and it had clearly been practising. In Mission Control, the night shift wears headphones, sips bad coffee, and stares at boards that have not needed staring at in thirty years; when the first trace came through, the flight controller on comms did not shout, but slid the printout into the rack beneath the main screen, the one with slots of every size, each cut to hold exactly the sheet it was meant to hold.",
+ "echo": "It comes back every seventy-six years, and last time hardly anybody looked up.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Apogee",
+   "flavor": "A familiar grid, an unfamiliar alphabet. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "I....UM..",
+      "VM..Z....",
+      "....L..XU",
+      "G.LV.....",
+      "..Z.XG.V.",
+      "...L.Z...",
+      "......P.G",
+      "P......ZL",
+      ".X..P...."
+     ],
+     "alphabet": "GILMPUVXZ",
+     "marks": [
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       6
+      ]
+     ]
+    }
+   ],
+   "hash": "c2f95cc125d230dfab4ada41f8f89168d797a7e28af3920bee57dcfeefc2c09b",
+   "partials": {
+    "6ec14e4a2d565e13ff0015a00cef0a4a2bb6f3cee7439b621d7fa4379c3bddbd": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Re-entry",
+   "flavor": "Confetti, alphabetised.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ALL",
+      "DSP",
+      "ER",
+      "ETT",
+      "EWR",
+      "HAN",
+      "HEW",
+      "INT",
+      "LEA",
+      "ONG",
+      "ORD",
+      "ORG",
+      "OTH",
+      "SEF",
+      "SHO",
+      "SNO",
+      "TEF",
+      "THI",
+      "THR",
+      "ULD",
+      "UST"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (6 4 4 4 4 3 5 5 6 6 3 4 8)"
+    }
+   ],
+   "hash": "39b72962c52446f0203bd13c98a9c605cc7c9f85cf169ae4ea9bf2b35ffa525b",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Hohmann Transfer",
+   "flavor": "The labels matter more than the colours.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#535041",
+      "#434553",
+      "#554954"
+     ]
+    }
+   ],
+   "hash": "328d77bd93666e4a05c24441504838511f474f939ae7c4344f3b4eb04be8e772",
+   "partials": {},
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Telemetry",
+   "flavor": "Everyone has a place. Everyone pays for it in their own name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Margaret",
+      "Magnus",
+      "Mordecai",
+      "Dorothy",
+      "Gerald",
+      "Letitia",
+      "Malcolm"
+     ],
+     "clues": [
+      "Dorothy and Magnus are not neighbours.",
+      "Mordecai has an end seat.",
+      "Malcolm sits somewhere between Magnus and Mordecai.",
+      "Magnus and Margaret sit side by side.",
+      "Malcolm sits somewhere between Gerald and Margaret.",
+      "Magnus sits somewhere between Dorothy and Mordecai.",
+      "Gerald sits somewhere between Dorothy and Letitia.",
+      "Letitia sits somewhere to the left of Gerald."
+     ],
+     "logic": [
+      [
+       "apart",
+       "DOROTHY",
+       "MAGNUS"
+      ],
+      [
+       "end",
+       "MORDECAI"
+      ],
+      [
+       "between",
+       "MAGNUS",
+       "MALCOLM",
+       "MORDECAI"
+      ],
+      [
+       "beside",
+       "MAGNUS",
+       "MARGARET"
+      ],
+      [
+       "between",
+       "GERALD",
+       "MALCOLM",
+       "MARGARET"
+      ],
+      [
+       "between",
+       "DOROTHY",
+       "MAGNUS",
+       "MORDECAI"
+      ],
+      [
+       "between",
+       "DOROTHY",
+       "GERALD",
+       "LETITIA"
+      ],
+      [
+       "left_of",
+       "LETITIA",
+       "GERALD"
+      ]
+     ]
+    }
+   ],
+   "hash": "76f5f665a2c72999be6c2160e0fb299612c64dad182c67017c7fbe0c16339505",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Station Keeping",
+   "flavor": "Only one page survived. It was the only page anyone needed. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The probe was declared lost in 1994. Last night, it phoned home, and it had clearly been practising.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "18.9",
+      "2.3",
+      "18.8",
+      "14.2",
+      "18.3",
+      "16.6",
+      "8.1",
+      "17.2",
+      "5.4",
+      "5.3",
+      "9.1",
+      "2.3",
+      "4.3"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "40ed1b3339046cb66c76527852a2c406a2837f9414629ffb7b4cb88963d85286",
+   "partials": {
+    "10d5473d34edc9b1a8b1c030f9fc7035dc5e0e095b32814fe3681f792540df8b": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Mission Control, Night Shift",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 2
+     },
+     {
+      "len": 13,
+      "shade": 11
+     },
+     {
+      "len": 7,
+      "shade": 0
+     },
+     {
+      "len": 8,
+      "shade": 6
+     },
+     {
+      "len": 9,
+      "shade": 8
+     }
+    ]
+   }
+  ],
+  "length": 5,
+  "hash": "06f3e5ba55464cc74d6e1b5dc1d9de0a16e2716c190c6e21947d5f8555c287f3",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-30",
+ "number": 65,
+ "difficulty": "medium",
+ "final": "TOURBILLON",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Perpetual Calendar",
+   "answer": "BEZEL",
+   "mechanism": "DTMF multi-tap (audio)",
+   "transform": null,
+   "encoded": "BEZEL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Remontoire",
+   "answer": "ANCHOR",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "ANCHOR",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Grande Sonnerie",
+   "answer": "DIAL",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "DIAL",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Moonphase",
+   "answer": "HOUR",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "HOUR",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Power Reserve",
+   "answer": "SPRING",
+   "mechanism": "Resistor colour bands",
+   "transform": null,
+   "encoded": "SPRING",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Minute Repeater",
+   "answer": "PALLET",
+   "mechanism": "Semaphore clocks",
+   "transform": "ROT13",
+   "encoded": "CNYYRG",
+   "mutated": null
+  }
+ ]
+}

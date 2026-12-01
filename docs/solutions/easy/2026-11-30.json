@@ -1,0 +1,73 @@
+{
+ "date": "2026-11-30",
+ "number": 65,
+ "difficulty": "easy",
+ "final": "SUNDIAL",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Perpetual Calendar",
+   "answer": "TICK",
+   "mechanism": "Semaphore clocks",
+   "transform": null,
+   "encoded": "TICK",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Complication",
+   "answer": "STRAP",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "STRAP",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Equation Of Time",
+   "answer": "BALANCE",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "BALANCE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Fusee Chain",
+   "answer": "CHRONOGRAPH",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "CHRONOGRAPH",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Remontoire",
+   "answer": "CALENDAR",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "CALENDAR",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Escapement",
+   "answer": "QUARTZ",
+   "mechanism": "Atomic numbers",
+   "transform": null,
+   "encoded": "QUARTZ",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Jewelled Bearing",
+   "answer": "STOPWATCH",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "STOPWATCH",
+   "mutated": null
+  }
+ ]
+}

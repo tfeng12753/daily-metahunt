@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-01",
+ "difficulty": "medium",
+ "salt": "2026-12-01/medium",
+ "number": 66,
+ "round": "Mission Control, Night Shift",
+ "intro": "Thirty years ago the mission log wrote the probe off as lost, and the flight controllers kept a drawer anyway: a walnut pigeonhole board in the back of the room, one shallow cut for every clearance form the night shift has ever signed. Last night, just after the graveyard coffee went cold, the console began to beep with a signal nobody had filed since 1994, and the probe phoned home as if it had been practising its arrival in somebody else's dream. The duty officer did not shout; she only laid the printout down and stared at the drawer, where each compartment is cut to fit one thing and no thing fits another. The hum of the trackers filled the silence, and the chalk on the eraser tray tasted of old rain.",
+ "echo": "The first one was so regular that its discoverers labelled it LGM, for little green men.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Slingshot",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "I...C.N..",
+      ".A..T..C.",
+      "...E.OT..",
+      ".N.T..A..",
+      ".O..AL...",
+      "LC.......",
+      ".....E.NA",
+      ".....S...",
+      ".LC...SE."
+     ],
+     "alphabet": "ACEILNOST",
+     "marks": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       8,
+       3
+      ]
+     ]
+    }
+   ],
+   "hash": "815c5f1242f0b5bd5f60b2b822568cf241fbe6bdcf39d03600f3ff135755c035",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 13
+  },
+  {
+   "id": 2,
+   "title": "Apogee",
+   "flavor": "Confetti, alphabetised.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ADY",
+      "ANR",
+      "CAP",
+      "E",
+      "EAD",
+      "ERW",
+      "FOU",
+      "HEA",
+      "HIC",
+      "HIS",
+      "IFY",
+      "LRE",
+      "NCE",
+      "NDT",
+      "NSW",
+      "NTE",
+      "NYO",
+      "OUC",
+      "SSE",
+      "SUL",
+      "THE",
+      "THI",
+      "UHA",
+      "VEA"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (2 3 3 4 4 8 4 3 4 7 5 3 6 5 2 7)"
+    }
+   ],
+   "hash": "829290f7eff7079bd4a725860a1988144d5f29583196abd8200beeb6368e2201",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Re-entry",
+   "flavor": "What the teletype said, before anyone could read it.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "cb818b09821c84287d3dacc8cc7f7f3fd3a7ce565fd76a092eac100d521b9919",
+   "partials": {},
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for?",
+    "Seven-bit ASCII: a hole is 1, the leftmost hole is the highest bit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Countdown",
+   "flavor": "Listen to the rhythm, not the picture.",
+   "blocks": [
+    {
+     "type": "glyphs",
+     "groups": [
+      "✦",
+      "☄",
+      "☄✦☄☄",
+      "☄",
+      "☄☄☄",
+      "✦☄✦☄",
+      "✦✦✦",
+      "☄✦✦☄",
+      "☄"
+     ],
+     "legend": [
+      "☄",
+      "✦"
+     ]
+    }
+   ],
+   "hash": "4345234ab8c8b52b73bc6c847fc0d6e701e6d0dc3b2db24ac51f09a3e3fdd904",
+   "partials": {},
+   "hints": [
+    "Only two kinds of mark, in groups of one to four. Which old alphabet is built from exactly that?",
+    "Morse code: one mark is a dot, the other a dash. Try it both ways round."
+   ],
+   "length": 9
+  },
+  {
+   "id": 5,
+   "title": "Houston",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "✿♥♫ ●◆▲✿ ✿♥△■♦ ✿♥♫ ☁▽♫☀◆✿☁☀ ✿⚑▽♫♣ ✚♫♪☁☀♫ ✿♥♫ ●△■♫ ○♫■✿ ♣♫◆♣ ○◆▲ □◆☀▲",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "98a2f098228272af73efd4e9a5f104a7a667c64341bd058aa22468091b356fd9",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 4
+  },
+  {
+   "id": 6,
+   "title": "Telemetry",
+   "flavor": "One horseman, and a field full of noise.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "MIJOEZTG",
+      "LERAEBAR",
+      "XUOLZVLJ",
+      "GZEBPCWO",
+      "OIAHYWRJ",
+      "UMNKPWKL",
+      "LZQMFWVZ",
+      "KOSUKYNC"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from f6: Nd7 Ne5 Nc6 Na5 Nb7 Nc5."
+    }
+   ],
+   "hash": "afb70be0093b939f44a909396e9607b0211e6da02faad4f2070fe794a24546e9",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Mission Control, Night Shift",
+  "flavor": "Everything at mission control has a place.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 7,
+      "shade": 4
+     },
+     {
+      "len": 9,
+      "shade": 2
+     },
+     {
+      "len": 13,
+      "shade": 3
+     },
+     {
+      "len": 8,
+      "shade": 0
+     },
+     {
+      "len": 4,
+      "shade": 2
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "23a0258842cbdd8125f887aaeca459bf8fc926ad72e877f27a627541a2ee2877",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}

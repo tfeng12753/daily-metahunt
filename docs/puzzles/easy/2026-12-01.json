@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-01",
+ "difficulty": "easy",
+ "salt": "2026-12-01/easy",
+ "number": 66,
+ "round": "Mission Control, Night Shift",
+ "intro": "The probe was declared lost in 1994. Last night it phoned home, and it had clearly been practising: the signal came in tidy phrases, each one ending with the same two-number signature. In mission control the night shift keeps its own signature rather than a story, a red ledger where every entry is two figures and nothing else, the first naming the console whose puzzle has stirred, the second counting how far into that console's answer a solver must read. Flight controllers whisper that the probe learned the habit from them, or they from it, and nobody can tell which. The ledger is already warm from the first entry, as though the next message had been queued all along.",
+ "echo": "Everything up there is falling. It just keeps missing.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Burn Window",
+   "flavor": "Everything at mission control got thrown in the tumble dryer, and every item came out with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SAEOGPE",
+      "NEXUOIQA",
+      "TNAEANNT",
+      "LMTHUEE",
+      "EREIGREP",
+      "ATNYGNR"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "38ac73a90ac208a6a0a29cbb9e500945c5ea2b5253c67d2a7a604e1938145a76",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Station Keeping",
+   "flavor": "The fence around mission control zigzags between five rails. Walk it, don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YESSB TTYOW RIPIP DUTEO HWOTU SFHUE AATOL EEOUI RNOTZ LYODN LHRHG TARZL OTSO",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "cea0ba7bcb495eb75082e7792e21dac6e14d547b16f6a08051c77feb15323153",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Slingshot",
+   "flavor": "Bumps on a lift button, copied carefully.",
+   "blocks": [
+    {
+     "type": "braille",
+     "items": [
+      "110000",
+      "101010",
+      "101010",
+      "011100",
+      "011110",
+      "100010",
+      "111010"
+     ]
+    }
+   ],
+   "hash": "e92997cfabdf3e79a5cec087633f8e66f630629eed03ac241e09687464b4d3d7",
+   "partials": {},
+   "hints": [
+    "Braille cells, drawn as raised and flat dots.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Braille (drawn)",
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Houston",
+   "flavor": "Numbers in pairs, pencilled in the margin: a page reference is a very old kind of key.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The probe was declared lost in 1994. Last night, it phoned home, and it had clearly been practising.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "8.4",
+      "17.2",
+      "8.1",
+      "11.5",
+      "5.3",
+      "16.1",
+      "11.3",
+      "18.1",
+      "4.7"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "571e99b7ed4cc707a5c750b5ea45f2907b17a592051aba9c119e162b0012cc24",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Book cipher",
+   "length": 9
+  },
+  {
+   "id": 5,
+   "title": "Loss of Signal",
+   "flavor": "Every part described by its first two stripes, and nothing else.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "brown–white",
+      "brown–green",
+      "brown–red",
+      "black–brown",
+      "brown–grey",
+      "red–orange",
+      "black–white",
+      "brown–yellow",
+      "black–yellow"
+     ]
+    }
+   ],
+   "hash": "16ba2b0d594e5378c3a227be61489d0b5edc0adcc42fd7ac86b5737ba8056f5c",
+   "partials": {},
+   "hints": [
+    "Resistor colour code: each pair of colours is two digits (black 0 … white 9), a letter position.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Resistor colour code (written)",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: Mission Control, Night Shift",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell. Every day was one of your puzzles.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 2, 5 bells",
+     "Day 1, 5 bells",
+     "Day 3, 1 bells",
+     "Day 5, 7 bells",
+     "Day 4, 1 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 5,
+  "hash": "f1301f16339a993486b0903052c164cf330d96bb2f95696c5fd921af25a1e4da",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with O."
+  ]
+ },
+ "described": true
+}
