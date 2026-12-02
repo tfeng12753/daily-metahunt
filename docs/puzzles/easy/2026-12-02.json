@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-02",
+ "difficulty": "easy",
+ "salt": "2026-12-02/easy",
+ "number": 67,
+ "round": "Insert Coin",
+ "intro": "Behind the prize counter, the attendant keeps a shallow wooden tray with six compartments, one for each kind of token the machines still honour: bronze for the racing game, silver for the shooter, and so on, each hollow worn smooth by exactly the shape it holds. A token dropped into the wrong hollow rattles loose and finds its way back onto the counter by morning; the tray tolerates no mistakes, and regulars joke that it sorts them by hand. The initials on the back-corner machine's high-score table change as reliably as the shift change, and the old-timers say the machine has its own tray somewhere inside, each score needing its proper slot before it can be entered. The tray sits under the glass, and the light through the window falls on its empty hollows every evening.",
+ "echo": "One up, two up: somebody has to hold the controls.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Boss Rush",
+   "flavor": "Every row in the arcade holds one of everything. So does every column, and every box. Then read the numbered squares.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "N.UGD...O",
+      ".D.AUOGN.",
+      "...NL..UD",
+      "...L.DN..",
+      "O.T.GAU.L",
+      "..L..N..G",
+      ".ON.P.DLA",
+      "...DAU.TN",
+      "...O..P.."
+     ],
+     "alphabet": "ADGLNOPTU",
+     "marks": [
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "d9cef18add466e56eb71b7be2766bff22eb6f9f72437d0188129b576bb30785d",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Letter sudoku",
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "High Score",
+   "flavor": "The knight never moves in a straight line, and neither does the truth in the arcade.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "PWDFYONU",
+      "OQLJHQDV",
+      "PUOOHNPV",
+      "BKZVQMXB",
+      "SAJCTLHR",
+      "IQIKXYGD",
+      "BNCUKEPO",
+      "ACGNJQIJ"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a1: Nc2 Nb4 Na2 Nc3 Nd1 Nf2 Ne4."
+    }
+   ],
+   "hash": "48e2e9962ba1b3308d2d5efa2c699cd497a357860f2d0c51820fa9672636d006",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Knight's path",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Player Two",
+   "flavor": "Unjumble the kit list. You'll have one letter left over every time, and you'll want to keep those.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "MACBOO",
+      "LSAAAGG",
+      "NGSLREUAT",
+      "EEISLV",
+      "ENCISSPRR",
+      "EPOUORPW",
+      "PNCAMAI",
+      "SDALECT",
+      "SRSPTIE"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "52b672d738862843d4d1c806345480d99bf0d7fce19b5cdc46cafbd1552a99e0",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 9
+  },
+  {
+   "id": 4,
+   "title": "Warp Zone",
+   "flavor": "Static, then something that isn't static.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "morse",
+     "groups": [
+      ".-..",
+      ".",
+      "...-",
+      ".",
+      ".-.."
+     ]
+    }
+   ],
+   "hash": "ea7019b8768053b355ccdc8b365b988d9346f6919952df7ecea2dd1bd93e4f3b",
+   "partials": {},
+   "hints": [
+    "Morse code, played as beeps. Short = dot, long = dash; longer silences separate letters.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Morse code (audio)",
+   "length": 5
+  },
+  {
+   "id": 5,
+   "title": "Up Up Down Down",
+   "flavor": "The scale is very precise; the list is very short.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "9.012",
+      "30.974",
+      "28.085",
+      "22.990",
+      "10.81",
+      "54.938",
+      "22.990",
+      "30.974",
+      "28.085",
+      "14.007"
+     ],
+     "inline": true,
+     "variant": "masses"
+    }
+   ],
+   "hash": "b33693bb31a0e82338fccb37c8f2e0865e5bbc7f75520bca164042694cf96026",
+   "partials": {},
+   "hints": [
+    "Standard atomic masses: identify each element, then use its atomic number as a letter position.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Atomic numbers (by mass)",
+   "length": 10
+  },
+  {
+   "id": 6,
+   "title": "Extra Life",
+   "flavor": "The quizmaster in the arcade only ever asks questions with a number for an answer, and never a big one.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sides of a triangle",
+      "Arms on an octopus",
+      "Rings on the Olympic flag",
+      "Holes on a full golf course",
+      "Holes on a full golf course",
+      "Cents in a US quarter"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "3dbb837990d06a39b6610860fcb4920ac29b1a11ae34ff6f250696f91325aabd",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Number trivia",
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Insert Coin",
+  "flavor": "Pigeonholes, each cut to fit one thing, and some of them marked.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 4,
+      "shade": 0
+     },
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 7,
+      "shade": 1
+     },
+     {
+      "len": 10,
+      "shade": 5
+     },
+     {
+      "len": 9,
+      "shade": 3
+     },
+     {
+      "len": 6,
+      "shade": 4
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "275992629011d8c2b7c363170938ee7a01a8bcad65998ad026ef4892be84bea0",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with P."
+  ]
+ },
+ "described": true
+}

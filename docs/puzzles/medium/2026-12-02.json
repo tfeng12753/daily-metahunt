@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-02",
+ "difficulty": "medium",
+ "salt": "2026-12-02/medium",
+ "number": 67,
+ "round": "Insert Coin",
+ "intro": "The back-corner cabinet has been unplugged since 1987, but its screen still glows faintly when the lights dim, and the initials on the high-score table are never the same two nights running. The regulars say the machine only remembers players who owe it something, and they put copper coins on the ledge beside the marquee as a kind of offering. Behind the counter there is a leather ledger for odd arrivals, and lately the owner has been entering the cabinet's changes; every line carries two small numerals, one naming the cabinet and one marking a position. A new stack of score sheets waits beside it, their top corners folded down like dog-ears. The arcade smells of hot plastic, burnt sugar and the ozone that gathers over a board left powered off.",
+ "echo": "If it didn't work, you blew on the contacts and tried again.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Save State",
+   "flavor": "Bunting on the halyard, and not for a celebration. A baker's dozen steps separate this from the truth, in either direction.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "N",
+      "F",
+      "G",
+      "R",
+      "E",
+      "B",
+      "V",
+      "Q",
+      "F"
+     ]
+    }
+   ],
+   "hash": "6cf4f3abc741d817679f95908ab4d0b0cbd2a45fe736699113883dd3ce4c9f53",
+   "partials": {
+    "9268c4543031aec46d8903678723c85e2ab915dcc73579ea5f50ec0722c3f383": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them? And if what you get still isn't a word, reread the flavour text.",
+    "International maritime signal flags: one letter each, left to right. Then one more layer: Shift every letter 13 places (A↔N)."
+   ],
+   "length": 9
+  },
+  {
+   "id": 2,
+   "title": "Kill Screen",
+   "flavor": "Everything in its place, and nothing twice.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      ".ETG..",
+      ".K....",
+      "......",
+      "...EG.",
+      "N.....",
+      "T.K.N."
+     ],
+     "alphabet": "EGKNOT",
+     "marks": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "76c44499c8ed4fa873109bf265947de2deccca110f2abaa00a9c1ce63f1ba3b1",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Continue?",
+   "flavor": "Everything came out of the wash with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TERLNCRMLOO",
+      "MUBELUPR",
+      "ELSVSI",
+      "LTASHEC",
+      "TBROUTN",
+      "SPECOASPHI",
+      "ONOOSELC",
+      "AMCMPAN"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "7249917e0fd80f7b8f20c489bb814635db80b49971612ff156c001b681cf45c0",
+   "partials": {},
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?",
+    "Rearrange each into a theme word; the spare letters, in order, are the answer."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Frame Perfect",
+   "flavor": "It goes round and round, and only gets anywhere in the middle.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "NTOTHEWROS",
+      "IFORGETTNH",
+      "LEOMBO·HGO",
+      "LSCDROWEHU",
+      "AAELPSDNAL",
+      "FETONSIHTD"
+     ]
+    }
+   ],
+   "hash": "98cd8f66c34a31953bbae3b8db26ed3d32393db89999413ee9cdab60477b54e7",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would.",
+    "Start in one corner and spiral inward along the edges; one corner and one direction read as a sentence."
+   ],
+   "length": 5
+  },
+  {
+   "id": 5,
+   "title": "Warp Zone",
+   "flavor": "Fenced in, and copied out in a hurry.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YUASE FRHSU ZESOK YOGUD NTELH OHRHW OGTTO RNWRO TIPZL IDNEK NBTOO TLTET ESOYU OI",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "30a589c22004dc4936bb0ab864c2ddbcd88e4e659e79202946babd14c5496b9a",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 10
+  }
+ ],
+ "meta": {
+  "title": "Meta: Insert Coin",
+  "flavor": "The porter only ever noted where each passenger boarded.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 4, car 1",
+     "Platform 1, car 1",
+     "Platform 3, car 5",
+     "Platform 2, car 1",
+     "Platform 3, car 5",
+     "Platform 1, car 7",
+     "Platform 5, car 1",
+     "Platform 5, car 10",
+     "Platform 1, car 4"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 9,
+  "hash": "02f12608688231474a1d7a14d650749acb525a554f6b34381f122428fc149ec1",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}

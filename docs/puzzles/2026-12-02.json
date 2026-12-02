@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-02",
+ "difficulty": "hard",
+ "salt": "2026-12-02",
+ "number": 67,
+ "round": "Insert Coin",
+ "intro": "The cabinet in the back corner of the arcade has been unplugged since 1987, and its score table still glows with the short names beside the high scores changed again overnight. Most nights the same few players drift back there after the last coin drops, arguing about ghost runs in the smell of fried dough and hot plastic. The youngest of them keeps a pocket notebook of names that almost made the board, and she copies every close call into it without correcting anything. The machine's marquee hums a tune nobody else hears, and the carpet around the cabinet is worn to a grey halo by people leaning in to read what she writes. No one has found a hand that could have touched the chalk.",
+ "echo": "The pilots called it that first, long before the high scores.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Speedrun",
+   "flavor": "Everything in its place, and nothing twice.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      ".W.P.B...",
+      ".D.......",
+      "U.R.....D",
+      "E.......B",
+      "B.....D.O",
+      ".....JUW.",
+      "O....W...",
+      "..DJ...R.",
+      "..P.....E"
+     ],
+     "alphabet": "BDEJOPRUW",
+     "marks": [
+      [
+       4,
+       5
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       3,
+       6
+      ]
+     ]
+    }
+   ],
+   "hash": "8b36a1193a4c7cc7b3736275be6cbeff74c2823720ecc1a712a3a5dc5fb713fa",
+   "partials": {
+    "7a6c0bb0e4316e25b54fe643373caefaec0278db25598e7e37f46481081c4645": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Frame Perfect",
+   "flavor": "Rhythm without rests, and a finger pointing into each line.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": ".--..--.-.--.--.",
+       "len": 6,
+       "index": 4
+      },
+      {
+       "code": ".--..-....----.....-.",
+       "len": 7,
+       "index": 3
+      },
+      {
+       "code": "-...---......",
+       "len": 4,
+       "index": 3
+      },
+      {
+       "code": "-.-.......-..-.-.--",
+       "len": 6,
+       "index": 2
+      },
+      {
+       "code": "...-.-.---.-..",
+       "len": 5,
+       "index": 3
+      },
+      {
+       "code": "-.-.------...---",
+       "len": 5,
+       "index": 2
+      },
+      {
+       "code": "-...-..---.----.",
+       "len": 6,
+       "index": 5
+      },
+      {
+       "code": "--.---...",
+       "len": 4,
+       "index": 1
+      }
+     ]
+    }
+   ],
+   "hash": "698efefebf0074035e4cf0065c2f0acdd4a2b4c3129e763296e9cd7e85623279",
+   "partials": {
+    "daa2a5a86a0ec045ac3ecd5d628f08fe925464326bb443d34a47dea29d3bc584": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Continue?",
+   "flavor": "The host was particular about the seating, and more particular still about what each chair was worth.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Lavinia",
+      "Claudia",
+      "Andrew",
+      "Aubrey",
+      "Leander",
+      "Irene",
+      "Gerald"
+     ],
+     "clues": [
+      "Exactly 3 people sit between Lavinia and Leander.",
+      "Lavinia sits somewhere between Irene and Leander.",
+      "Exactly 3 people sit between Andrew and Aubrey.",
+      "Exactly 2 people sit between Gerald and Leander.",
+      "Aubrey is not in seat 2.",
+      "Andrew sits somewhere between Aubrey and Irene."
+     ],
+     "logic": [
+      [
+       "gap",
+       "LAVINIA",
+       "LEANDER",
+       3
+      ],
+      [
+       "between",
+       "IRENE",
+       "LAVINIA",
+       "LEANDER"
+      ],
+      [
+       "gap",
+       "ANDREW",
+       "AUBREY",
+       3
+      ],
+      [
+       "gap",
+       "GERALD",
+       "LEANDER",
+       2
+      ],
+      [
+       "not_at",
+       "AUBREY",
+       2
+      ],
+      [
+       "between",
+       "AUBREY",
+       "ANDREW",
+       "IRENE"
+      ]
+     ]
+    }
+   ],
+   "hash": "7b0b8df0b18d777845378d4c3e119b6e081d8c95a3e136c5d1bf77a19b612ffe",
+   "partials": {
+    "35158c291702c7ba1e1b1ec5a91fa40875ea6d08b0265fabb307a774cb59b575": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Extra Life",
+   "flavor": "The sprocket keeps count; the holes do the talking. Half a turn of the wheel and you'd have it.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "6dc88cbac5eaf782c674974ff9362b6aaf157f810f94b538901e95cc91b8bbd6",
+   "partials": {
+    "aa832807943ed1484492a78eeefbf6885ff82434a975c28e243546f94b69b121": "You've decoded it, but it's not finished. One more layer.",
+    "a94f16ef26edf64e464bd990466451569abe1c7c647dd6a5e1694c01ea0b1fdb": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Up Up Down Down",
+   "flavor": "Three characters to a colour, if you ask the right way.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#444F4E",
+      "#544559",
+      "#4B4F4E",
+      "#472020"
+     ]
+    }
+   ],
+   "hash": "490afa71c4b22fde6da7fddff4a6e03d8b702031c12b9e3a7d3a3e51b61f33d0",
+   "partials": {
+    "0691ee9a397f549db8d1b654bc90cb736abcec061806ab0f11230c8b553ff903": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Level 256",
+   "flavor": "The Senate admitted only the indivisible. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "XI",
+      "XXXVII",
+      "XLVII",
+      "LXVII",
+      "XLIII",
+      "XXIII",
+      "V"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "6fba55dce724cbd063d4c8fae570837b3e12c7031278ba16a5e4f6f78d8baccc",
+   "partials": {
+    "2bc288230984ab620f2e433266fbcde47ec4d84b452cbc2b97473b04672ecc6e": "You've decoded it, but it's not finished. One more layer.",
+    "d8f89af409f34d6706e090b07e284f7f5184d7b8e4526364da1e725a90ca573a": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Boss Rush",
+   "flavor": "Matter, counted, and then spelled.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      19,
+      8,
+      11,
+      115
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "b194f2b49909c0d605ecdf8bb82281191867bcbc45b4197f7ec500328904142d",
+   "partials": {
+    "ba13820d42d9838bc5fb7666a656638d4295a724515a32ab9b129f6b4dc607b4": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Save State",
+   "flavor": "Everything came out of the wash with a little something extra. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ABTNICEW",
+      "AFGLAAG",
+      "OMTNTBU",
+      "IRCTDET",
+      "HOTSPG",
+      "BMRLEULP",
+      "EVLMSI"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "04fc2f1b721df1428b7999ba1245ca35e1be2a298ca279e15932871f6d6592cd",
+   "partials": {
+    "287c4ad56858e41b96f16c9a80ab8555869608145af1c41778a7ff43a0f0c45a": "You've decoded it, but it's not finished. One more layer.",
+    "c082edd84aaed44b5dc87bfab5aad557aafa28af8a16774bb8fd5a8e1c3cc0ae": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Insert Coin",
+  "flavor": "Nothing reached the arcade undamaged. The damage, though, was remarkably consistent.",
+  "blocks": [],
+  "length": 8,
+  "hash": "d27720970571e10f6aee5c2d8a1d182558d54c05e0de4d5a927132078b01ecf7",
+  "hints": [
+   "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
+  ]
+ },
+ "described": true
+}

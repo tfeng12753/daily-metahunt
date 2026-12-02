@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-01",
+ "number": 66,
+ "difficulty": "medium",
+ "final": "PULSAR",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Slingshot",
+   "answer": "CONSTELLATION",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "CONSTELLATION",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Apogee",
+   "answer": "CAPSULE",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "CAPSULE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Re-entry",
+   "answer": "ASTEROID",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "ASTEROID",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Countdown",
+   "answer": "TELESCOPE",
+   "mechanism": "Morse code",
+   "transform": null,
+   "encoded": "TELESCOPE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Houston",
+   "answer": "MARS",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "MARS",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Telemetry",
+   "answer": "APOGEE",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "APOGEE",
+   "mutated": null
+  }
+ ]
+}

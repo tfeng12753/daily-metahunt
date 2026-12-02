@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-01",
+ "number": 66,
+ "difficulty": "hard",
+ "final": "COMET",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Apogee",
+   "answer": "ROCKET",
+   "mechanism": "Letter sudoku",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "ILXPVG",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Re-entry",
+   "answer": "THRUSTER",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "THRUSTER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Hohmann Transfer",
+   "answer": "SPACESUIT",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "SPACESUIT",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Telemetry",
+   "answer": "MERCURY",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "MERCURY",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Station Keeping",
+   "answer": "CONSTELLATION",
+   "mechanism": "Book cipher",
+   "transform": "Reversal",
+   "encoded": "NOITALLETSNOC",
+   "mutated": null
+  }
+ ]
+}
