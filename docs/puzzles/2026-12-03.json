@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-03",
+ "difficulty": "hard",
+ "salt": "2026-12-03",
+ "number": 68,
+ "round": "Series Z",
+ "intro": "The company pivoted eleven times in one quarter, and the last one left the office humming at a different pitch: cryptic messages in the chat logs, a whiteboard nobody is allowed to erase, and a faint smell of burnt coffee under the standing desks. The engineers move through it like people who have learned not to ask what the next pivot will cost, keeping their rituals exact: stand-ups at nine, a deploy around lunch, and the same long silence when the graph climbs. Beside the kettle sits the old pigeonhole rack, each pocket filed down to its own depth, taking one thickness exactly and rattling in any other. The kettle itself is the only thing anyone will fight over before nine.",
+ "echo": "The investors are hunting for a mythical beast worth a billion.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Force Push",
+   "flavor": "The words are nonsense. The typesetting isn't. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "AnalYtICs pIpELIne HaCKAthoN DepLoy BRanCh PAyRoll."
+    }
+   ],
+   "hash": "29fcc8ccb08133b8eb97b60ea15ecbd6073cdb7ebb2af775709bdcb4bc2279b4",
+   "partials": {
+    "a4a84bc80a0216f3027a699e69934bf458e23a13d6126b69084873496bd46159": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Two kinds of letter, big and small. How many of them would you need to spell twenty-six different things? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Monday Deploy",
+   "flavor": "Thumbs, patience, and no predictive text.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "2",
+      "66",
+      "4",
+      "33",
+      "555"
+     ],
+     "inline": true,
+     "variant": "keys"
+    }
+   ],
+   "hash": "98069c783a96425ca45c585c9ab3b6c03acb35364bd32c74a4946b0f49080b64",
+   "partials": {},
+   "hints": [
+    "Two frequencies at once is the sound of a phone key being pressed. What letters did those keys carry?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Burn Rate",
+   "flavor": "One horseman, and a field full of noise.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "SROWKJTO",
+      "TYRWLXRN",
+      "BDVGHOKD",
+      "OGHTLBKI",
+      "DOMYHFAT",
+      "RYRMVSTU",
+      "PEJARIOX",
+      "YFEPMGIL"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from b6: Na4 Nb2 Nc4 Na5."
+    }
+   ],
+   "hash": "8599b4157fc5e99b577dbeede55ff18b0ca7d8ae76f1cb05c3226642c6f7b226",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Offsite",
+   "flavor": "Everything travels in pairs here, and no pair is ever a twin.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "FM TI WH NG PH BQ AN OT OI OB LY DO SF PC OG YI GI VN OT GD EP MD PH OI AD NC OT OX GV DZ NC",
+     "wide": true
+    }
+   ],
+   "hash": "4f7603b0f30f40aac4a971e34438c44069217cb06419a7beb3d6797e1796fd0f",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Postmortem",
+   "flavor": "A familiar grid, an unfamiliar alphabet. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      ".GRN..",
+      "I...G.",
+      "......",
+      "...G..",
+      ".IL...",
+      ".N...X"
+     ],
+     "alphabet": "GILNRX",
+     "marks": [
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "d8ec24b8d783bee7971bb406b6acda2d2aa5eb2a139df5d84e8bd0ab558d452a",
+   "partials": {
+    "67e5b4567c27ad45514d3da26b13908f2c2c8ad1d26d1df16e62e54f786cacea": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Blameless",
+   "flavor": "Every answer is small, and none is bigger than it needs to be. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Holes on a full golf course",
+      "Sides of a pentagon",
+      "Continents on a standard world map",
+      "Continents on a standard world map",
+      "Spots on a standard die, all faces added up",
+      "Wheels on a bicycle",
+      "Sides of a pentagon",
+      "Strings on a violin"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "e6fded04619b9f2d5284294da3d2219951e22f9058e77fff5a2d6f7d5ccafeb3",
+   "partials": {
+    "6500e5d5d00d92e5bea3f0bccdf72de6591ad282ea3733b09f82dbdc5b4099c7": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Hockey Stick",
+   "flavor": "Take stock of everything you recognise. Half a turn of the wheel and you'd have it.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the office."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "IEPMERGE",
+      "NNUBACVO",
+      "TIDPBAEC",
+      "ELNOTCSL",
+      "REATOHTO",
+      "NPTPVEIU",
+      "NISAIEND",
+      "QPVLPAGT"
+     ],
+     "plain": true,
+     "words": [
+      "CACHE",
+      "CLOUD",
+      "INTERN",
+      "LAPTOP",
+      "MERGE",
+      "PIPELINE",
+      "PIVOT",
+      "STANDUP",
+      "VESTING"
+     ]
+    }
+   ],
+   "hash": "8d311ba607b07301829815fd29cb93e025ebde7b79e9bee5c0598223dc6bf334",
+   "partials": {
+    "01d8e30e3ea7c1fdbfba95748e98b8ad91d7897406359a8beb8724328f01c6ea": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "The hidden words are: CACHE, CLOUD, INTERN, LAPTOP, MERGE, PIPELINE, PIVOT, STANDUP, VESTING."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Series Z",
+  "flavor": "Everything at the office has a place.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 9,
+      "shade": 3
+     },
+     {
+      "len": 7,
+      "shade": 2
+     },
+     {
+      "len": 10,
+      "shade": 7
+     },
+     {
+      "len": 6,
+      "shade": 0
+     },
+     {
+      "len": 4,
+      "shade": 3
+     },
+     {
+      "len": 8,
+      "shade": 7
+     },
+     {
+      "len": 5,
+      "shade": 1
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "23ac6a8d291b7a4fcbcbca0ef9bb72b241890398fbd9e820004ac7672345c9a3",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

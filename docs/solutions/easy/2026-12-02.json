@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-02",
+ "number": 67,
+ "difficulty": "easy",
+ "final": "PLAYER",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Boss Rush",
+   "answer": "PONG",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "PONG",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "High Score",
+   "answer": "CABINET",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "CABINET",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Player Two",
+   "answer": "ASTEROIDS",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "ASTEROIDS",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Warp Zone",
+   "answer": "LEVEL",
+   "mechanism": "Morse code (audio)",
+   "transform": null,
+   "encoded": "LEVEL",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Up Up Down Down",
+   "answer": "DONKEYKONG",
+   "mechanism": "Atomic numbers (by mass)",
+   "transform": null,
+   "encoded": "DONKEYKONG",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Extra Life",
+   "answer": "CHERRY",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "CHERRY",
+   "mutated": null
+  }
+ ]
+}

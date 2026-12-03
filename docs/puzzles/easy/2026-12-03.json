@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-03",
+ "difficulty": "easy",
+ "salt": "2026-12-03/easy",
+ "number": 68,
+ "round": "Series Z",
+ "intro": "The startup pivoted eleven times in one quarter. The last pivot left a trail of cryptic commit messages and a whiteboard nobody is allowed to erase.",
+ "echo": "At the heart of every machine, and every nut, there is a small hard core.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hockey Stick",
+   "flavor": "The engineers kept each other sane with a knuckle and a five-by-five memory.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•••••",
+       "•"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "•••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•••"
+      ],
+      [
+       "••",
+       "••"
+      ]
+     ]
+    }
+   ],
+   "hash": "58ff27376609ffea4cd07f68ba4d9e48940a2d9a0212bb2d9493f5bded96c2c8",
+   "partials": {},
+   "hints": [
+    "Tap code: first burst = row, second = column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with V."
+   ],
+   "technique": "Tap code",
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Runway",
+   "flavor": "Up and down, up and down: four rows, one long sentence, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TGESF RTDES BHAEK PSETO EYGIN TSCIW EOIPH STTCE RVLNM AHTRT HTADS AIRAO EAEIR",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "b780b1f28ff9ecbe8fc49ca58ec1bf5a09182d01028b11ab38ef16984d724140",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with W."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 10
+  },
+  {
+   "id": 3,
+   "title": "Offsite",
+   "flavor": "Seat them correctly first. Then each guest owes you the letter of their name that matches their seat number.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Meredith",
+      "Penelope",
+      "Gertrude",
+      "Amara",
+      "Stephanie",
+      "Hannah",
+      "Samuel"
+     ],
+     "clues": [
+      "Meredith sits immediately to the right of Hannah.",
+      "Exactly 3 people sit between Meredith and Samuel.",
+      "Amara sits somewhere between Penelope and Stephanie.",
+      "Stephanie sits immediately to the right of Samuel.",
+      "Exactly 3 people sit between Amara and Penelope."
+     ],
+     "logic": [
+      [
+       "right_of",
+       "MEREDITH",
+       "HANNAH"
+      ],
+      [
+       "gap",
+       "MEREDITH",
+       "SAMUEL",
+       3
+      ],
+      [
+       "between",
+       "PENELOPE",
+       "AMARA",
+       "STEPHANIE"
+      ],
+      [
+       "right_of",
+       "STEPHANIE",
+       "SAMUEL"
+      ],
+      [
+       "gap",
+       "AMARA",
+       "PENELOPE",
+       3
+      ]
+     ]
+    }
+   ],
+   "hash": "ec9000b4b1baf0898510b6fd6874951a6344c9c52acaf843d24aa3ba290fe5d0",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Monday Deploy",
+   "flavor": "Numbers in pairs, pencilled in the margin: a page reference is a very old kind of key.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The startup pivoted eleven times in one quarter. The last pivot left a trail of cryptic commit messages and a whiteboard nobody is allowed to erase.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "10.3",
+      "7.3",
+      "8.7",
+      "11.2",
+      "7.3",
+      "18.8"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "b88c7f3c3af67a94860f1bc4e7392a0aafcf311c3239bc5feb1c8a132e73dcc7",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Book cipher",
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Blameless",
+   "flavor": "Short, long, short: no spaces. Match each run to a word from the list, then count along it.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "-....--.-.-.-.-..-----.",
+       "len": 7,
+       "index": 4
+      },
+      {
+       "code": "--...-......-----..",
+       "len": 9,
+       "index": 4
+      },
+      {
+       "code": ".--..-.-..-.---..-.-....",
+       "len": 9,
+       "index": 5
+      },
+      {
+       "code": ".--....--...-....-..",
+       "len": 8,
+       "index": 7
+      },
+      {
+       "code": ".-.---.-...-..-....--.-.-.-",
+       "len": 8,
+       "index": 2
+      },
+      {
+       "code": ".--......-----",
+       "len": 5,
+       "index": 5
+      },
+      {
+       "code": "...-.-.-..-.-..",
+       "len": 7,
+       "index": 2
+      }
+     ],
+     "bank": [
+      "ANALYTICS",
+      "BACKLOG",
+      "CLOUD",
+      "DEBUGGER",
+      "MILESTONE",
+      "PIPELINE",
+      "PIVOT",
+      "RECRUITER",
+      "REFACTOR",
+      "ROLLBACK",
+      "VENTURE"
+     ]
+    }
+   ],
+   "hash": "1b9a4fbf96db80660c9f79082b6706274eab064d77e5f1bbea711d6c54a00a67",
+   "partials": {},
+   "hints": [
+    "Each line is a word from this round's theme in Morse code with the gaps between letters lost. Work out which word fits the dots, dashes and letter count, then take the letter at the position shown.",
+    "To check you're on track: the answer begins with K."
+   ],
+   "technique": "Gapless Morse",
+   "length": 7
+  },
+  {
+   "id": 6,
+   "title": "Standup",
+   "flavor": "Julius would have read this before breakfast.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YV OEK SQD HUQT JXYI IUDJUDSU JXUD OEK XQLU QBHUQTO VEKDT JXU QDIMUH MXYSX YI FQOHEBB",
+     "wide": true,
+     "solver": "substitution",
+     "wheel": true
+    }
+   ],
+   "hash": "0b0f79ea31ce8115aae9cfeba1a4903eef1ab433fe3d09d0d3ff2c7b9b5b5c92",
+   "partials": {},
+   "hints": [
+    "Every letter of the sentence was shifted along the alphabet by the same amount. Find the shift; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Caesar shift",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: Series Z",
+  "flavor": "Shelved by title, and read on the slant.",
+  "blocks": [],
+  "length": 6,
+  "hash": "325efc13409bb9635872613a99ae353267c058938cff8f3d204682e08760be41",
+  "hints": [
+   "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+   "To check you're on track: the final answer begins with K."
+  ]
+ }
+}

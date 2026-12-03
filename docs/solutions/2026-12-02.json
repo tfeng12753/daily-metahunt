@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-02",
+ "number": 67,
+ "difficulty": "hard",
+ "final": "JOYSTICK",
+ "metaType": "mutation",
+ "explain": "Each feeder decodes to its answer with a single wrong letter. Those substituted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Speedrun",
+   "answer": "POWERUP",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "POWERUJ",
+   "mutated": "POWERUJ"
+  },
+  {
+   "id": 2,
+   "title": "Frame Perfect",
+   "answer": "MUSHROOM",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "MUSHOOOM",
+   "mutated": "MUSHOOOM"
+  },
+  {
+   "id": 3,
+   "title": "Continue?",
+   "answer": "INVADER",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "INVADYR",
+   "mutated": "INVADYR"
+  },
+  {
+   "id": 4,
+   "title": "Extra Life",
+   "answer": "HEDGEHOG",
+   "mechanism": "Punched tape",
+   "transform": "ROT13",
+   "encoded": "URQTRUFT",
+   "mutated": "HEDGEHSG"
+  },
+  {
+   "id": 5,
+   "title": "Up Up Down Down",
+   "answer": "DONKEYKONG",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "DONTEYKONG",
+   "mutated": "DONTEYKONG"
+  },
+  {
+   "id": 6,
+   "title": "Level 256",
+   "answer": "CONSOLE",
+   "mechanism": "Prime indices in Roman numerals",
+   "transform": "Reversal",
+   "encoded": "ELOSNIC",
+   "mutated": "CINSOLE"
+  },
+  {
+   "id": 7,
+   "title": "Boss Rush",
+   "answer": "KONAMI",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "KONAMC",
+   "mutated": "KONAMC"
+  },
+  {
+   "id": 8,
+   "title": "Save State",
+   "answer": "DUNGEON",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "WFMTPLM",
+   "mutated": "DUNGKON"
+  }
+ ]
+}

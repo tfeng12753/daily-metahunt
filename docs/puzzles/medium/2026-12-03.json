@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-03",
+ "difficulty": "medium",
+ "salt": "2026-12-03/medium",
+ "number": 68,
+ "round": "Series Z",
+ "intro": "The startup pivoted eleven times in one quarter, and the engineers still flinch when someone says the word. The last pivot left a trail of cryptic commit messages in the repository and one wall nobody is allowed to erase, even as the paint peels and the markers dry out. Every morning the standup begins with the same question, though nobody remembers what it was asking when it was first written. In the corner, an on-call ledger has survived every pivot: each line still carries two inked marks, and the second is so faint that the team argue about whether it counts anything at all. New hires are told not to touch it, not because it is sacred, but because it is the only record that has ever been complete.",
+ "echo": "The program reached for memory that wasn't its own, and was shot for it.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "All Hands",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "WLEL",
+      "ODNE",
+      "OYU",
+      "YMA",
+      "NWO",
+      "TWIRE",
+      "NODW",
+      "EHT",
+      "WDOR",
+      "VESRER",
+      "NAD",
+      "VEMO",
+      "IQTEYUL",
+      "NO",
+      "OT",
+      "TEH",
+      "ETNX",
+      "OEN"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "f69030fad4f94b45917fec9a39cb587a2d755b5e9b8e2401b4a5b8c0f871bee0",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Standup",
+   "flavor": "Typed in the dark, with one hand resting a key out of place.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TRGSVYPT",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "21e37330f646be5536be244be2cca4f258234a007b8a9cac23af96d753a17190",
+   "partials": {},
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands.",
+    "QWERTY: every letter was typed one key to the side. Try shifting each one back, both directions."
+   ],
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "Offsite",
+   "flavor": "The navigator keeps pointing two ways at once.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SW & S",
+      "SE & SW",
+      "SE & S",
+      "NE & S",
+      "SW & NE"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "b7b0a3518ff40b0fa191092d89a1d3ac2b70cda3ba03b5b8bd2016fd68834e60",
+   "partials": {},
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that.",
+    "Flag semaphore: the two hands are the two arms, and each pair of angles is a letter."
+   ],
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Blameless",
+   "flavor": "Some squares have been given to you for free.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       5,
+       1,
+       1,
+       5,
+       5,
+       4,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      [
+       5,
+       1,
+       1,
+       1,
+       5,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ]
+     ],
+     "givens": []
+    }
+   ],
+   "hash": "cdb25b87a468ee1f7f55a4fac496b804bbc57ea0a3f7503667eea91a687335f8",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?",
+    "Paint by numbers. The picture is written, not drawn."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Hotfix",
+   "flavor": "Call signs, reflected.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Delta",
+      "Sierra",
+      "Romeo",
+      "Golf",
+      "Victor",
+      "Yankee",
+      "Lima",
+      "Zulu",
+      "India",
+      "Whiskey"
+     ]
+    }
+   ],
+   "hash": "4282dbf03f21afff410e5a19af3ebebed632ff8ae07e71db6a6ae577d7808ff1",
+   "partials": {},
+   "hints": [
+    "Each word stands for a letter, the way radio operators spell. Do those letters read? If not, try the alphabet backwards.",
+    "Take the NATO call signs' initials, then swap each letter for its mirror: A for Z, B for Y."
+   ],
+   "length": 10
+  },
+  {
+   "id": 6,
+   "title": "Runway",
+   "flavor": "Only one page survived. It was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The startup pivoted eleven times in one quarter. The last pivot left a trail of cryptic commit messages and a whiteboard nobody is allowed to erase.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "8.4",
+      "18.2",
+      "16.7",
+      "26.2",
+      "2.6",
+      "17.5",
+      "11.5",
+      "9.3",
+      "14.2"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "81bde667bf75e8c30fae9074488ba74fc0b07a635cfc868af0f41c3fc7604108",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?",
+    "The first number finds a word on the page; the second finds a letter in it."
+   ],
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: Series Z",
+  "flavor": "Tonight's seating chart.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Row 1, seat 1",
+     "Row 1, seat 5",
+     "Row 3, seat 3",
+     "Row 2, seat 3",
+     "Row 5, seat 8",
+     "Row 6, seat 5",
+     "Row 3, seat 5",
+     "Row 4, seat 3"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 8,
+  "hash": "f0e41decc77810560e3900a579a60dc989ada59c63220510ec6d331734869e56",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}
