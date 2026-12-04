@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-04",
+ "difficulty": "easy",
+ "salt": "2026-12-04/easy",
+ "number": 69,
+ "round": "The Last Expedition",
+ "intro": "The ship went down in the first winter, crushed by the pack ice, and what survives of the expedition is a biscuit tin full of messages, each written in a different hand, each deliberately obscure. The watch-keeper keeps a ledger by the stove, and in it every entry is just two figures: the task that was being attempted, and the line on the page where the clue was found. He says it is the only way to keep the record honest, that a note without its place in the day is no note at all. Newcomers are told to read the ledger before they touch the tin, and to trust it when the answers refuse to sit still. The expedition's habit is to work the entries in order, though the ice does not care about order.",
+ "echo": "Some nights the sky above the camp moves like a curtain in a draught.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Katabatic",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "N....A.C.",
+      ".TA..R.O.",
+      "CH.N..AT.",
+      "..MTNE.HA",
+      "O..R.CMNT",
+      "...M..REC",
+      "AN....E.H",
+      ".R..ET..N",
+      "EM....T.O"
+     ],
+     "alphabet": "ACEHMNORT",
+     "marks": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "ef5ba3a4f9f62fd3879b72f5e5cd816b24d0f41f8eaa4300b6dffed25bb20dc8",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Letter sudoku",
+   "length": 11
+  },
+  {
+   "id": 2,
+   "title": "Farthest South",
+   "flavor": "The typesetter shook each word like a box of tiles, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TEH",
+      "SAGESME",
+      "SAW",
+      "NIEHDD",
+      "NI",
+      "LNPAI",
+      "GHSTI",
+      "LAL",
+      "ANLOG",
+      "NDA",
+      "TI",
+      "IYMLPS",
+      "AYSS",
+      "TEXTASN"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "5946e76ea42d057ff041d316ce26829cedc302b9c39fdd36127fc3c6881a3c55",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Midnight Sun",
+   "flavor": "Cross off everything you recognise. What nobody claims is what you came for.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 12 words to do with base camp (lengths 4, 4, 4, 4, 4, 5, 5, 6, 6, 6, 7, 7), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "HSSAPMOC",
+      "NSLERTEP",
+      "RKUUSNFP",
+      "ISARKELA",
+      "AKAYLTOC",
+      "CUYCAAEE",
+      "LAESRKWC",
+      "CARIBOUI"
+     ],
+     "plain": true,
+     "words": [
+      "CAIRN",
+      "CARIBOU",
+      "COMPASS",
+      "FLOE",
+      "ICECAP",
+      "KAYAK",
+      "ORCA",
+      "PETREL",
+      "SEAL",
+      "SKUA",
+      "TENT",
+      "WALRUS"
+     ]
+    }
+   ],
+   "hash": "49f25007e2533c7442ebdd6a769401de719419f5db446dfc99d385db36c521a4",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: CAIRN, CARIBOU, COMPASS, FLOE, ICECAP, KAYAK, ORCA, PETREL, SEAL, SKUA, TENT, WALRUS.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Word search leftovers",
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Whiteout",
+   "flavor": "Recovered from the shredder at base camp. Somebody at least had the decency to note how long each word was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ARS",
+      "BAT",
+      "DAL",
+      "ECT",
+      "EDA",
+      "EPR",
+      "EXP",
+      "ISF",
+      "ISJ",
+      "IZE",
+      "NET",
+      "NOB",
+      "NYO",
+      "ODY",
+      "OGE",
+      "ONE",
+      "OTH",
+      "ROS",
+      "S",
+      "TTH",
+      "UST",
+      "WOR"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (6 8 6 2 3 4 3 2 3 5 2 4 3 4 9)"
+    }
+   ],
+   "hash": "44fde93af8d90d02cc3477d5c0e7cf3417fc2d29060c0012f04c818aa04716a1",
+   "partials": {},
+   "hints": [
+    "The sentence was cut into three-letter fragments (spaces removed) and alphabetised. Reassemble it using the word lengths; it tells you the answer.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Shredded sentence",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Last Expedition",
+  "flavor": "The porter only ever noted where each passenger boarded. Every car holds one letter.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 2, car 5",
+     "Platform 3, car 2",
+     "Platform 1, car 3",
+     "Platform 4, car 7",
+     "Platform 1, car 3",
+     "Platform 2, car 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "13ab9aaf2214435a5917c1631cf6af7914b28302e6a1259a3a12e2c343b8572b",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with A."
+  ]
+ },
+ "described": true
+}

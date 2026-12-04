@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-03",
+ "number": 68,
+ "difficulty": "hard",
+ "final": "UNICORN",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Force Push",
+   "answer": "INCUBATOR",
+   "mechanism": "Baconian cipher",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "RMXFYZGLI",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Monday Deploy",
+   "answer": "ANGEL",
+   "mechanism": "Phone multi-tap",
+   "transform": null,
+   "encoded": "ANGEL",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Burn Rate",
+   "answer": "DEMO",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "DEMO",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Offsite",
+   "answer": "VENTURE",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "VENTURE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Postmortem",
+   "answer": "COMMIT",
+   "mechanism": "Letter sudoku",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "XLNNRG",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Blameless",
+   "answer": "DEBUGGER",
+   "mechanism": "Number trivia",
+   "transform": "Reversal",
+   "encoded": "REGGUBED",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Hockey Stick",
+   "answer": "ONBOARDING",
+   "mechanism": "Word search leftovers",
+   "transform": "ROT13",
+   "encoded": "BAOBNEQVAT",
+   "mutated": null
+  }
+ ]
+}

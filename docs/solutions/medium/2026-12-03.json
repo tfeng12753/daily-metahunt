@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-03",
+ "number": 68,
+ "difficulty": "medium",
+ "final": "SEGFAULT",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "All Hands",
+   "answer": "SERVER",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "SERVER",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Standup",
+   "answer": "REFACTOR",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "REFACTOR",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Offsite",
+   "answer": "ANGEL",
+   "mechanism": "Semaphore (compass bearings)",
+   "transform": null,
+   "encoded": "ANGEL",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Blameless",
+   "answer": "INTERN",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "INTERN",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Hotfix",
+   "answer": "WHITEBOARD",
+   "mechanism": "Mirrored NATO",
+   "transform": null,
+   "encoded": "WHITEBOARD",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Runway",
+   "answer": "RECRUITER",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "RECRUITER",
+   "mutated": null
+  }
+ ]
+}

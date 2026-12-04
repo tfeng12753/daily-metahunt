@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-03",
+ "number": 68,
+ "difficulty": "easy",
+ "final": "KERNEL",
+ "metaType": "title_diagonal",
+ "explain": "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hockey Stick",
+   "answer": "VESTING",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "VESTING",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Runway",
+   "answer": "WHITEBOARD",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "WHITEBOARD",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Offsite",
+   "answer": "STANDUP",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "STANDUP",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Monday Deploy",
+   "answer": "SERIES",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "SERIES",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Blameless",
+   "answer": "KEYNOTE",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "KEYNOTE",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Standup",
+   "answer": "PAYROLL",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "PAYROLL",
+   "mutated": null
+  }
+ ]
+}

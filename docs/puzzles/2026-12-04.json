@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-04",
+ "difficulty": "hard",
+ "salt": "2026-12-04",
+ "number": 69,
+ "round": "The Last Expedition",
+ "intro": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand, and each deliberately obscure. Base camp woke this morning to a wind that smells of salt and old canvas, and the stove is low because the last sledge party took the good fuel south. Ada keeps the radio dark and puts her own notes into the long desk-box, where every pigeonhole is cut to take one thing and nothing else. The rest of us pass the daylight mending skin boats, boiling snow, and pretending the horizon is not the same in every direction.",
+ "echo": "The navigator trusted only one star: the one that never moved.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Long Night",
+   "flavor": "The spy always carried a novel. This page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand, and each deliberately obscure.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "3.2",
+      "32.3",
+      "32.5",
+      "24.2",
+      "11.4",
+      "10.3",
+      "14.1",
+      "33.3",
+      "4.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "3bc7c29279f417cf432666cde1572feeaf9c09e4f058144e0556f0eea9ecbeb2",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Frost Smoke",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AND",
+      "AYN",
+      "CAP",
+      "E",
+      "EDO",
+      "EQU",
+      "HEW",
+      "ICE",
+      "IET",
+      "LDO",
+      "LYO",
+      "MOV",
+      "NEX",
+      "NEY",
+      "NTO",
+      "ORD",
+      "OUM",
+      "OWW",
+      "RIT",
+      "THE",
+      "TON",
+      "WEL",
+      "WNT"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 3 3 5 4 3 4 6 3 4 7 2 2 3 4 3)"
+    }
+   ],
+   "hash": "53da9b3c6828baf43202be7487753a807d228d821877e9775ae8a55d3896c571",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Polar Plateau",
+   "flavor": "Everything in its place, and nothing twice.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      ".....I",
+      ".U..E.",
+      "EP.I.U",
+      "......",
+      "G.....",
+      ".IU..P"
+     ],
+     "alphabet": "EGINPU",
+     "marks": [
+      [
+       4,
+       2
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "982fab1702f15f9e538c6b0d3ba03b716fce6c112faed1b944247dc06f88773a",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Ship's Biscuit",
+   "flavor": "Everything travels in pairs here, and no pair is ever a twin.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "VF GZ RL QO KV NT QC WQ NX ZN TG LC NX OU SF XN ZL GE MG UQ CR MX KM TH GC KZ QO GX UI FM GV GX MF",
+     "wide": true
+    }
+   ],
+   "hash": "6c67c63ad4dc3df641fcdbb51c96ffd8b62f17f7fd6bdbb0050c3f3b23700d6a",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Winter Quarters",
+   "flavor": "The quiz only ever asks how many.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Lines in a villanelle",
+      "Legs on a spider",
+      "Wheels on a unicycle",
+      "Sides of a triangle",
+      "Players on a cricket side",
+      "Signs of the Western zodiac",
+      "Sides of a pentagon",
+      "Faces on an icosahedron",
+      "Players on a rugby union side",
+      "Lines in a sonnet"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "fb3f590fe12301b5a47086a8f23d9e58e1fc518835db8a26806cb82b4da35b63",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Farthest South",
+   "flavor": "It never travels in a straight line, and neither does the truth.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "MTBHBOJU",
+      "XHVXALRT",
+      "ZLNKXDAL",
+      "RMAYEBCL",
+      "JQQABRXR",
+      "ZIITGFPZ",
+      "ANCYUONL",
+      "ASRVQXZK"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a3: Nc2 Nd4 Nb3 Na5 Nc6."
+    }
+   ],
+   "hash": "4755ffcf60de43ae3cc0a65d70a060b73cd3f79e9adbf6b58ec3a375ed9f049f",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Midnight Sun",
+   "flavor": "The picture is worth exactly one word.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       3,
+       1,
+       4,
+       5,
+       5,
+       4,
+       5
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       1,
+       1,
+       1,
+       3,
+       1,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       3,
+       5,
+       4,
+       1,
+       5,
+       4,
+       5
+      ]
+     ],
+     "cols": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       3,
+       36,
+       1
+      ],
+      [
+       4,
+       10,
+       0
+      ],
+      [
+       4,
+       6,
+       0
+      ],
+      [
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       18,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       22,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "eca47bcac6c29a195a75386a48f6a1174cb2219476c3d401d567c356bc67aa4c",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Last Expedition",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 7,
+      "shade": 0
+     },
+     {
+      "len": 8,
+      "shade": 1
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 5,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 5
+     },
+     {
+      "len": 6,
+      "shade": 0
+     },
+     {
+      "len": 10,
+      "shade": 0
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "c6a46f29a021f8f9be85320906230198449c669571ebd7f90ccec0af8a9f9aad",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

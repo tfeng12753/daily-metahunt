@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-04",
+ "difficulty": "medium",
+ "salt": "2026-12-04/medium",
+ "number": 69,
+ "round": "The Last Expedition",
+ "intro": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand and each deliberately obscure, and on still nights the camp reads them aloud by the lamp. The man who kept the bell left his log behind the tin, and it is the thinnest book at base camp: page after page of a single line, the day and the bell, nothing else, written in a hand that never doubted. He never wrote a name, a place, or a second sentence. When the wind drops, someone still taps out the bells on the lid of the tin, and the taps come in pairs.",
+ "echo": "Dig down a foot and the ground has been frozen since the mammoths.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Farthest South",
+   "flavor": "Components from a dead board, stripes and all.",
+   "blocks": [
+    {
+     "type": "resistors",
+     "items": [
+      [
+       "brown",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "red",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "red",
+       "black",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "orange",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "green",
+       "black",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "hash": "370ffb4ac13d44234d082b31b0ff5ab165cee1fc75f5d67237ac08a7c57d4a6d",
+   "partials": {},
+   "hints": [
+    "Engineers read stripes like these as numbers. What number does each part give, and what is a number up to 26?",
+    "Resistor colour code: the first two bands are two digits; that number is a letter position."
+   ],
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Katabatic",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "EWLL",
+      "ONED",
+      "OYU",
+      "YMA",
+      "WNO",
+      "WTREI",
+      "NDOW",
+      "HTE",
+      "RDOW",
+      "DELGES",
+      "DNA",
+      "EMOV",
+      "QTUYLEI",
+      "NO",
+      "OT",
+      "EHT",
+      "ETNX",
+      "ENO"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "df404fada341beef9fabdd1a1c0fa3c7577cd8fbb80cf6e1b4c7e852643d9f45",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Frost Smoke",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      ".W.T.....",
+      "..GL...SW",
+      "...R..L.A",
+      "G..WTJ...",
+      "..L......",
+      ".....S...",
+      "W.....U..",
+      "..AJ....L",
+      "UTRG...W."
+     ],
+     "alphabet": "AGJLRSTUW",
+     "marks": [
+      [
+       7,
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "532269db556794b05809999de5920cc647acd36a28d1475e25ba90f1b0e72b7f",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Nunatak",
+   "flavor": "Fill the gaps.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "_ARKA",
+      "CARIBO_",
+      "_JORD",
+      "_ROSTBITE",
+      "_GLOO",
+      "CAIR_"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "6095c31a449429b8d5d450d0996ab65dc1dce7ad00ad0b1ace3051d271376fd8",
+   "partials": {},
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Whiteout",
+   "flavor": "The spaces, at least, are honest.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "MDP KHWM MDQXC MDP JTPVHMJV METPB YPLJVP MDP KQXP IPXM BPHB IHW ZVPFHWWP",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "982351652052f90b1b5899393aac3d010958aafa80e61faa4fdf9514609145a3",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 6,
+   "title": "Ship's Biscuit",
+   "flavor": "Same quantities, different fingers.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "31₄",
+      "23₉",
+      "1011₂",
+      "20₆",
+      "10101₂",
+      "23₄"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "a6a7a8009439cca08aa836b35159933528108bd8d13e2c151f4e51096784ad9c",
+   "partials": {},
+   "hints": [
+    "The subscript is a base. Once everything is in ordinary decimal, what range are the numbers in?",
+    "Convert each one to base ten; each is a letter position (A = 1)."
+   ],
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Last Expedition",
+  "flavor": "The porter only ever noted where each passenger boarded.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 4, car 1",
+     "Platform 2, car 3",
+     "Platform 3, car 4",
+     "Platform 6, car 1",
+     "Platform 5, car 5",
+     "Platform 4, car 3",
+     "Platform 3, car 4",
+     "Platform 1, car 2",
+     "Platform 5, car 7",
+     "Platform 1, car 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 10,
+  "hash": "fcdf933bf74f82f1fce89c37a40e3f097e4d8bab0f07e3e7330931516e4eeb16",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}
