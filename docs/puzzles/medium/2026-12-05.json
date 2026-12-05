@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-05",
+ "difficulty": "medium",
+ "salt": "2026-12-05/medium",
+ "number": 70,
+ "round": "221B, Upstairs",
+ "intro": "Upstairs at 221B the fire has gone to ash but the gas is still burning low, and the detective has vanished without a word. His violin rests on the settee with one string retuned, and beside it a stack of notes addressed to whoever is clever enough to read them. The Irregulars are already picking over the room: a boot heel worn down on the left, a Turkish slipper emptied of its pipe ash. On the hall table lies an open ledger in his hand, and every entry in it is a pair of numbers, one broad and one narrow, with the pencil still poised above the final line. The street below smells of damp coal and oranges, and nobody has touched the kettle.",
+ "echo": "In the end, somebody always wants to tell.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Speckled Band",
+   "flavor": "The pipes have been knocking all night, and not at random.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "taps",
+     "groups": [
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "6641b7c03d2c24a7e93dbaf69d2a6f876de68527e63f25c374e0da602e8efcf4",
+   "partials": {},
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?",
+    "Tap code: the first count is the row, the second the column, in a 5×5 alphabet with no K."
+   ],
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Dancing Men",
+   "flavor": "A sentence in disguise, and not a very good disguise.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "AUYOPN FUBA MYFV EGPP BMFY FUV QDYMJ UGMNA TPVGAV EYDJVF FUV QYDN AMOEEZYL",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "db27cfb7bf68144b1d341668fe243d48c95b6a78d5214988dced55d06945ac8c",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "The Empty House",
+   "flavor": "An emperor's idea of privacy.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "DOHA AOL JVBYPLY JHYYPLK DHZ UVA NVSK VY ZLJYLAZ IBA H ZPUNSL DVYK PUZWLJAVY",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "d2b37ff4a7962de665095c4c58aa1628465556205b11b5702a4ee66b93ccab3b",
+   "partials": {},
+   "hints": [
+    "Try moving every letter the same distance. How far turns the short words into English?",
+    "A Caesar shift: find the one shift that fixes a short word, then apply it everywhere."
+   ],
+   "length": 9
+  },
+  {
+   "id": 4,
+   "title": "The Final Problem",
+   "flavor": "All the right letters, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "URYO",
+      "NWARES",
+      "FRO",
+      "THSI",
+      "ULZPEZ",
+      "SI",
+      "RINPTRFNEIG",
+      "UTB",
+      "OD",
+      "TNO",
+      "LELT",
+      "EHT",
+      "SEROTH",
+      "WHO",
+      "OYU",
+      "OGT",
+      "TI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "08c2f30db5927f29a08a54d54274fadbac3cffe5bde6605700a5124304fe5b9a",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 11
+  },
+  {
+   "id": 5,
+   "title": "Elementary",
+   "flavor": "One table, one arrangement that offends nobody, and a toll that rises seat by seat.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 5,
+     "names": [
+      "Maximilian",
+      "Hannah",
+      "Hubert",
+      "Dorothy",
+      "Jonathan"
+     ],
+     "clues": [
+      "Dorothy is not in seat 5.",
+      "Hannah has seat 2.",
+      "Maximilian sits somewhere to the left of Jonathan.",
+      "Jonathan sits somewhere to the left of Dorothy."
+     ],
+     "logic": [
+      [
+       "not_at",
+       "DOROTHY",
+       5
+      ],
+      [
+       "at",
+       "HANNAH",
+       2
+      ],
+      [
+       "left_of",
+       "MAXIMILIAN",
+       "JONATHAN"
+      ],
+      [
+       "left_of",
+       "JONATHAN",
+       "DOROTHY"
+      ]
+     ]
+    }
+   ],
+   "hash": "f09f7a70108b4e699ae8025f731dae30447728df564bdbcfabc5f36099cfc915",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: 221B, Upstairs",
+  "flavor": "Someone underlined a few verses.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 3 v. 6",
+     "Ch. 5 v. 4",
+     "Ch. 2 v. 2",
+     "Ch. 2 v. 5",
+     "Ch. 3 v. 5",
+     "Ch. 3 v. 3",
+     "Ch. 1 v. 3",
+     "Ch. 4 v. 2",
+     "Ch. 5 v. 4",
+     "Ch. 2 v. 2"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 10,
+  "hash": "3d168b1f70d147d4806e6ed7aa18b9263e0038cebe84aa925cdbd3d11c27b6f5",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}

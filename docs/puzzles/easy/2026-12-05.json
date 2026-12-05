@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-05",
+ "difficulty": "easy",
+ "salt": "2026-12-05/easy",
+ "number": 70,
+ "round": "221B, Upstairs",
+ "intro": "The Irregulars have a rack in the corner of 221B built for odd trophies: a row of wooden slots descending in size, each hollow cut to cradle exactly one object and no other. With the detective gone, the one thing on the mantelpiece is a violin whose lowest string has been retuned, and beside it a stack of notes addressed to whoever is clever enough to read them. The senior Irregular taps each envelope against the rack and says a puzzle answer is a thing that knows its own width; it will settle into one slot naturally and refuse all the rest. Once the rack is full, late sun through the window throws a stripe of shade across it, filling the empty notches in a way that feels deliberate. The children are told to copy that shade, not to rearrange it.",
+ "echo": "When you have eliminated the impossible, whatever remains is the answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Dog In The Night",
+   "flavor": "Fill the gaps. What you fill them with is the point.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TE_EGRAM",
+      "CARRI_GE",
+      "FINGERPRI_T",
+      "CANDLES_ICK",
+      "WITN_SS",
+      "LIBRA_Y",
+      "I_SPECTOR"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "c29f4fcd6c74abfdf788d9a97c4ae5d78737345da4c1e96948a6c4d75073bc9b",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Missing letters",
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "A Study In Scarlet",
+   "flavor": "Labels peeled from bottles, in the order they were used.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Li",
+      "P",
+      "Si",
+      "K",
+      "B",
+      "Ar",
+      "Ti",
+      "H",
+      "Ca",
+      "P",
+      "Ar",
+      "Mn"
+     ],
+     "inline": true,
+     "variant": "symbols"
+    }
+   ],
+   "hash": "624d0a3a3dccae29ec023bf1ddb537bbbc650383a00231fb3783681fdaa73f64",
+   "partials": {},
+   "hints": [
+    "Element symbols; each atomic number is a letter position (H = 1 = A).",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Atomic numbers (symbols)",
+   "length": 12
+  },
+  {
+   "id": 3,
+   "title": "The Final Problem",
+   "flavor": "Each colour whispers three characters, if you ask in the right code.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#444545",
+      "#525354",
+      "#414C4B",
+      "#455220"
+     ]
+    }
+   ],
+   "hash": "ab051684b8d0e9ba1ffb5584282185de1f0c79a97c2c2d3e9122b406fd06b33e",
+   "partials": {},
+   "hints": [
+    "Each hex colour code is three ASCII bytes.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Hex colour ASCII",
+   "length": 11
+  },
+  {
+   "id": 4,
+   "title": "Dancing Men",
+   "flavor": "A mosaic at Baker Street was taken apart tile by tile, and all that was kept was the count of each run.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       3,
+       4,
+       4,
+       5,
+       1,
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       5,
+       4,
+       1,
+       1,
+       4,
+       1,
+       1,
+       1,
+       4,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       1,
+       1,
+       1,
+       1,
+       4,
+       5,
+       1,
+       1,
+       5,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       10,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "981274e276ebad6b82c6acc2cc9180f8e820baf990748dba166eda57ecc7a113",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with G."
+   ],
+   "technique": "Nonogram",
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Elementary",
+   "flavor": "Heard through the wall of the next cell: bursts of knocks, always in pairs, and a grid of twenty-five that someone kept in their head.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•",
+       "••"
+      ],
+      [
+       "••••",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••"
+      ]
+     ]
+    }
+   ],
+   "hash": "66beb064c05a4ffc9435f42c74e9161f963283727f0e1207d25e322345fa91a7",
+   "partials": {},
+   "hints": [
+    "Tap code: first burst = row, second = column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Tap code",
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Silver Blaze",
+   "flavor": "The typesetter shook each word like a box of tiles, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "WAHT",
+      "HTE",
+      "CUEIROR",
+      "RIEDCRA",
+      "SWA",
+      "ONT",
+      "OGLD",
+      "RO",
+      "SCSEETR",
+      "UTB",
+      "A",
+      "SGNLIE",
+      "ODWR",
+      "RNAFEMIIG"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "d765096a5354b5bed8841766ea9a9a5da983c945ab22cbb298848ac662b43a18",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: 221B, Upstairs",
+  "flavor": "Pigeonholes, each cut to fit one thing, and some of them marked.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 8,
+      "shade": 3
+     },
+     {
+      "len": 9,
+      "shade": 7
+     },
+     {
+      "len": 11,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 12,
+      "shade": 0
+     },
+     {
+      "len": 7,
+      "shade": 4
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "84416a0b311d4dc6d858e328c9e8fcb8783d8de523edce502711d510269c8b9e",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with D."
+  ]
+ },
+ "described": true
+}

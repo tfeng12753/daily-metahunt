@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-04",
+ "number": 69,
+ "difficulty": "hard",
+ "final": "POLARIS",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Long Night",
+   "answer": "ALBATROSS",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "ALBATROSS",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Frost Smoke",
+   "answer": "ICECAP",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "ICECAP",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Polar Plateau",
+   "answer": "PENGUIN",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "PENGUIN",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Ship's Biscuit",
+   "answer": "FLOE",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "FLOE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Winter Quarters",
+   "answer": "SHACKLETON",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "SHACKLETON",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Farthest South",
+   "answer": "CAIRN",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "CAIRN",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Midnight Sun",
+   "answer": "SOLSTICE",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "SOLSTICE",
+   "mutated": null
+  }
+ ]
+}

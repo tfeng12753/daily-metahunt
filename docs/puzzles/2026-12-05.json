@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-05",
+ "difficulty": "hard",
+ "salt": "2026-12-05",
+ "number": 70,
+ "round": "221B, Upstairs",
+ "intro": "The detective has vanished, and 221B holds only the echo of his step on the stairs and the violin with one string retuned, left where he set it down. The Irregulars come and go without knocking, each leaving a note addressed to whoever is clever enough to read them, and each taking one from the heap by the door, alike only in their plain brown envelopes. The landlady's ledger, left open on the parlour table, shows a month of arrivals and departures, each line bearing just the day and the hour of the bell, the way she has always kept it, though no guest since Tuesday has come or gone. A single gas flame flickers against the fog, and the many little notes rustle in the draft as the Irregulars pass, folding and unfolding them without a word.",
+ "echo": "It is always the person you trusted with the tea.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Five Orange Pips",
+   "flavor": "A snail wrote this.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "IHTROFREWS",
+      "SLETTONODN",
+      "PLOGUOYWTA",
+      "UTT····OUR",
+      "ZHIT···HBU",
+      "ZEOTHERSNO",
+      "LEISWATSOY"
+     ]
+    }
+   ],
+   "hash": "8f91dbf1efbf66152335d6f63b14f8af67f4692007f4988033958b3d7203e25c",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Red-Headed League",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "EHT",
+      "LAFL",
+      "ULHSDO",
+      "RFTOEG",
+      "SAHND",
+      "EHT",
+      "HTSI",
+      "IAGARREC",
+      "OTNI",
+      "RODW",
+      "TOEN",
+      "ORGWN",
+      "AEPESL"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "1102b2a522b951b5cacbb4ed52b33932e41dc8a7ef3416a5ab3db52422aabac6",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Silver Blaze",
+   "flavor": "The typist's hands were fine. Their aim was not. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YKKFJUENF",
+     "big": true,
+     "shift": -1
+    }
+   ],
+   "hash": "ecf81d435dc61795dff70254e213fa35101264df5c5957c929d6f4d0928e6e50",
+   "partials": {
+    "a9bceee9f2066315c2192c0ff93cfeef029d4483744cac59b28f76d4a7d09aae": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands. And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Elementary",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "WEEIN DRTLD AHHCI RRESO LOCEU AGEDE TLATO RCRDA TORET BSNWR ESKRT UAWGS SIORE",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "0d93df0aa971a85e05083cf64ea67877d254f57e83dc1e98ff4e484cc8c7e56c",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "The Empty House",
+   "flavor": "Somebody leaned on a few of these. Half a turn of the wheel and you'd have it.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "852 Hz + 1336 Hz  ×2",
+      "770 Hz + 1209 Hz  ×2",
+      "852 Hz + 1209 Hz  ×2",
+      "697 Hz + 1477 Hz  ×3",
+      "697 Hz + 1336 Hz  ×2",
+      "697 Hz + 1336 Hz  ×1"
+     ],
+     "mono": true
+    }
+   ],
+   "hash": "348e569640c40d05e9af53c89fa20cb387040cec60d251c83169cc3489b0e72c",
+   "partials": {
+    "1c984e21b71cec35e4c5e12bd7ccfcfa6af7a59ef884c75a6c5794a3e5b41c41": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Two frequencies at once is the sound of a phone key being pressed. What letters did those keys carry? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: 221B, Upstairs",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 2, 1 bells",
+     "Day 5, 2 bells",
+     "Day 4, 8 bells",
+     "Day 3, 5 bells",
+     "Day 4, 4 bells",
+     "Day 2, 5 bells",
+     "Day 1, 3 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "4aa48f4fe535104e2468988a890c29af2f20b3a89e7837b5624a6ae1b4172fb0",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

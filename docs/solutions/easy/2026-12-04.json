@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-04",
+ "number": 69,
+ "difficulty": "easy",
+ "final": "AURORA",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Katabatic",
+   "answer": "CHRONOMETER",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "CHRONOMETER",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Farthest South",
+   "answer": "SEXTANT",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "SEXTANT",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Midnight Sun",
+   "answer": "HUSKY",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "HUSKY",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Whiteout",
+   "answer": "ALBATROSS",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "ALBATROSS",
+   "mutated": null
+  }
+ ]
+}
