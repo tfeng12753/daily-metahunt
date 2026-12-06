@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-05",
+ "number": 70,
+ "difficulty": "hard",
+ "final": "CULPRIT",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Five Orange Pips",
+   "answer": "WATSON",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "WATSON",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "The Red-Headed League",
+   "answer": "CARRIAGE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "CARRIAGE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Silver Blaze",
+   "answer": "FOOTPRINT",
+   "mechanism": "Keyboard shift",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "ULLGKIRMG",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Elementary",
+   "answer": "DEERSTALKER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "DEERSTALKER",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "The Empty House",
+   "answer": "HUDSON",
+   "mechanism": "DTMF multi-tap",
+   "transform": "ROT13",
+   "encoded": "UHQFBA",
+   "mutated": null
+  }
+ ]
+}

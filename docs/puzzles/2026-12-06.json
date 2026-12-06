@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-06",
+ "difficulty": "hard",
+ "salt": "2026-12-06",
+ "number": 71,
+ "round": "The Great Work",
+ "intro": "The alchemist's notebook was written so that only a fellow adept could read it. Every page is a different recipe, and every recipe is a lie with one true ingredient. Outside the workroom the watch-keeper keeps his small slate: each change of the bell, one entry, and no more, and the adepts consult it over their balances the way sailors consult a tide. It has hung by the door for thirty years, and nobody has ever asked him why he writes so little. When the notebook's pages are finally gathered, the watch-keeper's slate is the only thing taken from the room along with it.",
+ "echo": "Two glass vessels joined by a beak, where vapour goes to become something purer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "As Above So Below",
+   "flavor": "An inventory, tangled.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the laboratory."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "MOTLASG",
+      "KSALFRO",
+      "TNOOMAL",
+      "ASHESRD",
+      "ARSENIC",
+      "DISTILL",
+      "SERPENT"
+     ],
+     "plain": true,
+     "words": [
+      "ARSENIC",
+      "ASHES",
+      "DISTILL",
+      "FLASK",
+      "GOLD",
+      "MOON",
+      "SALT",
+      "SERPENT"
+     ]
+    }
+   ],
+   "hash": "316cf295270b8c578af39bc04335e056b4edfec512246fd4ec5051cf0644c17e",
+   "partials": {},
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: ARSENIC, ASHES, DISTILL, FLASK, GOLD, MOON, SALT, SERPENT."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Albedo",
+   "flavor": "Bunting on the halyard, and not for a celebration. Unlucky for some, and the same distance either way.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "R",
+      "Z",
+      "O",
+      "R",
+      "E"
+     ]
+    }
+   ],
+   "hash": "abf7abfa6afe22ac714e2272959c23e87b43098da5bda4bddffd8987ed3f01ff",
+   "partials": {
+    "5455519a523678fbce48d027fd333bde6a819c650adbddf58e2b3dc9decf796b": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "The Green Lion",
+   "flavor": "A sentence that came loose from its lines.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "AEMNS",
+      "ATVY",
+      "ENOSST",
+      "DEHIIRU",
+      "ILNNY",
+      "DGSTVW",
+      "AEGHLS",
+      "EENOPR",
+      "AOTW",
+      "DGIWW",
+      "EFOOT",
+      "HHRRR",
+      "DDIOU"
+     ],
+     "mask": [
+      ".....#....#..",
+      "..#....#....#",
+      ".#......#....",
+      "#...#...#....",
+      "#...#....#...",
+      ".#....#....#.",
+      ".#......#####"
+     ]
+    }
+   ],
+   "hash": "bb88589598909848240dbe725977823506341208a14f0bbc30bb77346435a403",
+   "partials": {},
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Emerald Tablet",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "CSTRESE",
+      "SILGEN",
+      "NTO",
+      "DRCAEIR",
+      "FRUNACE",
+      "WSA",
+      "IRCERUO",
+      "TBU",
+      "ETH",
+      "RO",
+      "A",
+      "DWOR",
+      "DGOL",
+      "THAW"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "873fa70e259a0c265fa868a151147410e42e75cf47ac054fb035f19d9d23ebdb",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Aqua Regia",
+   "flavor": "Three characters to a colour, if you ask the right way.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#424953",
+      "#4D5554",
+      "#482020"
+     ]
+    }
+   ],
+   "hash": "322161a2ae9a574b34e90019c21b63f7ceb8e762926ac75b6bbb534e66af8513",
+   "partials": {},
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Great Work",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 1, 5 bells",
+     "Day 3, 3 bells",
+     "Day 2, 4 bells",
+     "Day 2, 2 bells",
+     "Day 2, 3 bells",
+     "Day 5, 2 bells",
+     "Day 4, 6 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "d14b7508e0f601bdbcfc4dc439688f3de1d4d353579f2b12a00ad75ab0af83fd",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

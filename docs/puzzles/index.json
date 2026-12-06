@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-05",
+ "latest": "2026-12-06",
  "puzzles": [
   {
    "date": "2026-09-27",
@@ -834,6 +834,18 @@
     "hard": 5,
     "medium": 5,
     "easy": 6
+   },
+   "medium": true,
+   "easy": true
+  },
+  {
+   "date": "2026-12-06",
+   "number": 71,
+   "round": "The Great Work",
+   "count": {
+    "hard": 5,
+    "medium": 5,
+    "easy": 7
    },
    "medium": true,
    "easy": true

@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-06",
+ "difficulty": "easy",
+ "salt": "2026-12-06/easy",
+ "number": 71,
+ "round": "The Great Work",
+ "intro": "The laboratory's old oak shelf holds a row of pigeonholes, each one cut to the exact size of the object it shelters: a vial, a scrap of vellum, a stopper, a key. No two are alike, and no thing can rest anywhere but its own hollow, though the lab's newest adept has spent an hour this morning trying to squeeze a brass disc into every one. The alchemist's notebook was written so that only a fellow adept could read it: every page is a different recipe, and every recipe is a lie with one true ingredient. The master set down his quill and said the shelf, too, is a kind of text, and its lesson is the same: each thing must be found by measure, not by name, and whatever is left standing in the open spaces will have something to say once every hollow is full.",
+ "echo": "The goddess of the universal remedy was a daughter of Asclepius.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rubedo",
+   "flavor": "Each colour whispers three characters, if you ask in the right code.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#484F4D",
+      "#554E43",
+      "#554C55",
+      "#532020"
+     ]
+    }
+   ],
+   "hash": "907994acd2324d759f56a7e7d78a4142db77bfb768a51d4c9249babea4069b37",
+   "partials": {},
+   "hints": [
+    "Each hex colour code is three ASCII bytes.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Hex colour ASCII",
+   "length": 10
+  },
+  {
+   "id": 2,
+   "title": "Aqua Regia",
+   "flavor": "The adepts tapped this out against the hull: short, long, and the silence in between.",
+   "blocks": [
+    {
+     "type": "glyphs",
+     "groups": [
+      "🜍🜂",
+      "🜂🜍",
+      "🜂",
+      "🜍🜍",
+      "🜂🜂",
+      "🜂🜂🜂",
+      "🜂🜍",
+      "🜂🜍🜂🜂"
+     ],
+     "legend": [
+      "🜍",
+      "🜂"
+     ]
+    }
+   ],
+   "hash": "af7b39d908dca4b0d606613887df7723c54a31d2a5e0738e414fc8e2b488ec53",
+   "partials": {},
+   "hints": [
+    "Morse code: two symbols stand for dot and dash; gaps separate letters.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Morse code",
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "The Green Lion",
+   "flavor": "Everything here has been weighed, not counted.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "6.94",
+      "30.974",
+      "32.06",
+      "32.06",
+      "10.81",
+      "39.95"
+     ],
+     "inline": true,
+     "variant": "masses"
+    }
+   ],
+   "hash": "3a176a57d0106c93df97e1877ddcbe64b3e6103a46a2525c6abc6f044848ec49",
+   "partials": {},
+   "hints": [
+    "Standard atomic masses: identify each element, then use its atomic number as a letter position.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Atomic numbers (by mass)",
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Athanor",
+   "flavor": "A board full of noise, and one horseman who knows exactly where to step.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "ETAMRLPB",
+      "JITYIJRL",
+      "NASQAFHV",
+      "ONRLXZDC",
+      "JELNZRQW",
+      "BVMSBEPE",
+      "RZXBSPNB",
+      "LYTAUWLT"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from f4: Nd3 Ne1 Ng2."
+    }
+   ],
+   "hash": "c634ce99be698fa7ac49f62527200cc4d260fd2d155488d12e368d377984db74",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Knight's path",
+   "length": 3
+  },
+  {
+   "id": 5,
+   "title": "Albedo",
+   "flavor": "Recovered from the shredder in the laboratory. Somebody at least had the decency to note how long each word was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AND",
+      "AYS",
+      "DDE",
+      "EWA",
+      "FLA",
+      "IGH",
+      "IMP",
+      "INS",
+      "ITS",
+      "LAL",
+      "LYS",
+      "MES",
+      "NIN",
+      "ONG",
+      "PLA",
+      "SAG",
+      "SHI",
+      "SK",
+      "TAL",
+      "THE"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (3 7 3 6 2 5 5 3 5 3 2 6 4 5)"
+    }
+   ],
+   "hash": "16575810960fa9b7ec5479e78ec8333b70a62107b37df041dced95bbf0dd487e",
+   "partials": {},
+   "hints": [
+    "The sentence was cut into three-letter fragments (spaces removed) and alphabetised. Reassemble it using the word lengths; it tells you the answer.",
+    "To check you're on track: the answer begins with F."
+   ],
+   "technique": "Shredded sentence",
+   "length": 5
+  },
+  {
+   "id": 6,
+   "title": "The Red King",
+   "flavor": "Place cards, a long table and a host who counts: seat one, first letter; seat two, second letter; and so on down the row.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 4,
+     "names": [
+      "Leander",
+      "Meredith",
+      "Letitia",
+      "Mordecai"
+     ],
+     "clues": [
+      "Exactly one person sits between Meredith and Mordecai.",
+      "Leander sits immediately to the right of Meredith.",
+      "Letitia has seat 1."
+     ],
+     "logic": [
+      [
+       "gap",
+       "MEREDITH",
+       "MORDECAI",
+       1
+      ],
+      [
+       "right_of",
+       "LEANDER",
+       "MEREDITH"
+      ],
+      [
+       "at",
+       "LETITIA",
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "3fcce9ed2eb6fc9ff523ff6d2d92c95b1ed1e629021fc13562a8480839e17f03",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 4
+  },
+  {
+   "id": 7,
+   "title": "Solve Et Coagula",
+   "flavor": "The fence around the laboratory zigzags between five rails. Walk it, don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "THPYR EDNHT IOETP OENWA WEIET NERRE FTIEE AOXLS GHAOD EHLND SHATT BETP",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "fb19b3af9d8d12544f8e59e36afa49b606f94119e35f633a19b00eedc90b2c36",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Great Work",
+  "flavor": "Everything in the laboratory has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 7,
+      "shade": 0
+     },
+     {
+      "len": 4,
+      "shade": 2
+     },
+     {
+      "len": 3,
+      "shade": 2
+     },
+     {
+      "len": 5,
+      "shade": 2
+     },
+     {
+      "len": 10,
+      "shade": 5
+     },
+     {
+      "len": 6,
+      "shade": 4
+     },
+     {
+      "len": 8,
+      "shade": 0
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "0d16bbf6e4bc7ce344e0133254a37991335a7279ae04def9c0550433cd06aa86",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with P."
+  ]
+ },
+ "described": true
+}

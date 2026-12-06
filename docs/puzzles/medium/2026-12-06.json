@@ -1,0 +1,506 @@
+{
+ "date": "2026-12-06",
+ "difficulty": "medium",
+ "salt": "2026-12-06/medium",
+ "number": 71,
+ "round": "The Great Work",
+ "intro": "The alchemist's notebook was written so that only a fellow adept could read it. Every page is a different recipe, and every recipe is a lie with one true ingredient. The adepts copy each recipe into their own working journals before they begin, and they are taught to mark the true ingredient with a small cross in the margin, so the falsehoods can be read at a glance. The margins of the old master's notebook are crowded with these crosses, one for every recipe, each cross drawn by a different hand, each hand copying the last.",
+ "echo": "The adepts' universal solvent takes its name from the first and last letters of three alphabets.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Green Lion",
+   "flavor": "Only the count of each run was kept. It was written down last letter first.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       3,
+       1,
+       1,
+       5,
+       1,
+       1,
+       5,
+       3,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       5,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       1,
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       5,
+       1,
+       1,
+       5,
+       3,
+       1,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       6,
+       1
+      ],
+      [
+       0,
+       31,
+       1
+      ],
+      [
+       0,
+       10,
+       1
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       31,
+       0
+      ],
+      [
+       3,
+       10,
+       0
+      ],
+      [
+       0,
+       7,
+       0
+      ],
+      [
+       2,
+       6,
+       0
+      ],
+      [
+       2,
+       8,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "b500a964331d35ee19f3d0b2a3bfd18b9c6e62fe47dd3f790b151f209d168580",
+   "partials": {
+    "fa8b1fd01a36cc7fcd8c426c616d473f1bf0cc262e749c10e0aa13a153ffe184": "You've decoded it, but it's not finished. One more layer.",
+    "12ca872c55f372db69c9efc93ebd398f87b7e32f4825ecfe38dbc7fd5fd44892": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text.",
+    "Paint by numbers. The picture is written, not drawn. Then one more layer: Read what you get backwards."
+   ],
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Aqua Regia",
+   "flavor": "Dressed overall, and saying far more than hello.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "E",
+      "Z",
+      "M",
+      "B",
+      "E",
+      "R"
+     ]
+    }
+   ],
+   "hash": "0764a654b69802fbe32edb1eee0b706551a8c9221966176fb33f4b1bf32d7e4f",
+   "partials": {
+    "dd0d268cdd73eee092d580fde861dba8fabf165ef0928c550575377fdb32e14a": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?",
+    "International maritime signal flags: one letter each, left to right."
+   ],
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "As Above So Below",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "☀☁✚ ♥♪☾☀ ☀☁☆■♦ ☀☁✚ ♠✈✚○♪☀♠○ ☀◇✈✚♫ □✚▼♠○✚ ☀☁✚ ♥☆■✚ ★✚■☀ ♫✚♪♫ ★♪☾ ♪■☀☆♠✿♠■◇",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "713e22c2323be4a0210eb7fa9104f8864b5d35d7f039f643c5c02d0d6b2e2604",
+   "partials": {
+    "b1d6a8ec658c9212bd40fb3603d2bc73bf2ed54258e27e671cb350a147a5a9fe": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Rubedo",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AND",
+      "AYS",
+      "DDE",
+      "E",
+      "EWA",
+      "IGH",
+      "IMP",
+      "INS",
+      "ITS",
+      "LAL",
+      "LYS",
+      "MES",
+      "NIN",
+      "ONG",
+      "PES",
+      "PLA",
+      "SAG",
+      "SHI",
+      "TAL",
+      "THE",
+      "TTL"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (3 7 3 6 2 5 5 3 5 3 2 6 4 7)"
+    }
+   ],
+   "hash": "4bc83b61ba10ffa10e3a5641ab68c181c33424c177fd950e9c5cc8897d4f2bb5",
+   "partials": {
+    "9eb5b5df53d9a8f0277b3556b1744cd9256056771e14d005aa95786e3f913854": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Nigredo",
+   "flavor": "A strip of paper full of holes, seven across.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "e56cdb7b6b8643c6749a573427a24796ae1125eb4b84dddd7ff58f17d0436a31",
+   "partials": {
+    "e4e175e76400b2e296cc26eb9b7ee8a0168df39bfec6dbbed04ae7d0c19bb544": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for?",
+    "Seven-bit ASCII: a hole is 1, the leftmost hole is the highest bit."
+   ],
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Great Work",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 5,
+  "hash": "04a6416bf5706b86efb61933c6f65512b025b89b105a3dc497c34d7206bdf9f3",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

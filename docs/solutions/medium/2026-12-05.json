@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-05",
+ "number": 70,
+ "difficulty": "medium",
+ "final": "CONFESSION",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Speckled Band",
+   "answer": "LESTRADE",
+   "mechanism": "Tap code (audio)",
+   "transform": null,
+   "encoded": "LESTRADE",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Dancing Men",
+   "answer": "SNUFFBOX",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "SNUFFBOX",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Empty House",
+   "answer": "INSPECTOR",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "INSPECTOR",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Final Problem",
+   "answer": "FINGERPRINT",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "FINGERPRINT",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Elementary",
+   "answer": "MANOR",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "MANOR",
+   "mutated": null
+  }
+ ]
+}

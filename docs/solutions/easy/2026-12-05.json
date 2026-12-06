@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-05",
+ "number": 70,
+ "difficulty": "easy",
+ "final": "DEDUCE",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Dog In The Night",
+   "answer": "LANTERN",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "LANTERN",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "A Study In Scarlet",
+   "answer": "CONSERVATORY",
+   "mechanism": "Atomic numbers (symbols)",
+   "transform": null,
+   "encoded": "CONSERVATORY",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Final Problem",
+   "answer": "DEERSTALKER",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "DEERSTALKER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Dancing Men",
+   "answer": "GARDENER",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "GARDENER",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Elementary",
+   "answer": "BUTLER",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "BUTLER",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Silver Blaze",
+   "answer": "MAGNIFIER",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "MAGNIFIER",
+   "mutated": null
+  }
+ ]
+}
