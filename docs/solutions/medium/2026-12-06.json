@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-06",
+ "number": 71,
+ "difficulty": "medium",
+ "final": "AZOTH",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Green Lion",
+   "answer": "PHOENIX",
+   "mechanism": "Nonogram",
+   "transform": "Reversal",
+   "encoded": "AXINEOHP",
+   "mutated": "PHOENIXA"
+  },
+  {
+   "id": 2,
+   "title": "Aqua Regia",
+   "answer": "EMBER",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "EZMBER",
+   "mutated": "EZMBER"
+  },
+  {
+   "id": 3,
+   "title": "As Above So Below",
+   "answer": "ANTIMONY",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "ANTIOMONY",
+   "mutated": "ANTIOMONY"
+  },
+  {
+   "id": 4,
+   "title": "Rubedo",
+   "answer": "PESTLE",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "PESTTLE",
+   "mutated": "PESTTLE"
+  },
+  {
+   "id": 5,
+   "title": "Nigredo",
+   "answer": "BELLOWS",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "BELLHOWS",
+   "mutated": "BELLHOWS"
+  }
+ ]
+}

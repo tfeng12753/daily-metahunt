@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-06",
+ "number": 71,
+ "difficulty": "hard",
+ "final": "ALEMBIC",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "As Above So Below",
+   "answer": "MORTAR",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "MORTAR",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Albedo",
+   "answer": "EMBER",
+   "mechanism": "Maritime signal flags",
+   "transform": "ROT13",
+   "encoded": "RZORE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Green Lion",
+   "answer": "SILVER",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "SILVER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Emerald Tablet",
+   "answer": "FURNACE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "FURNACE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Aqua Regia",
+   "answer": "BISMUTH",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "BISMUTH",
+   "mutated": null
+  }
+ ]
+}

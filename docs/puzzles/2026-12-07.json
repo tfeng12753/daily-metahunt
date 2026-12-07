@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-07",
+ "difficulty": "hard",
+ "salt": "2026-12-07",
+ "number": 72,
+ "round": "Isobars",
+ "intro": "The weather station on the summit has been automated for forty years, and the forecasters who once lived up here left their marks everywhere, even in the automation. This morning the printer woke up and produced something that is definitely not a forecast, and the duty forecaster found it still warm, curled at the edge like a leaf after a frost. By the radio desk the tea trolley has been parked for as long as anyone remembers, its little compartments cut out of the wood so each cup, saucer and spoon has a place that fits it alone, and nobody has dared to rearrange what the old crew left. Outside, the wind does what it likes, but inside everything stays put, each thing settling into the hollow that was shaped for it, as though the station itself is deciding where each new thing belongs.",
+ "echo": "Poe sent a fisherman down a whirlpool off the coast of Norway.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Occluded Front",
+   "flavor": "Bunting on the halyard, and not for a celebration.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "H",
+      "A",
+      "I",
+      "L"
+     ]
+    }
+   ],
+   "hash": "5e1411a20e95c7309966a127124fd8b264c72be46e48653d25a4f8012d901a34",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Rain Shadow",
+   "flavor": "Lord Playfair's friend got the credit, but the square is built from whatever is written above it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "LB CM IR PZ LB NS KQ DC FX CA SM HI QZ MF OH FG HI KM DC PR AG DG SQ EM DE DN BK RM PH WI",
+     "wide": true
+    }
+   ],
+   "hash": "cb1966c10f3a10a5315d3c724a681136ede5ed38ed6dbf832508826484794f63",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Beaufort Twelve",
+   "flavor": "Everything fell straight down, and landed in the right column.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "EGINNOS",
+      "DEEOORS",
+      "BDT",
+      "AJOT",
+      "DHNTUW",
+      "EEHSYY",
+      "AIOT",
+      "ENPST",
+      "EHORX",
+      "EFINP",
+      "AEERTZ",
+      "CEORV",
+      "ATW"
+     ],
+     "mask": [
+      "......#......",
+      "..#......#..#",
+      "...#....#...#",
+      "..#...#.....#",
+      "..#....#...#.",
+      "...#.........",
+      "..###########"
+     ]
+    }
+   ],
+   "hash": "9f9211fe8bef4b9a9b7768a91f3de4c34317437e6e163ca55766061652ba013c",
+   "partials": {},
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Anvil Cloud",
+   "flavor": "Each entry picked up a hitchhiker on the way. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ERWZEEB",
+      "TVAMLCIE",
+      "ESRTDFCAO",
+      "HIINKTGNGL",
+      "UIHTDYMLI",
+      "BWRRONAI",
+      "RSREUMESP",
+      "RAOEBTGMER"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "00463e10bcd6209041f84677321ff66f57beaa22ec5e49de40806a175474342e",
+   "partials": {
+    "eee5b5c7abd273606d8d26e550c35d2438d03666013e416be6f969d2039e6d05": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Squall Line",
+   "flavor": "A sentence in disguise, and not a very good disguise.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "DRN CEJD DRUQB DRN PVNSEDPS DOVNW XNIPSN DRN CUQN HNQD WNEW HEJ EQNTPTNDNS",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "c24b14c3c662eb4898ff788e2b073e1b8c006951e7bf76c248a72654a327b7d2",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Veering",
+   "flavor": "Take stock of everything you recognise.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the weather station."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "CIRRUSS",
+      "LTSUGEE",
+      "CLIMATE",
+      "TRABOSI",
+      "ELZZIRD",
+      "WOBNIAR",
+      "SULUMUC"
+     ],
+     "plain": true,
+     "words": [
+      "CIRRUS",
+      "CLIMATE",
+      "CUMULUS",
+      "DRIZZLE",
+      "GUST",
+      "ISOBAR",
+      "RAINBOW"
+     ]
+    }
+   ],
+   "hash": "c533d4e86e664e1bb660c6939cea3528037bede42734cd04462cb199ea5bc8dc",
+   "partials": {},
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: CIRRUS, CLIMATE, CUMULUS, DRIZZLE, GUST, ISOBAR, RAINBOW."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Eye Of The Storm",
+   "flavor": "Count everything. Then count again, differently. Unlucky for some, and the same distance either way.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Legs on an insect",
+      "Wheels on a unicycle",
+      "Humps on a Bactrian camel",
+      "Years in a decade",
+      "Lines in a villanelle",
+      "Years of marriage marked by a silver anniversary",
+      "Lines in a sonnet",
+      "Hours in a day",
+      "Holes on a full golf course"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "59a04e2a1dac4db330d08711b39f82d82763870025805da88abd4171ed55f5ce",
+   "partials": {
+    "7168d24884678dc2dd1dae572ffa0630d29e2a1b6f98a1b5dfd14e552cdac5e2": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Inversion",
+   "flavor": "Walk the fence; don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "THPYR EDHTI OETPO ENWAW ETNER REFTI EEAGL SGHAO DEHLN DSOAT TBETF",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "0c5a5dda0732f2e819508fde238272cbe3b495ecddb07b984a5c8e7e6209ef5f",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Dew Point",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TEH",
+      "FI",
+      "ISTH",
+      "NSRWAE",
+      "FUNOD",
+      "OYU",
+      "EARD",
+      "HWICH",
+      "ADLYARE",
+      "ENTH",
+      "EVAH",
+      "CNTEESEN",
+      "SI",
+      "SINBUM",
+      "ACN",
+      "OYU"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "5e31f981dd7f861646c6902cf3d35aa31921638e2330234d1fb010e216f57f11",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Isobars",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 2
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 5,
+      "shade": 2
+     },
+     {
+      "len": 7,
+      "shade": 2
+     },
+     {
+      "len": 9,
+      "shade": 0
+     },
+     {
+      "len": 8,
+      "shade": 7
+     },
+     {
+      "len": 11,
+      "shade": 6
+     },
+     {
+      "len": 3,
+      "shade": 1
+     },
+     {
+      "len": 10,
+      "shade": 3
+     }
+    ]
+   }
+  ],
+  "length": 9,
+  "hash": "abba5ac3349c668a9d39151a018b0c831a2b4004698146946b372624fc14ceed",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-07",
+ "difficulty": "easy",
+ "salt": "2026-12-07/easy",
+ "number": 72,
+ "round": "Isobars",
+ "intro": "The weather station on the summit has been automated for forty years, but this morning its printer woke up and produced something that is definitely not a forecast. The old night forecaster used to keep the returns on a board, each slip pinned beneath the heading it arrived with and the whole board kept in alphabetical order by those headings. I have done the same with the printer's output, sliding each slip into the slot its heading demands. Read the board from the first heading to the last, and let the place of each slip in that row tell you which letter of its answer to keep.",
+ "echo": "Prospero raised one to bring his enemies ashore.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Occluded Front",
+   "flavor": "Somebody shook the sentence and all the letters fell to the bottom of their columns.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "NORS",
+      "DGHNTT",
+      "EEHIOS",
+      "EMTU",
+      "BFLP",
+      "ADLTUW",
+      "EHLRS",
+      "AELOT",
+      "HNS",
+      "EGIIW",
+      "NOS",
+      "FHRT",
+      "ADNOO"
+     ],
+     "mask": [
+      "......#....#.",
+      "...#....#....",
+      "#...#.....#..",
+      "...#......#..",
+      "....#...#....",
+      "#......######"
+     ]
+    }
+   ],
+   "hash": "add8e005ced2aaebbe9cb1eaea48366e2a7ebaa8224ab575375f0d51c4c5aca5",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with N."
+   ],
+   "technique": "Drop quote",
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Low Pressure",
+   "flavor": "All the right letters, all in the right words, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "UOYR",
+      "AERSWN",
+      "RFO",
+      "TISH",
+      "ZELZPU",
+      "SI",
+      "WAEVHTAE",
+      "UBT",
+      "OD",
+      "TNO",
+      "LTEL",
+      "HET",
+      "SRETOH",
+      "HWO",
+      "YUO",
+      "TGO",
+      "TI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "ebaea6d6f9be3ce745370b5e4eafb7c63ae9d41a5d5721342b76fa02c69b59ea",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "Red Sky At Night",
+   "flavor": "Everything here has been weighed, not counted.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "44.956",
+      "26.982",
+      "4.003",
+      "39.95",
+      "10.81",
+      "24.305",
+      "24.305",
+      "1.008"
+     ],
+     "inline": true,
+     "variant": "masses"
+    }
+   ],
+   "hash": "3bf4d14c0c0615d78c3a2481f756a9cdcfea96c9d24516f40087e5965aae5ea5",
+   "partials": {},
+   "hints": [
+    "Standard atomic masses: identify each element, then use its atomic number as a letter position.",
+    "To check you're on track: the answer begins with U."
+   ],
+   "technique": "Atomic numbers (by mass)",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Wind Chill",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "O.TAMJ.RB",
+      "B.I...J.M",
+      "A.....TO.",
+      ".I..JBM..",
+      "J.B.ITR..",
+      ".....E...",
+      "..RIO..JT",
+      "T..JBRE..",
+      ".MJ.TA.BR"
+     ],
+     "alphabet": "ABEIJMORT",
+     "marks": [
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    }
+   ],
+   "hash": "ab44c27f05454d54e8218c7a1b2bb666e8b6ca59a9e1381e5713a27868add916",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Letter sudoku",
+   "length": 9
+  },
+  {
+   "id": 5,
+   "title": "Squall Line",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "♪☀♣ ▽♣○○☁☂♣ ♦☁○ ☀♥✚✚♣☆ ♥☆ □✿☁♥☆ ○♥☂☀♪ ☁✿✿ ☁✿△☆☂ ☁☆✚ ♥♪ ○♥▽□✿♠ ○☁♠○ ☾♥▲▲✈○",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "a7bc392a374263f84720133044d7c338e406bb17939f063205e625970bac5bf5",
+   "partials": {},
+   "hints": [
+    "Each symbol stands for one letter (a simple substitution); word breaks are kept. Solve the sentence; it tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Symbol cryptogram",
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Inversion",
+   "flavor": "Someone wrote this out in a zigzag across two lines of the ledger, then copied each line out in turn.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NBDEP CEAYN TGTHS ASTER ZIJSO EODHR OEEOO YXETD NOEOE TIFRO HPIES UTNWR TEMMT R",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "6172cf3c911b610b6baf8edc05f55fb276fe34e7c35230927297641b7a9dc7cc",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 11
+  },
+  {
+   "id": 7,
+   "title": "Rain Shadow",
+   "flavor": "Everything at the weather station got thrown in the tumble dryer, and every item came out with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ZDLBZIDAR",
+      "DRREAA",
+      "WETELS",
+      "EEMTMERNAPO",
+      "WELNFSOKOA",
+      "RUIGDTHO",
+      "THNNEDRU",
+      "WAIORTBN"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "b0870c433b1d1f545e134ef31e052a9d1da7d5c39c14a8ff306e2c43a2d6523a",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: Isobars",
+  "flavor": "File everything the way an archivist would, by its heading. Then walk down the drawer.",
+  "blocks": [],
+  "length": 7,
+  "hash": "6ede79b68335baa211ee01563c63a853fa653e4e33aaf785e0ef95fc0cddddfe",
+  "hints": [
+   "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+   "To check you're on track: the final answer begins with T."
+  ]
+ },
+ "described": true
+}

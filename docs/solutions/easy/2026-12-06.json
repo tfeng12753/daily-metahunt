@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-06",
+ "number": 71,
+ "difficulty": "easy",
+ "final": "PANACEA",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rubedo",
+   "answer": "HOMUNCULUS",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "HOMUNCULUS",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Aqua Regia",
+   "answer": "ANTIMONY",
+   "mechanism": "Morse code",
+   "transform": null,
+   "encoded": "ANTIMONY",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Green Lion",
+   "answer": "COPPER",
+   "mechanism": "Atomic numbers (by mass)",
+   "transform": null,
+   "encoded": "COPPER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Athanor",
+   "answer": "SUN",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "SUN",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Albedo",
+   "answer": "FLASK",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "FLASK",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "The Red King",
+   "answer": "LEAD",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "LEAD",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Solve Et Coagula",
+   "answer": "PHOENIX",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "PHOENIX",
+   "mutated": null
+  }
+ ]
+}

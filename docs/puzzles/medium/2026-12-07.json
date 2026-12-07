@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-07",
+ "difficulty": "medium",
+ "salt": "2026-12-07/medium",
+ "number": 72,
+ "round": "Isobars",
+ "intro": "The weather station on the summit has been automated for forty years, and the forecasters come up only to oil the hinges and drink the thin tea. This morning its printer woke up and produced something that is definitely not a forecast: a sheet of paper with a title from the shelf, then another, then another, each in the same neat type. Old Miss Venn, who has kept the station's ledger for longer than anyone can remember, set it down beside her book. Every line in that book is two numbers, a place in the rack and a mark on the scale. The printer's sheets smell of warm toner, and the wind outside has started to comb the antenna wires into straight lines.",
+ "echo": "The Taíno named it after a god of chaos.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Beaufort Twelve",
+   "flavor": "It never travels in a straight line, and neither does the truth.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "GSTZFTNB",
+      "PJRTMXLO",
+      "TTMSEZVC",
+      "SPEYDLDM",
+      "FZUNSAMR",
+      "CRNMWWRQ",
+      "AIVHAHQQ",
+      "MJTERLZN"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a5: Nb7 Nc5 Nd7 Nb8 Na6 Nc7 Ne6 Nf4 Nh5."
+    }
+   ],
+   "hash": "e43f28ae29432f7f7494549102c83d38c974eb45966a8006ef561f6da2c7601d",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 9
+  },
+  {
+   "id": 2,
+   "title": "Squall Line",
+   "flavor": "It goes round and round, and only gets anywhere in the middle.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "TDEPYTR",
+      "HBAEDTO",
+      "EED·ENT",
+      "LFW·LEA",
+      "AOA·ZWR",
+      "SRS·ZEE",
+      "TEDRINP",
+      "TTHELIO",
+      "HINGTHE"
+     ]
+    }
+   ],
+   "hash": "ff89eed6a155f600577ba5bc679f8ecb2b3d7b8f7462b950672ff959ab83fada",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would.",
+    "Start in one corner and spiral inward along the edges; one corner and one direction read as a sentence."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Inversion",
+   "flavor": "The spaces, at least, are honest.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "RQZ AZIIDSZ EDI QOPPZY OY BCDOY IOSQR DCC DCGYS DYP OR IOABCF IDFI RQKYPZV",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "832d2ea5a030b2b2d9e27e6730b21f710a9bc3db02cabbf7dbcfaf07e2ed303b",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Anvil Cloud",
+   "flavor": "What the teletype said, before anyone could read it.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "566a964c4c797534432dd2efa52bbd0ec5c9e9a0ba2c6fd44b64516171273808",
+   "partials": {},
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for?",
+    "Seven-bit ASCII: a hole is 1, the leftmost hole is the highest bit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Wind Chill",
+   "flavor": "Small numbers, none above sixty-three. What matters is what's raised. Whoever transcribed it held the alphabet up to a mirror.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      45,
+      23,
+      10,
+      10,
+      11,
+      19
+     ]
+    }
+   ],
+   "hash": "6381a552164c166d0cbe5407def4b1524373bc709fb1551eb161b77bd71a5b83",
+   "partials": {
+    "bbb81b77496509c778e64217cd56d834a7c6553938f18946a80dd042e0d72536": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Write each number in binary. Six yes-or-no choices: is there an alphabet built from exactly that? And if what you get still isn't a word, reread the flavour text.",
+    "Braille: each bit is one of the six dots (1, 2, 4 down the left column; 8, 16, 32 down the right). Then one more layer: Turn the alphabet end to end: A for Z, B for Y."
+   ],
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Isobars",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 3, 2 bells",
+     "Day 4, 6 bells",
+     "Day 5, 3 bells",
+     "Day 5, 3 bells",
+     "Day 2, 3 bells",
+     "Day 5, 1 bells",
+     "Day 1, 8 bells",
+     "Day 3, 4 bells",
+     "Day 3, 6 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 9,
+  "hash": "60817fbdbaef5b67dffe31b9d008e9dbe97fa71ffcbde1189648efe9b305deb2",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}
