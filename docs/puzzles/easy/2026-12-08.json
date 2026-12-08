@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-08",
+ "difficulty": "easy",
+ "salt": "2026-12-08/easy",
+ "number": 73,
+ "round": "Cold Storage, Freezer B",
+ "intro": "In the sequencing lab's Freezer B, the morning after someone left the minus-eighty open, frost has silvered the door frame and the postdocs move like people apologising for the same small crime. Half the racks are ruined, and the other half hum with voices, each sample reciting its own long sentence in the dark. On the bench beside the key log sits a ledger no one remembers starting, and every entry is two numbers in the same biro, as if the page itself is keeping score of the damage. The postdocs keep glancing at it while they sort the ruined tubes, and one has begun saying the ledger might be the only thing in the room that knows what to listen for. The numbers always pair a sample with a place in its sentence, but nobody has written down which place they mean.",
+ "echo": "The whole library, every volume, copied into every room of the house.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Silent Substitution",
+   "flavor": "Someone wrote this out in a zigzag across four lines of the ledger, then copied each line out in turn.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EOTIN RHYTH ENVGO NEWTI GODTE DONFT IGIOE YDUNS HSLWA DWRUA RMSAS XRHDA ENOWO PE",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "5154d2a81e3d0a7886e99bb443503a91d526825d0a4d8a8489f33699b7dbe9ee",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with E."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "Backup Copy",
+   "flavor": "Two forward, one across. Remember where you land.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "MXXTMEGR",
+      "QKGFSHEV",
+      "LVEYLEUU",
+      "JZUUPCDT",
+      "XQVNQTGG",
+      "SOEXUSCY",
+      "ZLSQSTTJ",
+      "VLXNSXIH"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a7: Nc6 Nd4 Nb5 Nd6 Ne8 Ng7."
+    }
+   ],
+   "hash": "513197d9f42ca5531c200fdb1cf6f662f0f87edecebc2056444037776ef4138d",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with E."
+   ],
+   "technique": "Knight's path",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Point Mutation",
+   "flavor": "Seat them correctly first. Then each guest owes you the letter of their name that matches their seat number.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Fabian",
+      "Ferdinand",
+      "Charles",
+      "Gustav",
+      "Duncan",
+      "Kathleen",
+      "Leander"
+     ],
+     "clues": [
+      "Exactly one person sits between Charles and Ferdinand.",
+      "Exactly 2 people sit between Kathleen and Leander.",
+      "Charles sits immediately to the right of Duncan.",
+      "Exactly 4 people sit between Fabian and Gustav.",
+      "Ferdinand and Kathleen are not neighbours.",
+      "Duncan sits somewhere between Gustav and Leander."
+     ],
+     "logic": [
+      [
+       "gap",
+       "CHARLES",
+       "FERDINAND",
+       1
+      ],
+      [
+       "gap",
+       "KATHLEEN",
+       "LEANDER",
+       2
+      ],
+      [
+       "right_of",
+       "CHARLES",
+       "DUNCAN"
+      ],
+      [
+       "gap",
+       "FABIAN",
+       "GUSTAV",
+       4
+      ],
+      [
+       "apart",
+       "FERDINAND",
+       "KATHLEEN"
+      ],
+      [
+       "between",
+       "GUSTAV",
+       "DUNCAN",
+       "LEANDER"
+      ]
+     ]
+    }
+   ],
+   "hash": "a11c9cd3ceab75ff2959706349e87a15d6b4734b9c17139f2c2c9662948a2f7c",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with G."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Open Reading",
+   "flavor": "Every part described by its first two stripes, and nothing else.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "brown–red",
+      "black–white",
+      "black–violet",
+      "black–brown",
+      "brown–white",
+      "black–green"
+     ]
+    }
+   ],
+   "hash": "a32830a6fd23d1a4f033e4184e51e907704976b67249327d1b535bd5d791b71f",
+   "partials": {},
+   "hints": [
+    "Resistor colour code: each pair of colours is two digits (black 0 … white 9), a letter position.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Resistor colour code (written)",
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Cold Storage, Freezer B",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell. Every day was one of your puzzles.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 4, 3 bells",
+     "Day 2, 1 bells",
+     "Day 2, 2 bells",
+     "Day 1, 3 bells",
+     "Day 2, 5 bells",
+     "Day 3, 7 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "7c388e4fb85bc18bd298f05bc382646036d0b2e4a751ffee042fd3f27873eddc",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with G."
+  ]
+ },
+ "described": true
+}

@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-07",
+ "latest": "2026-12-08",
  "puzzles": [
   {
    "date": "2026-09-27",
@@ -858,6 +858,18 @@
     "hard": 9,
     "medium": 5,
     "easy": 7
+   },
+   "medium": true,
+   "easy": true
+  },
+  {
+   "date": "2026-12-08",
+   "number": 73,
+   "round": "Cold Storage, Freezer B",
+   "count": {
+    "hard": 7,
+    "medium": 5,
+    "easy": 4
    },
    "medium": true,
    "easy": true

@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-08",
+ "difficulty": "hard",
+ "salt": "2026-12-08",
+ "number": 73,
+ "round": "Cold Storage, Freezer B",
+ "intro": "The minus-eighty door stood open all night and nobody in Freezer B admits to it. By morning the racks are sweating, the nitrogen hiss has gone thin, and the sample boxes are split: half ruined, half talking in low voices over the intercom. The postdocs move between benches and cold store as if nothing has changed, and still, in every crate they open, find one extra tube wedged beneath the tray. They lift it out and set it with the rest, then go back to the bench as though the freezer had behaved itself. Outside the lab the corridor smells of disinfectant and warm agar, and the ruined half stays silent under its ice.",
+ "echo": "A few of the mice in cage four are two animals at once, and perfectly happy about it.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Wild Type",
+   "flavor": "The typist's hands were fine. Their aim was not.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "XUHPYRV",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "2b54e0c0817f7a6eceb53918908f90b01d90d709c53518ef90b8194eb9f02499",
+   "partials": {
+    "6e0e5a8d31bcf2ef165da21effcd7cbe0c379930acd1d7dfcb81d137a2c9c894": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Knockout",
+   "flavor": "Everything came out of the wash with a little something extra. The tape was spooled back onto the wrong reel.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TTIARE",
+      "ONMTROREP",
+      "ONQEESUCE",
+      "RILHUAC",
+      "MTSTISOI",
+      "OEMSROPSCIC",
+      "SAIEINK",
+      "OOREMSCHMHO"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "9c9517a792fdb5458cd6d2426dc76921dfe28845419ae705f4fbd710a66ef8d9",
+   "partials": {
+    "7a6da6a70b85bbafee2991f04ceca3946bb05d900bd4c37df343420c74c47066": "You've decoded it, but it's not finished. One more layer.",
+    "ac7e40d772021d48d302d6615045016674be3d3a61db188d0bf4a9f01f95f4d1": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Silent Substitution",
+   "flavor": "No duplicates anywhere.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      "M..P..",
+      "......",
+      "I.E.MD",
+      "......",
+      ".T...M",
+      ".E..P."
+     ],
+     "alphabet": "DEIMPT",
+     "marks": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "89fe700b3cb955f11486c9c5571a08b1dae678fea554c35c675d61f03209c6ac",
+   "partials": {
+    "a4f2e92f8198190345a169942323b359749a6fd550bf310f9a2beaccf713b296": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Reading Frame",
+   "flavor": "Pairs of numbers pencilled in the margin.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Someone left the minus-eighty open overnight. Half the samples are ruined; the other half have started talking.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "7.2",
+      "16.7",
+      "1.7",
+      "4.1",
+      "17.6",
+      "4.7",
+      "1.6",
+      "3.3"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "16b868f0fb34a1aed8f18131e96968982861c5eb3b53d2544482afaabca972be",
+   "partials": {
+    "4b22bcb06d3097559a20de9dc9ab10072285773f8728586e5c5e2fd54a4923d5": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Point Mutation",
+   "flavor": "Two kinds of footprint on the sand, in no particular hurry. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "glyphs",
+     "groups": [
+      "🧪",
+      "🧪🧪🧪",
+      "🧪🧬",
+      "🧪",
+      "🧬🧬🧪",
+      "🧪🧪",
+      "🧪🧬🧪🧪"
+     ],
+     "legend": [
+      "🧪",
+      "🧬"
+     ]
+    }
+   ],
+   "hash": "3dfc58c12a517401bebdf2f867954dd7c166cdb2ea22a8ae0223ce514d20a20a",
+   "partials": {
+    "7098c890754512fe34c1d7b45bbc9d9d5191f6a7bc712dab2c6361ad12ae54a5": "You've decoded it, but it's not finished. One more layer.",
+    "794e545c6e94f48f3d64f884d1b2496990ec36b048070133b051ae636e3b3dcd": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only two kinds of mark, in groups of one to four. Which old alphabet is built from exactly that? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Stop Codon",
+   "flavor": "The spaces, at least, are honest.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "VEFH HEG DLKJRGJ DFJJRGN VFI CLH SLWN LJ IGDJGHI MKH F IRCSWG VLJN YJJLHGRC",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "4e6f3a58cc1f4d59c3f8a20d28f5e59efa220cc6ff32c4b67604ece7756a64a2",
+   "partials": {
+    "090fb57b0ad0f078a6035989bc87146bd734a2c2317cd8073ff429e0b338c3f6": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Open Reading",
+   "flavor": "Matter, counted, and then spelled.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      75,
+      15,
+      3,
+      20,
+      85,
+      53,
+      8,
+      7
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "dcfea7373bf8d58828a109feb01e827492aef9974e9807efcc7d45c1a2656652",
+   "partials": {
+    "9e2dfc51af9bbb34d3758f02a517cded1382edce0c6457045ec5952542f1635a": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Cold Storage, Freezer B",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 7,
+  "hash": "233437c39ea8fa7e910bb11fc89f26eda0c59d92760b07ec931c2e3dbe24dd2d",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?"
+  ]
+ },
+ "described": true
+}

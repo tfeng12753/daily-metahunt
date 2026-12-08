@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-07",
+ "number": 72,
+ "difficulty": "easy",
+ "final": "TEMPEST",
+ "metaType": "title_diagonal",
+ "explain": "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Occluded Front",
+   "answer": "NIMBUS",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "NIMBUS",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Low Pressure",
+   "answer": "HEATWAVE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "HEATWAVE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Red Sky At Night",
+   "answer": "UMBRELLA",
+   "mechanism": "Atomic numbers (by mass)",
+   "transform": null,
+   "encoded": "UMBRELLA",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Wind Chill",
+   "answer": "BAROMETER",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "BAROMETER",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Squall Line",
+   "answer": "CIRRUS",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "CIRRUS",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Inversion",
+   "answer": "THERMOMETER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "THERMOMETER",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Rain Shadow",
+   "answer": "DEWPOINT",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "DEWPOINT",
+   "mutated": null
+  }
+ ]
+}

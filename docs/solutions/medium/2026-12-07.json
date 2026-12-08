@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-07",
+ "number": 72,
+ "difficulty": "medium",
+ "final": "HURRICANE",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Beaufort Twelve",
+   "answer": "JETSTREAM",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "JETSTREAM",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Squall Line",
+   "answer": "DRIZZLE",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "DRIZZLE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Inversion",
+   "answer": "THUNDER",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "THUNDER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Anvil Cloud",
+   "answer": "PRESSURE",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "PRESSURE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Wind Chill",
+   "answer": "CIRRUS",
+   "mechanism": "Braille as numbers",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "XRIIFH",
+   "mutated": null
+  }
+ ]
+}

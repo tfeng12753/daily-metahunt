@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-07",
+ "number": 72,
+ "difficulty": "hard",
+ "final": "MAELSTROM",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Occluded Front",
+   "answer": "HAIL",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "HAIL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Rain Shadow",
+   "answer": "BALLOON",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "BALLOON",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Beaufort Twelve",
+   "answer": "WEATHERVANE",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "WEATHERVANE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Anvil Cloud",
+   "answer": "DEWPOINT",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "WVDKLRMG",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Squall Line",
+   "answer": "ANEMOMETER",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "ANEMOMETER",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Veering",
+   "answer": "SLEET",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "SLEET",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Eye Of The Storm",
+   "answer": "SNOWFLAKE",
+   "mechanism": "Number trivia",
+   "transform": "ROT13",
+   "encoded": "FABJSYNXR",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Inversion",
+   "answer": "FOG",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "FOG",
+   "mutated": null
+  },
+  {
+   "id": 9,
+   "title": "Dew Point",
+   "answer": "NIMBUS",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "NIMBUS",
+   "mutated": null
+  }
+ ]
+}

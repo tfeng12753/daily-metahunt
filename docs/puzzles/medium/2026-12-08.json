@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-08",
+ "difficulty": "medium",
+ "salt": "2026-12-08/medium",
+ "number": 73,
+ "round": "Cold Storage, Freezer B",
+ "intro": "The minus-eighty had been left open overnight, so the postdocs spent the morning sorting Freezer B into the ruined half and the surviving half, and the survivors, once they thawed, would not stop talking. The two halves went back into the same shipping crates from the sequencing run, and each crate had one packing slip that did not match its tubes. The mismatched slips were left on the lids, all facing the same way, until the lids looked like a little card catalogue with no one to read it. The postdocs kept moving samples past the crates and did not decide whether the slips were important. A crate that arrives with one extra paper has arrived with a message.",
+ "echo": "Two railings, one staircase, and a photograph in 1952 that someone else took.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Backup Copy",
+   "flavor": "Confetti, alphabetised.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AND",
+      "AYS",
+      "CEN",
+      "DDE",
+      "EWA",
+      "GE",
+      "IFU",
+      "IGH",
+      "IMP",
+      "INS",
+      "ITS",
+      "LAL",
+      "LYS",
+      "MES",
+      "NIN",
+      "ONG",
+      "PLA",
+      "SAG",
+      "SHI",
+      "TAL",
+      "THE",
+      "TRH"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (3 7 3 6 2 5 5 3 5 3 2 6 4 11)"
+    }
+   ],
+   "hash": "e156a17f2d0359d5e5c555f4bb9530bd1a11b837eae191fb044dafa6189720a0",
+   "partials": {
+    "e4bffbe665401be2372f9e20c078351018488ff6467529a34bb3eb34e1dc6e68": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 10
+  },
+  {
+   "id": 2,
+   "title": "Point Mutation",
+   "flavor": "Six switches at a time, some pressed, some not. Alpha and Omega traded places before this was written down.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "101101",
+      "111001",
+      "101100",
+      "110110",
+      "111001",
+      "010100",
+      "111000",
+      "101110",
+      "111001",
+      "010100",
+      "111001"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "0377fa1daa9445321dd5c6b1eede1db8c7f7cbad69f217b81a76e64465424d32",
+   "partials": {
+    "7fce9a204faa912cc85e73c54726782407454577e8a22e9d8efe0078e14e13c5": "You've decoded it, but it's not finished. One more layer.",
+    "3c9d9c3a4b54180615756bf07fa135076f233c239244565a8fc94181f742b590": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Write each number in binary. Six yes-or-no choices: is there an alphabet built from exactly that? And if what you get still isn't a word, reread the flavour text.",
+    "Braille: each bit is one of the six dots (1, 2, 4 down the left column; 8, 16, 32 down the right). Then one more layer: Turn the alphabet end to end: A for Z, B for Y."
+   ],
+   "length": 10
+  },
+  {
+   "id": 3,
+   "title": "Wild Type",
+   "flavor": "Rhythm without rests, and a finger pointing into each line.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "......-....-.-..-....",
+       "len": 8,
+       "index": 3
+      },
+      {
+       "code": "-....-.----..-..",
+       "len": 7,
+       "index": 5
+      },
+      {
+       "code": "--..-.----.----.",
+       "len": 6,
+       "index": 3
+      },
+      {
+       "code": "--.---....-..--..",
+       "len": 8,
+       "index": 6
+      },
+      {
+       "code": "--..----........",
+       "len": 7,
+       "index": 5
+      },
+      {
+       "code": ".-.--..-.----.",
+       "len": 6,
+       "index": 6
+      },
+      {
+       "code": "-..-..-----..-..",
+       "len": 8,
+       "index": 3
+      }
+     ],
+     "bank": [
+      "CYTOPLASM",
+      "ENZYME",
+      "HELICASE",
+      "MEMBRANE",
+      "MITOSIS",
+      "NUCLEUS",
+      "PROTEIN",
+      "TELOMERE",
+      "THYMINE",
+      "TRAIT",
+      "ZYGOTE"
+     ]
+    }
+   ],
+   "hash": "7ad98500888eeccbff1e0b6bb1f336dd4f29c590468e577a66303c2ccbe8cc8f",
+   "partials": {
+    "e89b36490fd4871545ea4da2af29ec65e6436872ae83b353e18bcbcd9fa81e2b": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?",
+    "Each line is a theme word in Morse with the letter gaps removed; find it, then take the letter at the position shown."
+   ],
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Open Reading",
+   "flavor": "Everything came out of the wash with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "PUDSTIERHI",
+      "GETZORY",
+      "ARIUSV",
+      "ETIPEIPD",
+      "ACNSIKE",
+      "LOMCTYIPSA",
+      "CLNEOL"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "7e34fbc3505bc75f40bb6389cde76d93820f5fcab7a32c60fc8f7fc903c8926e",
+   "partials": {
+    "31cf0f2b95a2212a297c58a33b303f6ce2e927569645a55386b4fb60bee67540": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?",
+    "Rearrange each into a theme word; the spare letters, in order, are the answer."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Transcription Factor",
+   "flavor": "It never travels in a straight line, and neither does the truth.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "BWUOUHIP",
+      "STSTDLQG",
+      "EZSAXVGD",
+      "LBXZXICR",
+      "OEXTZRYO",
+      "TLFQEXTI",
+      "ELLBZCQV",
+      "EANPMEGV"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from e4: Nd6 Nc4 Na5 Nb3 Na1 Nc2 Nb4."
+    }
+   ],
+   "hash": "bce138ac1d10e498d3f213dc0ac75076d66ca23820cd92a2437227126cdaba57",
+   "partials": {
+    "315271f22d8592afa975fc7cd49394a1869237ee08320074eb035bf69ce2e095": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Cold Storage, Freezer B",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 5,
+  "hash": "8c580dae76c38fee4b4d0ed2671481637d11313c9e9631dfe252a0e44197f833",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}
