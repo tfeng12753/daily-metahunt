@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-08",
+ "number": 73,
+ "difficulty": "medium",
+ "final": "HELIX",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Backup Copy",
+   "answer": "CENTRIFUGE",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "CENTRHIFUGE",
+   "mutated": "CENTRHIFUGE"
+  },
+  {
+   "id": 2,
+   "title": "Point Mutation",
+   "answer": "CENTROMERE",
+   "mechanism": "Braille as bit strings",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "XVMGVILNVIV",
+   "mutated": "CENTEROMERE"
+  },
+  {
+   "id": 3,
+   "title": "Wild Type",
+   "answer": "LIGASE",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "LIGASEL",
+   "mutated": "LIGASEL"
+  },
+  {
+   "id": 4,
+   "title": "Open Reading",
+   "answer": "URACIL",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "URAICIL",
+   "mutated": "URAICIL"
+  },
+  {
+   "id": 5,
+   "title": "Transcription Factor",
+   "answer": "ALLELE",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "AXLLELE",
+   "mutated": "AXLLELE"
+  }
+ ]
+}

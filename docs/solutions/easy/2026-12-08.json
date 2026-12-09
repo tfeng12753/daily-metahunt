@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-08",
+ "number": 73,
+ "difficulty": "easy",
+ "final": "GENOME",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Silent Substitution",
+   "answer": "EXON",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "EXON",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Backup Copy",
+   "answer": "ENZYME",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "ENZYME",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Point Mutation",
+   "answer": "GUANINE",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "GUANINE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Open Reading",
+   "answer": "LIGASE",
+   "mechanism": "Resistor colour code (written)",
+   "transform": null,
+   "encoded": "LIGASE",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-08",
+ "number": 73,
+ "difficulty": "hard",
+ "final": "CHIMERA",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Wild Type",
+   "answer": "ZYGOTE",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "ZYGOTEC",
+   "mutated": "ZYGOTEC"
+  },
+  {
+   "id": 2,
+   "title": "Knockout",
+   "answer": "HISTONE",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": "Reversal",
+   "encoded": "ENOHTSIH",
+   "mutated": "HISTHONE"
+  },
+  {
+   "id": 3,
+   "title": "Silent Substitution",
+   "answer": "PEPTIDE",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "PEPTIIDE",
+   "mutated": "PEPTIIDE"
+  },
+  {
+   "id": 4,
+   "title": "Reading Frame",
+   "answer": "ADENINE",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "ADEMNINE",
+   "mutated": "ADEMNINE"
+  },
+  {
+   "id": 5,
+   "title": "Point Mutation",
+   "answer": "LIGASE",
+   "mechanism": "Morse code",
+   "transform": "Reversal",
+   "encoded": "ESAEGIL",
+   "mutated": "LIGEASE"
+  },
+  {
+   "id": 6,
+   "title": "Stop Codon",
+   "answer": "PROTEIN",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "PRROTEIN",
+   "mutated": "PRROTEIN"
+  },
+  {
+   "id": 7,
+   "title": "Open Reading",
+   "answer": "REPLICATION",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "REPLICAATION",
+   "mutated": "REPLICAATION"
+  }
+ ]
+}

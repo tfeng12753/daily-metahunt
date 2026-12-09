@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-09",
+ "difficulty": "hard",
+ "salt": "2026-12-09",
+ "number": 74,
+ "round": "The Glasshouse",
+ "intro": "Every plant in the botanic garden's glasshouse bloomed on the same night. The labels in the pots had all been rewritten in a hand that the head gardener recognises, though he knows he never wrote them, and though he has kept a register of the garden's monograms since his apprenticeship, he cannot find the hand among the entries. That night the glasshouse door opened of itself and let in the wind, and in the morning every ornament in the basin was turned the other way round, each one balanced on the rim of a pot. The head gardener fetched his register without a word, opened it at a page that no one else could read, and spent the day comparing the wind's work to the names of the gardeners who had left long ago.",
+ "echo": "The Victorians sent collectors to die in jungles for a single rare bloom.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hardening Off",
+   "flavor": "Two forward, one across.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "AUGJWPUS",
+      "QHRPAUWF",
+      "XJKOPPHY",
+      "AIZYOFKP",
+      "LFPKUQRM",
+      "DFFHECTR",
+      "BTTCJSLU",
+      "YAENKLOI"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from g4: Nf2 Ne4 Nd2 Nf3 Nh2 Nf1 Ne3 Nd1 Nb2."
+    }
+   ],
+   "hash": "2e9239e0d36c1e9cee6774fbfa8cb565bcebecffcc92ddca2eb0db4a963c68a5",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Photoperiod",
+   "flavor": "Not a single letter on the page, and yet it says something.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "★□☾▼ ✈▽♪☀ □▽▼ ☂☀✈★ ☾★▼ ▼☀◇✿☀★ ♣✚✿ ▽ ☁☀✿● △✚◆♪ ★☾♦☀ ▽◆♥ ★□▽★ ▼☀◇✿☀★ ☾▼ ☁☾◆☀",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "1fb010344f17341b15155266c419c31cad58d782abb713ca67a391f87e305122",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Bolting",
+   "flavor": "Everything came out of the wash with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "NOHEEMSGERU",
+      "OEHMOLP",
+      "HMKCESOL",
+      "ASNTEMS"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "a7c8dff4bbfa1665014cbb1dff44aea002f4c2f197ec0f96a35d37f9af81c7a1",
+   "partials": {},
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Pollinator",
+   "flavor": "A strip of paper full of holes, seven across. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "a736575262b5d37a7e0b2c40c615c2aca9f92c3b4e15b888c03c305bb0822d55",
+   "partials": {
+    "765d4f9b8bf73d8bf9a8beb878a64137f6af7055722ccfce5fd8ee2281eb0fed": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Deadheading",
+   "flavor": "Fenced in, and copied out in a hurry.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TEGSD NIGLO NSLYS HMSAE AHDEI PANIH ALLNA DTIPY ASITL ESWIN LSTAG IMSPI",
+     "wide": true,
+     "rails": 3
+    }
+   ],
+   "hash": "44f1edd40d8dc35ecfe7ff04f6b240e8619ba118b661b480a3b29c4e006e4a82",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Germination",
+   "flavor": "Some letters stand tall; most stay low. Half a turn of the wheel and you'd have it.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "rOOT HEmLocK GreenhouSe gReenhouSe stAmEn TuliP bRAMBle rHIzome."
+    }
+   ],
+   "hash": "3b44f30861ded7372012bf6e6dcdadece466a1ba6e2cfa17320a61195a075b32",
+   "partials": {
+    "d62894df5e021620991532e6deb0a06fdd8c01c40786bc52c8e00b719b85a690": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Two kinds of letter, big and small. How many of them would you need to spell twenty-six different things? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Glasshouse",
+  "flavor": "Every report is signed with a single initial. Blaise would know what to do with them.",
+  "blocks": [
+   {
+    "type": "mono",
+    "text": "GMOJXF",
+    "big": true
+   }
+  ],
+  "length": 6,
+  "hash": "e82e930c743fdadf4f5a70562df92cee3d05fa93074852cd237e2c704b34abc5",
+  "hints": [
+   "Blaise de Vigenère needed a key to open this. Has every answer signed its work?"
+  ]
+ },
+ "described": true
+}

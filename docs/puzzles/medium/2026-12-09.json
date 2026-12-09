@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-09",
+ "difficulty": "medium",
+ "salt": "2026-12-09/medium",
+ "number": 74,
+ "round": "The Glasshouse",
+ "intro": "The head gardener opened the glasshouse at dawn and found every specimen in leaf and flower at once, though the staging calendar had them weeks apart, and every plant label freshly inked in a hand she did not know. She walked the winding path between the benches with her notebook, counting twice where she had always counted once, because each row seemed to hold one more pot than the plan allowed. At the potting shed she found the tally sheets laid out in neat stacks, each one a shade too long for its folder, the extra line curling over the edge like a stem leaning toward light. She left them where they fell; some things, she thought, you note and you let go.",
+ "echo": "Pull it from the soil and its scream, they say, will kill you.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Taproot",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "HTE",
+      "SAEGMES",
+      "ASW",
+      "IDNDEH",
+      "NI",
+      "NPILA",
+      "HSGTI",
+      "LAL",
+      "OLNGA",
+      "ADN",
+      "TI",
+      "LPMISY",
+      "YSSA",
+      "UMNWFOELSR"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "caf665be9448e39888e37c98f651affb0207551de7d116fbf41f0ac49b4a0316",
+   "partials": {
+    "b79ed6dcd4fcf61f1fe6e219956b525f4c1c353ad7b1021bc6dce97bffb7ab41": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 9
+  },
+  {
+   "id": 2,
+   "title": "Latin Names",
+   "flavor": "An inventory, tangled. Whoever transcribed it held the alphabet up to a mirror.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 12 words to do with the glasshouse."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "SVWNDEES",
+      "NBIEROPS",
+      "TASLSTEM",
+      "URTLROOT",
+      "LKEOVINE",
+      "IORPBULB",
+      "PLINROHT",
+      "XPAZFAEL"
+     ],
+     "plain": true,
+     "words": [
+      "BARK",
+      "BULB",
+      "LEAF",
+      "POLLEN",
+      "ROOT",
+      "SEED",
+      "SPORE",
+      "STEM",
+      "THORN",
+      "TULIP",
+      "VINE",
+      "WISTERIA"
+     ]
+    }
+   ],
+   "hash": "62cebce64ce9df16410c49718148f446e0deb74279fcb0ee752f80deb3cb3484",
+   "partials": {
+    "8fddf7e1971e0e80c466e6315d6f588d15d5a77267b7ded2f11dc2c87eae3995": "You've decoded it, but it's not finished. One more layer.",
+    "e9ba1f6cddfb173dc31f5bf887f52035f38d47b321e9c914e478b38bc6f7af83": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer. Then one more layer: Turn the alphabet end to end: A for Z, B for Y.",
+    "The hidden words are: BARK, BULB, LEAF, POLLEN, ROOT, SEED, SPORE, STEM, THORN, TULIP, VINE, WISTERIA."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Cross-Pollination",
+   "flavor": "Around the edges first; the point comes last.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "UOYENODLLEW",
+      "MNALANPESDR",
+      "ADXENEHTOTO",
+      "YMT······NW",
+      "NOONE····OE",
+      "OVEQUIETLYH",
+      "WWRITEDOWNT"
+     ]
+    }
+   ],
+   "hash": "ca453033418f874c6eb56fc6f53961200412a73f1c2646953171e59e79a0869b",
+   "partials": {
+    "9e3bc7754d9b23b34548e63d01480ff3caf0447d01aa9f06b35e9620d79f4e2d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would.",
+    "Start in one corner and spiral inward along the edges; one corner and one direction read as a sentence."
+   ],
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Grafting",
+   "flavor": "None of these clocks is broken. None of them tells the time.",
+   "blocks": [
+    {
+     "type": "clocks",
+     "items": [
+      [
+       6,
+       2
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       4,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "a57c49178b3b238c032dfdd10d309daed00815aa67b32ce2867f07b414592aa3",
+   "partials": {
+    "66d02f36afdc0396d4cce71beeecb6c5995edaca69044af32f54415e7e9c3037": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that.",
+    "Flag semaphore: the two hands are the two arms, and each pair of angles is a letter."
+   ],
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Seed Bank",
+   "flavor": "The spy always carried a novel. This page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Every plant in the botanic garden's glasshouse bloomed on the same night. The labels in the pots had all been rewritten.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "8.1",
+      "21.1",
+      "21.4",
+      "6.2",
+      "8.5",
+      "14.3",
+      "14.1",
+      "14.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "10dd254d7ee555357cb17586c36228492be5eecd64170508d6b5c5725a5eecdc",
+   "partials": {
+    "23d3b68f4eb40ab8a09bdb36cd03ce28205b47e9eb53ea51948bf3c2e287c4c9": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?",
+    "The first number finds a word on the page; the second finds a letter in it."
+   ],
+   "length": 7
+  },
+  {
+   "id": 6,
+   "title": "Germination",
+   "flavor": "Every word ran into itself. The little numbers know where to look. It was written down last letter first.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "-..-.-.....--.",
+       "len": 5,
+       "index": 3
+      },
+      {
+       "code": "-..--.....-.",
+       "len": 5,
+       "index": 4
+      },
+      {
+       "code": ".--.....-..-....-",
+       "len": 8,
+       "index": 1
+      },
+      {
+       "code": "...------.-",
+       "len": 5,
+       "index": 3
+      },
+      {
+       "code": "-...----.....-..",
+       "len": 6,
+       "index": 5
+      },
+      {
+       "code": "..-...-.-.",
+       "len": 4,
+       "index": 3
+      },
+      {
+       "code": ".-.-------",
+       "len": 4,
+       "index": 4
+      }
+     ],
+     "bank": [
+      "BEGONIA",
+      "BONSAI",
+      "BULB",
+      "FERN",
+      "MOSS",
+      "ROOT",
+      "STOMA",
+      "SUCCULENT",
+      "TUBER",
+      "TULIP",
+      "WISTERIA"
+     ]
+    }
+   ],
+   "hash": "a28318dc5bb1ea7203ea513bf5f3a265d526249f69b365673e2260101b8dcc8f",
+   "partials": {
+    "bccba43f9fb00cc2e17604bb81fb9afa8669129ed4e4c126bb25e22144b3c057": "You've decoded it, but it's not finished. One more layer.",
+    "dba176fb6f939863a282d5fa6b9ee82a1a9e2852ee107837a5369b7f39b5e63b": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line? And if what you get still isn't a word, reread the flavour text.",
+    "Each line is a theme word in Morse with the letter gaps removed; find it, then take the letter at the position shown. Then one more layer: Read what you get backwards."
+   ],
+   "length": 6
+  },
+  {
+   "id": 7,
+   "title": "Deadheading",
+   "flavor": "Everything fell straight down, and landed in the right column.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "HKOTTX",
+      "AEHNY",
+      "FGIKPT",
+      "LOST",
+      "ERST",
+      "EIIMP",
+      "AACMT",
+      "EGRS",
+      "EEV",
+      "AEST",
+      "EHNR",
+      "ACDIY",
+      "RSS",
+      "ELT"
+     ],
+     "mask": [
+      "....#....#...#",
+      "....#...#.....",
+      ".#...#.#....#.",
+      "...#....#...#.",
+      "...#......#..#",
+      "......########"
+     ]
+    }
+   ],
+   "hash": "4865c3481a1a5eacd9308cb6904ea97bb1fc40185e5915f85b266c5e959f5cdd",
+   "partials": {
+    "7a24b3dd66e47f02f60583eed65bf532a2363a0335d5e97c870ae9033db25966": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 5
+  },
+  {
+   "id": 8,
+   "title": "Night Bloom",
+   "flavor": "The host was particular about the seating, and more particular still about what each chair was worth.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Nathaniel",
+      "Oswald",
+      "Penelope",
+      "Reginald",
+      "Kirsten",
+      "Cecilia"
+     ],
+     "clues": [
+      "Penelope has an end seat.",
+      "Cecilia and Oswald sit side by side.",
+      "Reginald sits somewhere between Nathaniel and Penelope.",
+      "Cecilia sits somewhere between Kirsten and Nathaniel.",
+      "Nathaniel sits somewhere to the left of Cecilia.",
+      "Cecilia has seat 5."
+     ],
+     "logic": [
+      [
+       "end",
+       "PENELOPE"
+      ],
+      [
+       "beside",
+       "CECILIA",
+       "OSWALD"
+      ],
+      [
+       "between",
+       "NATHANIEL",
+       "REGINALD",
+       "PENELOPE"
+      ],
+      [
+       "between",
+       "KIRSTEN",
+       "CECILIA",
+       "NATHANIEL"
+      ],
+      [
+       "left_of",
+       "NATHANIEL",
+       "CECILIA"
+      ],
+      [
+       "at",
+       "CECILIA",
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "adc2d2785c15b1477e1fc1e61d0c95592d2bbaca950ec34e45469f438dcd606b",
+   "partials": {
+    "3705583d6fab26640c1b458d00ee9e833eccb1b7f3a59ff49db279fbdc6923b1": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Glasshouse",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 8,
+  "hash": "3d59106b7ad5cdd9a0627b04f3ed5aaa08d480c930f2b2bc291fe31c241a9061",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}
