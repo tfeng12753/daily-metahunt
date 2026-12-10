@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-10",
+ "difficulty": "easy",
+ "salt": "2026-12-10/easy",
+ "number": 75,
+ "round": "Capture The Flag",
+ "intro": "The honeypot caught something at 03:14. It was not an attacker. It was a message, split across every protocol the intruder could find, and by morning the red team had hung the pieces on the incident board like coats in a railway cloakroom. Every tag is stamped twice, once for the carriage and once for the seat, and the ink is the faded blue of a marker that ran dry halfway down. The cold aisle keeps humming while the team argues about whether a seat is a place or a person, but the stamp itself stays literal. For someone standing at the board for the first time, the pair is the whole clue, and the second stamp is a place rather than a person.",
+ "echo": "The intruder didn't just get in. They moved in, and hid the furniture.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Man In The Middle",
+   "flavor": "The labels in the server room have faded. Each one lost exactly one letter.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SH_LL",
+      "BOT_ET",
+      "BRUTEFOR_E",
+      "PASSWO_D",
+      "PROX_",
+      "_HISH",
+      "SUBNE_",
+      "C_PHER",
+      "KEYL_GGER",
+      "TOKE_"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "07a1822b5ee3a9d793e8901b23a66f728cfd0c60270c5b82af6ccc20fc7612fb",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with E."
+   ],
+   "technique": "Missing letters",
+   "length": 10
+  },
+  {
+   "id": 2,
+   "title": "Dead Drop",
+   "flavor": "Only one page of the book survived. Luckily, it was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The honeypot caught something at 03:14. It was not an attacker. It was a message, split across every protocol the intruder could find.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "13.1",
+      "2.2",
+      "11.8",
+      "15.1"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "8ea2783dc3fae0fc7eb191dd4d8e340d2806053b97963df7c4f5ada7ce30ec1f",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with W."
+   ],
+   "technique": "Book cipher",
+   "length": 4
+  },
+  {
+   "id": 3,
+   "title": "Rubber Ducky",
+   "flavor": "Look up each atomic number, keep the symbol, and run the symbols together.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      6,
+      68,
+      22,
+      9,
+      53,
+      20,
+      52
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "c1451c9ba2f274f48bd51cbc8b9da30b9fab59a9585bae095c8ea8102372a2b6",
+   "partials": {},
+   "hints": [
+    "Each number is an atomic number. Write down each element's chemical symbol and read the symbols together as one word.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Element spelling",
+   "length": 11
+  },
+  {
+   "id": 4,
+   "title": "Heap Spray",
+   "flavor": "Two forward, one across. Remember where you land.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "FOVMBFCA",
+      "UWKLUXWR",
+      "FCWFAVCW",
+      "KDFERIER",
+      "QBHZNDDU",
+      "YQCGXVZK",
+      "YLBKAGBO",
+      "NIEHVXWR"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from g4: Nh2 Nf3 Ng5 Nh7 Nf8 Nd7 Nb8 Nc6."
+    }
+   ],
+   "hash": "377e32ffa5d74bd1b940b6b05c353de29705967a9372ce934379ce16bee2d671",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with O."
+   ],
+   "technique": "Knight's path",
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Replay Attack",
+   "flavor": "Every row in the server room holds one of everything. So does every column, and every box. Then read the numbered squares.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "...OMEKC.",
+      ".......E.",
+      ".E.CKTSR.",
+      "M..K..L.R",
+      "...MTL.O.",
+      "..TS.RMK.",
+      "SO..CM..K",
+      "ET...ORMC",
+      ".C.ER...O"
+     ],
+     "alphabet": "CEKLMORST",
+     "marks": [
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       7,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       8
+      ]
+     ]
+    }
+   ],
+   "hash": "96976f23a4c182853f37702fda42698845b0233356108f0c7354cbd19bcacf4c",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Letter sudoku",
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Capture The Flag",
+  "flavor": "Someone underlined a few verses. This page has its own chapters.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 4 v. 4",
+     "Ch. 2 v. 2",
+     "Ch. 2 v. 2",
+     "Ch. 5 v. 6",
+     "Ch. 5 v. 4",
+     "Ch. 1 v. 8",
+     "Ch. 3 v. 4"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "f2c99cc2262583348c339354bc0865a75cb446c1aaf16e34a40394d2e0a92bec",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with R."
+  ]
+ },
+ "described": true
+}

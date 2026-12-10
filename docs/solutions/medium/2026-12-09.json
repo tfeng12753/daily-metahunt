@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-09",
+ "number": 74,
+ "difficulty": "medium",
+ "final": "MANDRAKE",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Taproot",
+   "answer": "SUNFLOWER",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "SUNFMLOWER",
+   "mutated": "SUNFMLOWER"
+  },
+  {
+   "id": 2,
+   "title": "Latin Names",
+   "answer": "HEMLOCK",
+   "mechanism": "Word search leftovers",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "SVNOLXPZ",
+   "mutated": "HEMLOCKA"
+  },
+  {
+   "id": 3,
+   "title": "Cross-Pollination",
+   "answer": "SEPAL",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "SEPNAL",
+   "mutated": "SEPNAL"
+  },
+  {
+   "id": 4,
+   "title": "Grafting",
+   "answer": "RHIZOME",
+   "mechanism": "Semaphore clocks",
+   "transform": null,
+   "encoded": "RHIDZOME",
+   "mutated": "RHIDZOME"
+  },
+  {
+   "id": 5,
+   "title": "Seed Bank",
+   "answer": "BRAMBLE",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "BRRAMBLE",
+   "mutated": "BRRAMBLE"
+  },
+  {
+   "id": 6,
+   "title": "Germination",
+   "answer": "TROWEL",
+   "mechanism": "Gapless Morse",
+   "transform": "Reversal",
+   "encoded": "LEWOART",
+   "mutated": "TRAOWEL"
+  },
+  {
+   "id": 7,
+   "title": "Deadheading",
+   "answer": "XYLEM",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "XYKLEM",
+   "mutated": "XYKLEM"
+  },
+  {
+   "id": 8,
+   "title": "Night Bloom",
+   "answer": "PETAL",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "PETALE",
+   "mutated": "PETALE"
+  }
+ ]
+}

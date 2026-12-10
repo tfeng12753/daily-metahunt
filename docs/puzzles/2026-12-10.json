@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-10",
+ "difficulty": "hard",
+ "salt": "2026-12-10",
+ "number": 75,
+ "round": "Capture The Flag",
+ "intro": "The honeypot caught something at 03:14. It was not an attacker. It was a message, split across every protocol the intruder could find, and now it sits on the red team's bench, six fragments fanned out beside a half-drunk mug of tea. Nobody has touched the rack of pigeonholes on the wall since the night shift pinned the last one shut; each compartment is cut to take exactly one shape, and the team has always sorted things that way, no matter what arrives. Mara traces the edge of the longest fragment with a pen cap, then looks at the empty slots and does not say anything. Outside, the server fans drone like a tide.",
+ "echo": "A toy whistle from a cereal box once played exactly 2600 hertz.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Privilege Escalation",
+   "flavor": "No duplicates anywhere. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "I.Y.K...H",
+      "......K..",
+      "...BIZV..",
+      "YCHI....Z",
+      ".B.......",
+      ".K...Y.D.",
+      "V........",
+      ".IBC...H.",
+      "....D...."
+     ],
+     "alphabet": "BCDHIKVYZ",
+     "marks": [
+      [
+       6,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       7,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "96047d826a5943bea01f0c79adbc0e2ea781a7c2f9887a8d1f29643b5ea76ebe",
+   "partials": {
+    "4d389c4a435484779adc2e5cee4d48519f3aabed65166d9779ae99d69a5ea5e3": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Side Channel",
+   "flavor": "The Senate admitted only the indivisible.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "XLVII",
+      "LXXIX",
+      "XI",
+      "LXI",
+      "XIII",
+      "XXXVII",
+      "XLVII",
+      "LXXXIII"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "07c696824d8c39305d11535cdd10377f04c491474dadd89c5c2c5e30541444b8",
+   "partials": {},
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Salted Hash",
+   "flavor": "Knock, knock. Pause. Knock knock knock.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•",
+       "•••"
+      ],
+      [
+       "••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•••••"
+      ],
+      [
+       "••",
+       "•••"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••"
+      ]
+     ]
+    }
+   ],
+   "hash": "c851b15074843a45f83cf066e74700d54e76339a3ab92c54691037896ea55f99",
+   "partials": {},
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Zero Day",
+   "flavor": "Lord Playfair's friend got the credit, but the square is built from whatever is written above it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NL EW SF UG LP QE UZ AY SD GK MU ZW NY VO EQ HI YM FX SI ZY ND CD ZI ZU UG OU DO EL YM FX GY HO",
+     "wide": true
+    }
+   ],
+   "hash": "d9b8737beb4dbf7cecbe43adba44f3833ed911712ecea4a814bb4674b263b714",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Heap Spray",
+   "flavor": "The picture is worth exactly one word. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       4,
+       3,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       5,
+       3,
+       5,
+       5
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       4,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ]
+     ],
+     "givens": [
+      [
+       0,
+       15,
+       1
+      ],
+      [
+       3,
+       6,
+       0
+      ],
+      [
+       0,
+       10,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "2b96187433d37aaca7816e1d71fe0e06e98a872087e7c4780107d0692305e6cc",
+   "partials": {
+    "2847caffa4c387c79ef90a9ac93f921ed2291df5d54a08ba7f4a873b8cba6952": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Air Gap",
+   "flavor": "A snail wrote this.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "LEISPROY",
+      "ZHEOTHXO",
+      "ZTGOTEYU",
+      "ULU·IRBR",
+      "PLO·TSUA",
+      "SEYWOHTN",
+      "ITTONODS",
+      "HTROFREW"
+     ]
+    }
+   ],
+   "hash": "ef568ebbf26fc98e0a9729ceeb471de076871de2ed9235184158e017f5b96abb",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Capture The Flag",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 3
+     },
+     {
+      "len": 7,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 2
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 7
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "8bf2158136cd64ca9b474957e8a0fe2f597bdabbd481dfe5f1786c5bbea45d05",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

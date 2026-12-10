@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-10",
+ "difficulty": "medium",
+ "salt": "2026-12-10/medium",
+ "number": 75,
+ "round": "Capture The Flag",
+ "intro": "The honeypot caught something at 03:14. It was not an attacker. It was a message, split across every protocol the intruder could find, each fragment riding in on a routine ping or a half-open handshake that no one on the red team had asked for. The on-call engineer spent the night sifting, and by dawn had a folder full of clean captures and a growing suspicion: every one of them carried a passenger it could not account for. Not malware, not a beacon; just a single extra letter tucked inside the padding, like a stowaway in every crate that passed customs that morning. She started a list of them, one neat column, and left it on the monitor where the next shift would see it.",
+ "echo": "Builders put a brick barrier between houses to stop the flames spreading; the network keeps one too.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rainbow Table",
+   "flavor": "Three letters to a strip, and a note of how long each word was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ASI",
+      "DAF",
+      "DSW",
+      "EIS",
+      "EMO",
+      "EVE",
+      "EWO",
+      "HEW",
+      "HIS",
+      "HUN",
+      "ITH",
+      "N",
+      "NDT",
+      "NGL",
+      "OMT",
+      "OOD",
+      "ORD",
+      "PAG",
+      "RDA",
+      "RYG",
+      "TEN",
+      "TFR",
+      "WAN",
+      "YOU"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (5 4 4 4 4 1 6 4 3 3 4 3 4 4 4 4 2 7)"
+    }
+   ],
+   "hash": "a2508c6a032ec43d3f752f9512a5c58969f53163c7ee148be0d13096e32b35b1",
+   "partials": {
+    "77b85b62f3508fdd6410d183648a9568aab22e69ee75cb0b42897224d845e809": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Rubber Ducky",
+   "flavor": "Caesar counted only things that could not be shared.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "XVII",
+      "II",
+      "LXXI",
+      "XI",
+      "LXXXIII",
+      "II",
+      "XXIII",
+      "XCVII"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "82e815950efd6cb6c424400b2a9c58098fa5caaa0189f7d6a8d3fb3cc7be682f",
+   "partials": {
+    "89a90c034a1d10ddd44a2ce8e156124e450a6951dfe0199fbfbe043014e247d0": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes?",
+    "Find each prime's place in the list of primes (2 is 1st, 3 is 2nd…), then count through the alphabet."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Heap Spray",
+   "flavor": "The labels in the server room have faded.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "_UFFER",
+      "ENCRYPTI_N",
+      "SUBNE_",
+      "T_OJAN",
+      "_ONCE",
+      "SNIFF_R",
+      "_OKEN"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "3c2aba34d11c3d5417f1daec74c35e5830248e2094bee7b2a12bf90535c7aa45",
+   "partials": {
+    "e333db2187558cb2b72e777a9475b6ebcb5eba9571a82095884819728fcb5f5d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Null Byte",
+   "flavor": "Everything in its place, and nothing twice.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "C.ZB.U...",
+      ".U....F..",
+      ".....R.C.",
+      "....E..RZ",
+      "......B..",
+      "...R.OU..",
+      "R...F...E",
+      ".T......O",
+      "OB.Z.T..."
+     ],
+     "alphabet": "BCEFORTUZ",
+     "marks": [
+      [
+       1,
+       8
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       8,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "03f837cfcefde3aead70b9b9c3f1ed745b747b1d8fc6fca9f7ed807f0ea4342d",
+   "partials": {
+    "b072a2ea294520d0b3983097f54cfcecc57d62953c5c939517dda8875b0d4cb0": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 10
+  },
+  {
+   "id": 5,
+   "title": "Side Channel",
+   "flavor": "The labels matter more than the colours.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#434552",
+      "#575449",
+      "#464943",
+      "#415445"
+     ]
+    }
+   ],
+   "hash": "b89308b8432b3ff3a71e194cf732c9090dd2913b82d329f0bd1a1c85df3f9a37",
+   "partials": {
+    "ab8908f906cee77017a5aadcb8fb9c42c1cc896ec8754253fe898dc52c0841c6": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?",
+    "Each pair of hex digits is an ASCII code: three characters per colour."
+   ],
+   "length": 11
+  },
+  {
+   "id": 6,
+   "title": "Air Gap",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ISHT",
+      "GPEA",
+      "SHA",
+      "EPKT",
+      "STI",
+      "EETSRC",
+      "ORF",
+      "A",
+      "VYER",
+      "LNGO",
+      "ITEM",
+      "NAD",
+      "TAHT",
+      "STRECE",
+      "SI",
+      "OROADCABK"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "2f21bdb1777eed175b4dddad64a7f5f7a0bd62644d450bd4b438040bd217ec77",
+   "partials": {
+    "524288f2c652c0563a43b009cd054cea920dc87e6cea17f71a4b62c09aac7559": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 7,
+   "title": "Dead Drop",
+   "flavor": "Each column remembers what it held, but not in what order.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "EERS",
+      "AHWW",
+      "FOORS",
+      "AEORU",
+      "DLLN",
+      "DFGL",
+      "KO",
+      "EHIRT",
+      "AGHNY",
+      "EILNT",
+      "DOOST",
+      "GS",
+      "GNTT",
+      "HHLOP",
+      "EEELT"
+     ],
+     "mask": [
+      "......#....#...",
+      ".#....#....#...",
+      "#.....#.....#..",
+      "....#......#...",
+      "#....#.........",
+      ".##############"
+     ]
+    }
+   ],
+   "hash": "f16e134121bf13b1a3ef5a02359c1b936c6715750dbb529afa69221f090f05db",
+   "partials": {
+    "4652b24cf4e341285b7bb70576d0c487d89a6c4e88cdc301510074982666ba8a": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 9
+  },
+  {
+   "id": 8,
+   "title": "Replay Attack",
+   "flavor": "Take stock of everything you recognise.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the server room."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "TSHSIHP",
+      "RPHODUS",
+      "OOPSOLO",
+      "JRFSALT",
+      "ATLLEHS",
+      "NREHPIC",
+      "PAYLOAD"
+     ],
+     "plain": true,
+     "words": [
+      "CIPHER",
+      "HASH",
+      "PAYLOAD",
+      "PHISH",
+      "PORT",
+      "SALT",
+      "SHELL",
+      "SUDO",
+      "TROJAN"
+     ]
+    }
+   ],
+   "hash": "57a898752b90f592d6d2c493b8df2327aed9c0ae8df23d3d67d7447a14032520",
+   "partials": {
+    "11d6011d1546e4b737ea23f5cf06de383fdb9d0012402daeac3d8f28034af379": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer.",
+    "The hidden words are: CIPHER, HASH, PAYLOAD, PHISH, PORT, SALT, SHELL, SUDO, TROJAN."
+   ],
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: Capture The Flag",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 8,
+  "hash": "31e7480f24b22bb71b50f47a782292362d2b86a9dfbfce451c09d441bde608a1",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-09",
+ "number": 74,
+ "difficulty": "hard",
+ "final": "ORCHID",
+ "metaType": "initials",
+ "explain": "The ciphertext is Vigenère-encrypted with the first letters of the feeder answers (in puzzle order) as the key.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hardening Off",
+   "answer": "SUCCULENT",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "SUCCULENT",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Photoperiod",
+   "answer": "VINE",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "VINE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Bolting",
+   "answer": "MOSS",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "MOSS",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Pollinator",
+   "answer": "CACTUS",
+   "mechanism": "Punched tape",
+   "transform": "Reversal",
+   "encoded": "SUTCAC",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Deadheading",
+   "answer": "PISTIL",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "PISTIL",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Germination",
+   "answer": "CHLOROPHYLL",
+   "mechanism": "Baconian cipher",
+   "transform": "ROT13",
+   "encoded": "PUYBEBCULYY",
+   "mutated": null
+  }
+ ]
+}

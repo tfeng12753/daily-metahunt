@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-09",
+ "number": 74,
+ "difficulty": "easy",
+ "final": "BLOSSOM",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Cross-Pollination",
+   "answer": "SUCCULENT",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "SUCCULENT",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Photoperiod",
+   "answer": "STEM",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "STEM",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Hardening Off",
+   "answer": "BONSAI",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "BONSAI",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Night Bloom",
+   "answer": "CHLOROPHYLL",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "CHLOROPHYLL",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Bolting",
+   "answer": "GREENHOUSE",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "GREENHOUSE",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Pollinator",
+   "answer": "BEGONIA",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "BEGONIA",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Hothouse",
+   "answer": "SEPAL",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "SEPAL",
+   "mutated": null
+  }
+ ]
+}
