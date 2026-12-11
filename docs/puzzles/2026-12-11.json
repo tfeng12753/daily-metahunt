@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-11",
+ "difficulty": "hard",
+ "salt": "2026-12-11",
+ "number": 76,
+ "round": "The Oracle Is Closed",
+ "intro": "The Pythia has fallen silent, and the pilgrims who press up the Sacred Way no longer ask questions; they leave riddles at the threshold, each sworn on a different god, and the temple keeps no register of who spoke them. The votive shelves behind the inner door are a mess of trinkets and tongues, but one thing stays true: the temple clerk, whose hands have never touched the tripod, still marks every offering with the day it was laid and the bell in which the goat was fed.",
+ "echo": "Daedalus built it so well that he could barely find his own way out.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Golden Fleece",
+   "flavor": "It never travels in a straight line, and neither does the truth.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "FPKMCZIT",
+      "KDHTUTYM",
+      "JNVHAFIU",
+      "CIRXVZYH",
+      "OMZPQCMS",
+      "SPYJLUDD",
+      "KGUNVNFO",
+      "AQXXOMYC"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from b8: Nd7 Nc5 Na4 Nc3."
+    }
+   ],
+   "hash": "bd1e6dde958b66d3efce0b2f765dc86cc64f8b8e6e409b85ba58b02b3509a710",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Twelve Labours",
+   "flavor": "Typed in the dark, with one hand resting a key out of place.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "MSTVODDID",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "ef7f368f9e3dd93bb53a26e5b0be212f312dd6e387ee9324fe5042c72ef21cba",
+   "partials": {},
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Tartarus",
+   "flavor": "Same quantities, different fingers. Unlucky for some, and the same distance either way.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "10₇",
+      "25₈",
+      "13₅",
+      "1₁₆",
+      "18₉",
+      "33₅",
+      "5₁₆",
+      "13₁₂",
+      "2₉",
+      "221₃",
+      "111₂"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "df17c24f206db5daad2431b1e59391a1ea38ea4edf5407f379b936756fb97271",
+   "partials": {
+    "ca61f1843cf12b2e4fe4ad91c45d27260a64c5d5ecb05604e6c1ecc09b05d9be": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The subscript is a base. Once everything is in ordinary decimal, what range are the numbers in? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "The Judgement Of Paris",
+   "flavor": "Every word ran into itself. The little numbers know where to look. Unlucky for some, and the same distance either way.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "..-.-..-.-...-...",
+       "len": 6,
+       "index": 5
+      },
+      {
+       "code": "......-.-.-...-.-......",
+       "len": 8,
+       "index": 3
+      },
+      {
+       "code": "--.....-...",
+       "len": 4,
+       "index": 2
+      },
+      {
+       "code": "-.-..-.-.-..-.-.",
+       "len": 7,
+       "index": 3
+      }
+     ]
+    }
+   ],
+   "hash": "151437884f5763a200bd56e635b2870fbee2004adfb213f4cf96226ceff8550e",
+   "partials": {
+    "a5398b0665a8fd4295595699f34aac73a24db9310c31ec4c95f30ad58482be35": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Know Thyself",
+   "flavor": "Fenced in, and copied out in a hurry.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EOTIN RHYTH EDVGO NEWTI GODTE DONFT IGIIE EYDUN SHSLW ADWRU ARMSA SRNRH DAENO WOPTT",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "962321afbe4fbaf469dabd8d92b59cc6a2c9e616bc1560e7c316b2736c1e7fcc",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Oracle Is Closed",
+  "flavor": "Tonight's seating chart.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Row 3, seat 10",
+     "Row 2, seat 2",
+     "Row 3, seat 8",
+     "Row 1, seat 4",
+     "Row 5, seat 2",
+     "Row 2, seat 5",
+     "Row 3, seat 4",
+     "Row 3, seat 11",
+     "Row 4, seat 1"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 9,
+  "hash": "a389ea9e456134fd8ec6eb6bac1ece512dcf63efef53c6836ed5947648ef480d",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

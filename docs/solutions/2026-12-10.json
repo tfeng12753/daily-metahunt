@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-10",
+ "number": 75,
+ "difficulty": "hard",
+ "final": "PHREAK",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Privilege Escalation",
+   "answer": "SPYWARE",
+   "mechanism": "Letter sudoku",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "HKBDZIV",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Side Channel",
+   "answer": "OVERFLOW",
+   "mechanism": "Prime indices in Roman numerals",
+   "transform": null,
+   "encoded": "OVERFLOW",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Salted Hash",
+   "answer": "CIPHER",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "CIPHER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Zero Day",
+   "answer": "HANDSHAKE",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "HANDSHAKE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Heap Spray",
+   "answer": "HASH",
+   "mechanism": "Nonogram",
+   "transform": "Reversal",
+   "encoded": "HSAH",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Air Gap",
+   "answer": "PROXY",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "PROXY",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-10",
+ "number": 75,
+ "difficulty": "medium",
+ "final": "FIREWALL",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rainbow Table",
+   "answer": "DAEMON",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "DAFEMON",
+   "mutated": "DAFEMON"
+  },
+  {
+   "id": 2,
+   "title": "Rubber Ducky",
+   "answer": "GATEWAY",
+   "mechanism": "Prime indices in Roman numerals",
+   "transform": null,
+   "encoded": "GATEWAIY",
+   "mutated": "GATEWAIY"
+  },
+  {
+   "id": 3,
+   "title": "Heap Spray",
+   "answer": "BOTNET",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "BOTRNET",
+   "mutated": "BOTRNET"
+  },
+  {
+   "id": 4,
+   "title": "Null Byte",
+   "answer": "BRUTEFORCE",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "BRUTEEFORCE",
+   "mutated": "BRUTEEFORCE"
+  },
+  {
+   "id": 5,
+   "title": "Side Channel",
+   "answer": "CERTIFICATE",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "CERWTIFICATE",
+   "mutated": "CERWTIFICATE"
+  },
+  {
+   "id": 6,
+   "title": "Air Gap",
+   "answer": "BACKDOOR",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "BACAKDOOR",
+   "mutated": "BACAKDOOR"
+  },
+  {
+   "id": 7,
+   "title": "Dead Drop",
+   "answer": "KEYLOGGER",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "KEYLOGGLER",
+   "mutated": "KEYLOGGLER"
+  },
+  {
+   "id": 8,
+   "title": "Replay Attack",
+   "answer": "SPOOF",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "SPOLOF",
+   "mutated": "SPOLOF"
+  }
+ ]
+}

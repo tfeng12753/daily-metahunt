@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-11",
+ "difficulty": "easy",
+ "salt": "2026-12-11/easy",
+ "number": 76,
+ "round": "The Oracle Is Closed",
+ "intro": "The Oracle at Delphi has stopped answering questions. Instead she has left a set of riddles, each one sworn upon a different god, and the pilgrims who come up the Sacred Way must now carry their answers down to the treasuries in clay tablets marked with two figures only: which god's riddle they have settled, and which letter of the answer they will bring back. The keepers of the treasuries refuse to read the tablets aloud, but they leave them piled by the door each morning, and anyone who reads the pairs in order soon notices that every tablet points to the same hidden word, letter by letter, riddle by riddle.",
+ "echo": "The journey home took ten years, and every long journey since has borrowed its name.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Apple Of Discord",
+   "flavor": "Look up each atomic number, keep the symbol, and run the symbols together.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      6,
+      39,
+      17,
+      8,
+      15,
+      16
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "47c5c55275002140c88a8a72cd80f28ce88be033b071252a85a57cd08d33d4ad",
+   "partials": {},
+   "hints": [
+    "Each number is an atomic number. Write down each element's chemical symbol and read the symbols together as one word.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Element spelling",
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Tartarus",
+   "flavor": "A board full of noise, and one horseman who knows exactly where to step.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "CQRAYQZT",
+      "QDBMKKPU",
+      "AASPHWTN",
+      "EIPTOMJV",
+      "EHRXSYOC",
+      "PRIDDDCN",
+      "GRDBKJKQ",
+      "BVVVBUEC"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from d4: Ne6 Nd8 Nb7 Na5 Nc6."
+    }
+   ],
+   "hash": "6a17a17b6288354571f78a1ec6649370955e48a61452f6e6e33ef6f32875e21f",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Knight's path",
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Pandora's Jar",
+   "flavor": "Cross off everything you recognise. What nobody claims is what you came for.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with Delphi (lengths 4, 4, 4, 4, 5, 5, 6, 6, 6), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "RATCENA",
+      "ROLLOPA",
+      "SERAGOA",
+      "NSAYORT",
+      "UUAREHL",
+      "HERMESA",
+      "TZNERIS"
+     ],
+     "plain": true,
+     "words": [
+      "APOLLO",
+      "ARES",
+      "ATLAS",
+      "HERA",
+      "HERMES",
+      "NECTAR",
+      "SIREN",
+      "TROY",
+      "ZEUS"
+     ]
+    }
+   ],
+   "hash": "4fe7fe61d0693d0ff577be0d6c59b256022d0f2c98edff0fefafe67fed857035",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: APOLLO, ARES, ATLAS, HERA, HERMES, NECTAR, SIREN, TROY, ZEUS.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Word search leftovers",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Laurel Wreath",
+   "flavor": "The typesetter dropped the tray. Every letter landed in the right column, at least.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "GOOY",
+      "OOPTT",
+      "HHNOTU",
+      "EIORS",
+      "EIRST",
+      "AIST",
+      "DNPT",
+      "EHOSU",
+      "LNOWZ",
+      "ELWZ",
+      "BLR",
+      "ETUY",
+      "FHOT",
+      "EIOU",
+      "DRS"
+     ],
+     "mask": [
+      "....#......#...",
+      "#....#......#..",
+      "#........#...#.",
+      ".#...#....#...#",
+      "......#...#...#",
+      "...#..#########"
+     ]
+    }
+   ],
+   "hash": "2487178d399a6307b690add9a0ec3520dd5a981f3b6812b3418c5ea9ad116f78",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Drop quote",
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Oracle Is Closed",
+  "flavor": "Someone underlined a few verses. This page has its own chapters.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 3 v. 4",
+     "Ch. 4 v. 6",
+     "Ch. 1 v. 2",
+     "Ch. 2 v. 5",
+     "Ch. 4 v. 3",
+     "Ch. 2 v. 4",
+     "Ch. 1 v. 2"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "bffd7e52bcf54e70d11f08704c107bee09a6c5b8f7022919afafedf51cd4164d",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with O."
+  ]
+ },
+ "described": true
+}

@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-11",
+ "difficulty": "medium",
+ "salt": "2026-12-11/medium",
+ "number": 76,
+ "round": "The Oracle Is Closed",
+ "intro": "The Pythia has been silent since the first frost, and the pilgrims still climb the sacred way carrying strips of cedar bark. On each strip a traveller has written one riddle and sworn it by the god whose name is burnt at its head, then handed it to the doorkeeper without a word. The doorkeeper drops each bark into a tall rack of limestone pigeonholes set into the wall before the temple door, and every hole is cut to receive one strip alone; a strip that is too long is left on the sill, while one too short rattles until it is tried elsewhere. No one may choose the hole by the god's name; the wood is tried against the stone until it fits, and only then is the oath read aloud. The rack stands there in the laurel smoke, full and closed, while the omphalos waits under the bronze tripod.",
+ "echo": "Before the gods there were their parents, and they were very large.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Elysian Fields",
+   "flavor": "Two forward, one across.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "JNIRRUDQ",
+      "KZNAMIAZ",
+      "SJMSFAPS",
+      "MAGIMMWJ",
+      "NNMWCGQX",
+      "BMPMAEIX",
+      "YOWYIBBT",
+      "VGYMVRJO"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from g4: Ne3 Nf1 Nh2 Nf3 Ne5 Nf7 Nh6."
+    }
+   ],
+   "hash": "f325082fd59e1dbe3062f0413d54e0f925f35a6cdd12e5d7d28e8dc6a198e2ad",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Ambrosia",
+   "flavor": "The spy always carried a novel. This page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The Oracle at Delphi has stopped answering questions. Instead she has left a set of riddles, each one sworn upon a different god.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "9.6",
+      "16.1",
+      "23.1",
+      "18.1",
+      "19.5",
+      "21.1",
+      "20.1",
+      "9.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "a324cae9fa182599d3e47d9826743c397b42e6fac57e8250c23b5cbe530902f8",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?",
+    "The first number finds a word on the page; the second finds a letter in it."
+   ],
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "The Golden Fleece",
+   "flavor": "Tidy up the inventory.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "DSEATLDUA",
+      "NSPIXHH",
+      "LOOAPUL",
+      "TRANCNE",
+      "ISRDEN",
+      "EAATNHE",
+      "REHSDA",
+      "TMEEDERB",
+      "OTASAPR",
+      "LECIHAMR",
+      "RAMNTUOIT"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "df2d0c9bf7f5b26c35ed492ac287ef8b56cbc1bb04cff22481aea0974fc40a35",
+   "partials": {},
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?",
+    "Rearrange each into a theme word; the spare letters, in order, are the answer."
+   ],
+   "length": 11
+  },
+  {
+   "id": 4,
+   "title": "The Styx",
+   "flavor": "Walk the fence; don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NDPEY TTSSE ZJOOA SOOYX ETDNO EOETI FROHP IESUT NWRNR ISSBE CANGH ATRIS EDCU",
+     "wide": true,
+     "rails": 3
+    }
+   ],
+   "hash": "41a5488908cf43c91c42bf9c123610987b313faa2e8c92730cbc647aafb78623",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 9
+  },
+  {
+   "id": 5,
+   "title": "Nothing In Excess",
+   "flavor": "The labels matter more than the colours.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#41544C",
+      "#415320"
+     ]
+    }
+   ],
+   "hash": "dc7a3dc5d33c7f96140ca642acbcd3584d50517b1e36b4551cd21f0d9daa0654",
+   "partials": {},
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?",
+    "Each pair of hex digits is an ASCII code: three characters per colour."
+   ],
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Oracle Is Closed",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 8,
+      "shade": 7
+     },
+     {
+      "len": 9,
+      "shade": 4
+     },
+     {
+      "len": 7,
+      "shade": 2
+     },
+     {
+      "len": 5,
+      "shade": 3
+     },
+     {
+      "len": 11,
+      "shade": 3
+     }
+    ]
+   }
+  ],
+  "length": 5,
+  "hash": "f3f8a544d9010b331193b0aaebb0580f4255a61294677b7335a845391493c6db",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}
