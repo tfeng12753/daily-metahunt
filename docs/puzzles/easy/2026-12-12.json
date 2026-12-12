@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-12",
+ "difficulty": "easy",
+ "salt": "2026-12-12/easy",
+ "number": 77,
+ "round": "Valley Of The Kings",
+ "intro": "The excavators broke the seal on a tomb that appears on no dynasty list, and the lamp light shows chambers emptied by some careful thief or some careful god: each one holds only dust and, at the end of the straight passage, a single inscription carved in a script that is not quite hieroglyphic. The foreman keeps his own field ledger in a different spirit, though; every line in it has exactly two numerals, ink thinned to rust, and he says the tomb's signs seem to fall into the same pairs when his lamp swings past. The crew treats that as the rule for the closing reckoning: it must be kept in the same two-number hand, with no name, no prayer and no extra word. What the paired figures point at is something the light will settle, not the spade.",
+ "echo": "The reeds by the river were split, pressed and dried into the first paper.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Field Of Reeds",
+   "flavor": "Every word inside the tomb went through the blender, but each one came out whole.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "YNOBDO",
+      "CEEXTEPD",
+      "NEANOY",
+      "OT",
+      "GTE",
+      "THSI",
+      "AFR",
+      "OS",
+      "HET",
+      "ERIZP",
+      "SI",
+      "JUTS",
+      "ENO",
+      "ORWD",
+      "MYMUM"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "0bfd7b8c7f8a12f7ce34061842f1711a2ab3fe82af87969d931c71190a59c7ae",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 5
+  },
+  {
+   "id": 2,
+   "title": "Hall Of Records",
+   "flavor": "Up and down, up and down: four rows, one long sentence, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EOTIN RHYTH EIVGO NEWTI GODTE DONFT IGISS EYDUN SHSLW ADWRU ARMSA SARHD AENOW OPO",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "d1c024d264e93c824b8055a4d8daf0561fc81baf2fe5656964611f2df33b2bd0",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with O."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Weighing Of The Heart",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      "JKI..S",
+      "L.XJ..",
+      "KLJS.X",
+      "...KJL",
+      "..L...",
+      "S..X.."
+     ],
+     "alphabet": "IJKLSX",
+     "marks": [
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "3abb117ba327567384878f14cc92e792db04c18aa5b22696cd9afb2ce94c755d",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with I."
+   ],
+   "technique": "Letter sudoku",
+   "length": 4
+  },
+  {
+   "id": 4,
+   "title": "Seal Unbroken",
+   "flavor": "Numbers in pairs, pencilled in the margin: a page reference is a very old kind of key.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The excavators broke the seal on a tomb that appears on no dynasty list. Every chamber is empty except for a single inscription, carved in a script that is not quite hieroglyphic.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "13.5",
+      "28.3",
+      "15.4",
+      "27.2",
+      "20.2",
+      "27.5",
+      "32.10",
+      "10.1",
+      "32.6",
+      "31.2",
+      "10.7"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "a46bbd4f996946f9ca9f01e855a92c4b70157322fc560575bc032ef4b506bb19",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Book cipher",
+   "length": 11
+  }
+ ],
+ "meta": {
+  "title": "Meta: Valley Of The Kings",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell. Every day was one of your puzzles.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 4, 6 bells",
+     "Day 2, 2 bells",
+     "Day 4, 6 bells",
+     "Day 1, 5 bells",
+     "Day 4, 3 bells",
+     "Day 4, 10 bells",
+     "Day 3, 2 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "94b5e171adb3245957b5a06530005a2609dff9f7c4cf50f9f8d41efcc3b76f41",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with P."
+  ]
+ },
+ "described": true
+}

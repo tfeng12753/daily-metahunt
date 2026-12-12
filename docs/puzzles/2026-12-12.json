@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-12",
+ "difficulty": "hard",
+ "salt": "2026-12-12",
+ "number": 77,
+ "round": "Valley Of The Kings",
+ "intro": "The excavators broke the seal on a tomb that appears on no king's list and spent three mornings inside it without finding a body or a ba. Every chamber is bare except for a single inscription whose signs are almost, but not quite, the sacred carvings, and the air smells of limestone and sealed honey. Behind the last door stands a cedar box that the foreman will not let anyone borrow from; its pigeonholes have been cut, as the workmen say, to fit one thing each, and nothing has ever forced its way in beside its neighbour. The finds from the day are laid in there according to that box's own patience, and then the lamps are banked low.",
+ "echo": "What walks on four legs in the morning, two at noon and three in the evening?",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Canopic Jars",
+   "flavor": "Two directions at a time, and never a destination. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "S & SE",
+      "E & S",
+      "S & SE",
+      "E & SE",
+      "SW & E",
+      "N & W",
+      "W & SE",
+      "SE & E",
+      "SE & SW",
+      "E & S",
+      "E & SW"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "f816046a54a152e22d9b53489c6c0cd94decf80df9dbaa4b3b8f7fbfd5abcc38",
+   "partials": {
+    "3b8b10e748e6f395c1f99f09378fa22caa28bc3166cc84de305c371a781d9b29": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that. And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Seal Unbroken",
+   "flavor": "The quiz only ever asks how many.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Red balls racked at the start of a snooker frame",
+      "Lines in a villanelle",
+      "Squares in a noughts-and-crosses grid",
+      "Holes on a full golf course",
+      "Squares in a noughts-and-crosses grid",
+      "Lines in a villanelle"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "e2fd8a6d9214bed701aad330a61ffd58580de93bc7b6ada7155e92ad2f137662",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Solar Barque",
+   "flavor": "Every letter here is wearing someone else's coat.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TXCF FXP AGMONPO ACOONPI TCR LGF JGBI GO RPAOPFR KMF C RNLJBP TGOI LNBP",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "d7d9b7ed3777d2104b01cd82eca69cf38d0b279ffd11b6dd3bff15b78490e3ef",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "The Inundation",
+   "flavor": "The picture is worth exactly one word.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       5,
+       5,
+       4,
+       3,
+       4,
+       1,
+       1,
+       1,
+       4,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       5,
+       1,
+       4,
+       4,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       4,
+       5
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       5,
+       5,
+       1,
+       1,
+       3,
+       4,
+       5,
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       52,
+       0
+      ],
+      [
+       3,
+       52,
+       0
+      ],
+      [
+       0,
+       27,
+       1
+      ],
+      [
+       4,
+       42,
+       0
+      ],
+      [
+       4,
+       45,
+       0
+      ],
+      [
+       3,
+       45,
+       0
+      ],
+      [
+       1,
+       46,
+       0
+      ],
+      [
+       1,
+       42,
+       0
+      ],
+      [
+       4,
+       24,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "e1d6a8dcdee8b33c5d27a8920e7f8d099acb8f78505d674958a7cffea2f57e39",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Opening Of The Mouth",
+   "flavor": "Pairs of numbers pencilled in the margin.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The excavators broke the seal on a tomb that appears on no dynasty list. Every chamber is empty except for a single inscription, carved in a script that is not quite hieroglyphic.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "32.7",
+      "31.2",
+      "19.2",
+      "6.1",
+      "23.5"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "a7d7cea5cd2168ede1e6bb6b46dcd6c8e912b76f085f5bec809fc15afb79cd5d",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Field Of Reeds",
+   "flavor": "One horseman, and a field full of noise.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "OELUQLHU",
+      "IOXQDMRD",
+      "ZSSQQDOO",
+      "MGHEQJPR",
+      "YJXQYLIX",
+      "CSNXBIYI",
+      "ILMOGSAM",
+      "DRSANILT"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from g4: Nf6 Ne4 Nc3 Nd1 Nf2 Nh1 Ng3."
+    }
+   ],
+   "hash": "56a094c5a830a78a82dbc951d4bfbe763fc91bc88f9932f112e48db7f8e54f4f",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Valley Of The Kings",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 10,
+      "shade": 8
+     },
+     {
+      "len": 11,
+      "shade": 6
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 7,
+      "shade": 2
+     },
+     {
+      "len": 5,
+      "shade": 2
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "239ffd64c56ccf3b83227b0f535dad58d91dfff9c2ea10c87337b8a7295c38be",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

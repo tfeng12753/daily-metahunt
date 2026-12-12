@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-11",
+ "number": 76,
+ "difficulty": "medium",
+ "final": "TITAN",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Elysian Fields",
+   "answer": "ARTEMIS",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "ARTEMIS",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Ambrosia",
+   "answer": "ARGONAUT",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "ARGONAUT",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Golden Fleece",
+   "answer": "THUNDERBOLT",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "THUNDERBOLT",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Styx",
+   "answer": "NARCISSUS",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "NARCISSUS",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Nothing In Excess",
+   "answer": "ATLAS",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "ATLAS",
+   "mutated": null
+  }
+ ]
+}

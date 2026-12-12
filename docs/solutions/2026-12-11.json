@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-11",
+ "number": 76,
+ "difficulty": "hard",
+ "final": "LABYRINTH",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Golden Fleece",
+   "answer": "TROY",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "TROY",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Twelve Labours",
+   "answer": "NARCISSUS",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "NARCISSUS",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Tartarus",
+   "answer": "THUNDERBOLT",
+   "mechanism": "Mixed number bases",
+   "transform": "ROT13",
+   "encoded": "GUHAQREOBYG",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Judgement Of Paris",
+   "answer": "HERA",
+   "mechanism": "Gapless Morse",
+   "transform": "ROT13",
+   "encoded": "UREN",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Know Thyself",
+   "answer": "TRIDENT",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "TRIDENT",
+   "mutated": null
+  }
+ ]
+}
