@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-13",
+ "difficulty": "hard",
+ "salt": "2026-12-13",
+ "number": 78,
+ "round": "Seismograph",
+ "intro": "The needle on the seismograph has begun drawing characters, and the observatory has twelve hours before the mountain says whatever it is trying to say. Dr. Elara copies each trembling line into the ledger with a stub of chalk, because the ink smears on thin paper and the chalk does not. When a character comes out askew, she leaves the ledger as it fell and puts the askew version on a small card in the tin by the door, which she calls the mountain's hesitations. The junior staff have learned not to throw those cards away, though nobody can say why. Outside, the fumaroles hiss against the glass, and the mountain keeps on writing.",
+ "echo": "The ground is a jigsaw whose pieces drift a few centimetres every year.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Deep Time",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "THPYR EDEHT IOETP OENWA WDTET NERRE FTIEE ANLSG HAODE HLNDS IATTB ETC",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "772de8e8502e3416ad2f1c45dfb9dfd07bc4109fef301ab9e93076e897b0a52e",
+   "partials": {
+    "2213949dad92ebadada7e3a589e94e0b042ad6c34febfb17d0b04da02a4eb021": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Aa",
+   "flavor": "Everything came out of the wash with a little something extra. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "FLUGTA",
+      "HNESTMIED",
+      "ALERFPSFD",
+      "MUPIMCE",
+      "ATRZIEGN",
+      "TNZAQUR",
+      "RVTCLASY"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "1d7fa0e085d29cb03cddfa14760c23168f53d9e7ad7abc98f207e343bba39fc5",
+   "partials": {
+    "08455b07f0471b99aef41b806de7a5578f93f1d403562f5a793d6602d7264f1b": "You've decoded it, but it's not finished. One more layer.",
+    "66e602b7e847ea22b93462e9c957925c543a0620ede461dca1d7f7327f1b6e04": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Richter",
+   "flavor": "Everything fell straight down, and landed in the right column.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "AAEIST",
+      "CHILM",
+      "EHNOPT",
+      "ILNO",
+      "DGMNSY",
+      "DEEI",
+      "AEGSS",
+      "AHNNS",
+      "ADTY",
+      "GIS",
+      "AEIN",
+      "LLT",
+      "ILPW",
+      "ALMS"
+     ],
+     "mask": [
+      "...#.......#..",
+      ".#......#..#..",
+      "...#.....#...#",
+      ".....#...#..#.",
+      ".....#....#...",
+      "......########"
+     ]
+    }
+   ],
+   "hash": "c36532b87380e80f9b44d6962c9a72b32a1be41a35007a4fc48f2268aeafc807",
+   "partials": {
+    "a6eaf4a390f3e2b3fa8bf262f2b3ed849f75dc8743a7fb8013f54e685185ce73": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Lahar",
+   "flavor": "One horseman, and a field full of noise. The tape was spooled back onto the wrong reel.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "FSPQTDER",
+      "GPBMPVXH",
+      "MMRBTMOD",
+      "WWJLELSM",
+      "OOZLAFFF",
+      "NRHFIWXL",
+      "BCFCHGBZ",
+      "UMPIEEQS"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from c5: Nb3 Na1 Nc2 Nd4 Ne6 Ng5."
+    }
+   ],
+   "hash": "d5d2eb8c081bdcfeda1d9bfaa0ac0d2aa50fe8777affa9ec982548b2635b5413",
+   "partials": {
+    "f8dca77f877b7ceebe4e689603dd92470b1231b4e95625a6b94577eaf6637ddb": "You've decoded it, but it's not finished. One more layer.",
+    "d7a2506e03fcf00272f8995eac5d8aca8988b318fda2afada28a65bc95a6ef07": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Tephra",
+   "flavor": "All the right letters, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SI",
+      "DNA",
+      "WNTA",
+      "DSNE",
+      "OWDR",
+      "RFMO",
+      "UHTN",
+      "UYO",
+      "RWOD",
+      "ELAMTO",
+      "HITW",
+      "DOOG",
+      "ELINSG",
+      "A",
+      "TIHS",
+      "EYVER",
+      "EGPA",
+      "HET"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "14c5ec740ad08da2c54cb8f7b5602718f2d31082dc088f9a891fc0a399a10cd7",
+   "partials": {
+    "0afa60f5a68e24f33f48eaf9a1b208aca47cf2bd975112905d8f03e7017f09d4": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Pyroclastic",
+   "flavor": "Through the wall: bursts of knocks, always in pairs. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•••••",
+       "••••"
+      ],
+      [
+       "•••••",
+       "•••••"
+      ],
+      [
+       "••",
+       "•••"
+      ],
+      [
+       "•••••",
+       "•••••"
+      ],
+      [
+       "•••",
+       "••"
+      ],
+      [
+       "••",
+       "••"
+      ]
+     ]
+    }
+   ],
+   "hash": "4cfa3d066041ba60706df592b248795407fc69206b648692598fbcc5865fc9a2",
+   "partials": {
+    "c01f60ef7f750fecaee53f034759abc2a8c6a64cd04421f18e93125d289f3b8b": "You've decoded it, but it's not finished. One more layer.",
+    "04e86bd70b2cbbd75450854f689282477938725d910343eed3da9c525d0e5a8c": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Subduction",
+   "flavor": "A snail wrote this.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "ONYAMUOYE",
+      "WDNAATAIN",
+      "WMEHTOTTO",
+      "RON···NSD",
+      "IVE··EODL",
+      "TEXTONYRL",
+      "EQUIETLOE",
+      "DOWNTHEWW"
+     ]
+    }
+   ],
+   "hash": "f58f6a4d9fe80d7ff315568afcf3045162837da46a1688584fb3c90e4ca28ffe",
+   "partials": {
+    "96a2aa4417de0e23b919e5c789de947d3e25930cb0583168ffce53c24915c1d8": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Plate Boundary",
+   "flavor": "Every answer is small, and none is bigger than it needs to be. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Days in a fortnight",
+      "Primary colours of light",
+      "Faces on an icosahedron",
+      "Months in a year",
+      "Players on a rugby union side",
+      "Original British colonies that became the United States"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "e76b14ba9ed0c57763710ab213312e4fb2e2f2f8a3441708bfcb5fc2059d5d76",
+   "partials": {
+    "1e8f5af603ca9b735d293f860f85921610c08f7e450ede719a051cae35b4af69": "You've decoded it, but it's not finished. One more layer.",
+    "d014323bff0135d00b03f2db72cedc281f4d1525e30954cf85bf2fcd6f0ab12a": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Seismograph",
+  "flavor": "Every report is one slip away from perfect.",
+  "blocks": [],
+  "length": 8,
+  "hash": "426c676b0898ed15dedbe81ae0ae66a8f4a71ceae135ae0ca4af3d9865fc4a2c",
+  "hints": [
+   "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
+  ]
+ },
+ "described": true
+}

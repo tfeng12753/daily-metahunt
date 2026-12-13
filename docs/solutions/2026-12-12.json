@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-12",
+ "number": 77,
+ "difficulty": "hard",
+ "final": "SPHINX",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Canopic Jars",
+   "answer": "TUTANKHAMUN",
+   "mechanism": "Semaphore (compass bearings)",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "GFGZMPSZNFM",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Seal Unbroken",
+   "answer": "OSIRIS",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "OSIRIS",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Solar Barque",
+   "answer": "NILE",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "NILE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Inundation",
+   "answer": "HIEROGLYPH",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "HIEROGLYPH",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Opening Of The Mouth",
+   "answer": "LUXOR",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "LUXOR",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Field Of Reeds",
+   "answer": "DYNASTY",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "DYNASTY",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-12",
+ "number": 77,
+ "difficulty": "medium",
+ "final": "PHARAOH",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Cartouche",
+   "answer": "FALCON",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "FALCON",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Canopic Jars",
+   "answer": "AMULET",
+   "mechanism": "Baconian cipher",
+   "transform": null,
+   "encoded": "AMULET",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Book Of The Dead",
+   "answer": "TUTANKHAMUN",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "TUTANKHAMUN",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Solar Barque",
+   "answer": "CARTOUCHE",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "CARTOUCHE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Curse Of The Tomb",
+   "answer": "TEMPLE",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "TEMPLE",
+   "mutated": null
+  }
+ ]
+}

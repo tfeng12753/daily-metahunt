@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-13",
+ "difficulty": "easy",
+ "salt": "2026-12-13/easy",
+ "number": 78,
+ "round": "Seismograph",
+ "intro": "The needle on the seismograph has started drawing letters, and the observatory has twelve hours before the mountain says whatever it is trying to say. The volcanologists have left their working papers in the custody of an archivist who files every sheet by its heading, then keeps the headings in strict alphabetical order. She has a quiet habit when a sentence must be recovered: she straightens the folders into title order, runs her finger along the shelf until it reaches the proper place, and opens that folder to the same depth as its place, copying the single letter she finds there. Repeat one folder after another, and the copied letters are the mountain's reply. Nothing else is taken from the papers; only the letter waiting at each folder's own depth once the headings have been obeyed.",
+ "echo": "When the mountain empties itself, the summit falls in and leaves a cauldron.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Pyroclastic",
+   "flavor": "A mosaic at the observatory was taken apart tile by tile, and all that was kept was the count of each run.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       3,
+       1,
+       5,
+       5,
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       3,
+       5,
+       1,
+       5,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ]
+     ],
+     "givens": [
+      [
+       3,
+       7,
+       0
+      ],
+      [
+       0,
+       10,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "874596f28958c55afb47af9986f83b9e0fe398f20354bea9c77f51d852d9e0dd",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Nonogram",
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Richter",
+   "flavor": "The knight never moves in a straight line, and neither does the truth at the observatory.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "FTXRYZOC",
+      "UEMGHKPG",
+      "DORXNXSC",
+      "SUESFYUB",
+      "JLJXDTZS",
+      "VYUVVZDN",
+      "NRBZITPL",
+      "XZTAUNXK"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from f8: Nd7 Nc5 Nb3 Na5 Nb7 Nd8."
+    }
+   ],
+   "hash": "37c8d97f90e3d50ce39a9189b8136437d18f4c090a873d4e42676771514be4aa",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with G."
+   ],
+   "technique": "Knight's path",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Lahar",
+   "flavor": "Everything at the observatory got thrown in the tumble dryer, and every item came out with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "HCTLSSI",
+      "OALSSFI",
+      "NSLOIVEEMT",
+      "CYRLASAT"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "d475d8fbdfdf83385d7e4ade86e655b11d79414743d73ef698bbae995a7a252a",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 4
+  },
+  {
+   "id": 4,
+   "title": "Deep Time",
+   "flavor": "Short, long, short: no spaces. Match each run to a word from the list, then count along it.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": ".--...---..-.-..",
+       "len": 6,
+       "index": 5
+      },
+      {
+       "code": "..-.---.........-..",
+       "len": 6,
+       "index": 2
+      },
+      {
+       "code": ".-.....-.-",
+       "len": 4,
+       "index": 1
+      },
+      {
+       "code": "--..-..--...-.",
+       "len": 7,
+       "index": 7
+      }
+     ],
+     "bank": [
+      "FAULT",
+      "FOSSIL",
+      "GRANITE",
+      "MANTLE",
+      "PUMICE",
+      "QUAKE",
+      "RIFT",
+      "SUMMIT"
+     ]
+    }
+   ],
+   "hash": "c912cebc66304927196ec7c0e72fce76272946491f884df432f7c5ef2ce1468e",
+   "partials": {},
+   "hints": [
+    "Each line is a word from this round's theme in Morse code with the gaps between letters lost. Work out which word fits the dots, dashes and letter count, then take the letter at the position shown.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Gapless Morse",
+   "length": 4
+  },
+  {
+   "id": 5,
+   "title": "Pahoehoe",
+   "flavor": "The spy's handbook said to always carry a novel. It never said which one; this page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The needle on the seismograph has started drawing letters. The observatory has twelve hours before the mountain says whatever it is trying to say.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "11.3",
+      "17.3",
+      "13.4",
+      "15.3",
+      "17.3",
+      "22.2"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "fa447499ac3ba42a579bde587b94f710884cb348ea100c59183e7f1676734eb4",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Book cipher",
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Ring Of Fire",
+   "flavor": "All the right letters, all in the right words, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "YUOR",
+      "WRENAS",
+      "FRO",
+      "HITS",
+      "ULPZEZ",
+      "SI",
+      "ASFEDLRP",
+      "UBT",
+      "OD",
+      "TON",
+      "LLTE",
+      "EHT",
+      "TORHSE",
+      "OWH",
+      "YUO",
+      "OGT",
+      "TI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "a088a98e7dac3e9b104b3e7c9f0a8e6aa0dedb3b201561f073f57658ff71254f",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with F."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 8
+  },
+  {
+   "id": 7,
+   "title": "Plate Boundary",
+   "flavor": "Pulled from a burnt-out board. Only the first two stripes on each part were ever meant to be read.",
+   "blocks": [
+    {
+     "type": "resistors",
+     "items": [
+      [
+       "black",
+       "orange",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "yellow",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "yellow",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "grey",
+       "black",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "hash": "5c20e210bde5db9c5d7adc302979e77a8e7eaa146b6b5f37ca571aedcb31defb",
+   "partials": {},
+   "hints": [
+    "Read the first two bands of each resistor as digits (black 0 … white 9) and use the number as a letter position.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Resistor colour bands",
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: Seismograph",
+  "flavor": "File everything the way an archivist would, by its heading. Then walk down the drawer.",
+  "blocks": [],
+  "length": 7,
+  "hash": "47bc8d440529b2d1b424b6dfb5f8af07c805d494ab198d7b8f03c14e88a1355d",
+  "hints": [
+   "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+   "To check you're on track: the final answer begins with C."
+  ]
+ },
+ "described": true
+}
