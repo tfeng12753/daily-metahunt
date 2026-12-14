@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-14",
+ "difficulty": "medium",
+ "salt": "2026-12-14/medium",
+ "number": 79,
+ "round": "The Night Train",
+ "intro": "Somewhere between two stops that no longer exist, the night train stopped. When it started again, every pass had been replaced with a puzzle. The passengers read them by the dim light of the corridor, and the porter's manifest, which he checks twice, has one name too many on every page. Tea goes cold in the cup beside it. The spare berth had been given to a woman who answered to no surname, and she sleeps through every announcement, her breath steady as the rails. No one has asked her where she boarded, or why her pass is blank.",
+ "echo": "Agatha Christie booked a murder on the fastest train out of Istanbul.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Leaves On The Line",
+   "flavor": "Turn it up. It's saying something, just not in words.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "morse",
+     "groups": [
+      "-",
+      "..",
+      ".",
+      "-.-.",
+      "-.-",
+      ".",
+      "-"
+     ]
+    }
+   ],
+   "hash": "b23d51573d1832f05f784cf2e92df6139c18e93c880e8976f88d5ce0a365a8b0",
+   "partials": {
+    "bc64452fbbfdbee3737456433b26ba4e5c7748f33de70877a6754532bd201bf9": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only two kinds of mark, in groups of one to four. Which old alphabet is built from exactly that?",
+    "Morse code: one mark is a dot, the other a dash. Try it both ways round."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Rolling Stock",
+   "flavor": "Walk the fence; don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "WTOER DNORR BSLRE EHTHC UIRAR EWSOG LOSCE SUAIG EODLE XRAER CIATD ETTNW SP",
+     "wide": true,
+     "rails": 3
+    }
+   ],
+   "hash": "6ef87b718dec7c1e3fce978503ff2d6fea1452aedc154604b702874ad7119f13",
+   "partials": {
+    "80cbfdc7b63d932e37d4c049d19d315734f52898816c20386baaec8b81353d42": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "The Up Line",
+   "flavor": "Each entry picked up a hitchhiker on the way.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "CTASME",
+      "TSWHLOEI",
+      "UGGEMA",
+      "OERPRPT",
+      "IASNGID",
+      "RALARCIR",
+      "AGTGGELU",
+      "MOLGCINUP",
+      "DETOEP",
+      "NEEDTNR",
+      "TAGLISN",
+      "PUNREODUHSO"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "3ec7574e66fcc8f866dbddf7ff18bb0959d31a9740fcf9a15c77fd49dea3f002",
+   "partials": {
+    "6e4cfc7030bcf17191605c49fa291bac92641137376d5eabdf0f7c16dbee1784": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?",
+    "Rearrange each into a theme word; the spare letters, in order, are the answer."
+   ],
+   "length": 11
+  },
+  {
+   "id": 4,
+   "title": "Points Failure",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "OURY",
+      "NAWSRE",
+      "ROF",
+      "HIST",
+      "ZZLEPU",
+      "SI",
+      "RORUCOCDNT",
+      "TUB",
+      "OD",
+      "NTO",
+      "LETL",
+      "HTE",
+      "TEHSRO",
+      "WHO",
+      "UYO",
+      "TGO",
+      "TI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "65e1316f2fce1ce1f3f2cd816d3aa44aaaefe80f4e5ea91a65c1731e294f4501",
+   "partials": {
+    "e4f02c470ebe3352ae33a76e6d8a07f32baf42477f6ceb82d6b064b87b96e24c": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 9
+  },
+  {
+   "id": 5,
+   "title": "Night Mail",
+   "flavor": "Only one page survived. It was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Somewhere between two stations that no longer exist, the night train stopped. When it started again, every ticket had been replaced with a puzzle.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "4.8",
+      "2.3",
+      "16.3",
+      "5.1",
+      "11.4",
+      "1.4",
+      "12.3",
+      "6.1"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "029b615e037c4faaf490a071ea84112ef1e4cff5a1ecc70439d7808b3d7f5c21",
+   "partials": {
+    "295ddedc72ccd828142ef6b9341f744907a2910990a434074e74b3568ee34be2": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?",
+    "The first number finds a word on the page; the second finds a letter in it."
+   ],
+   "length": 7
+  },
+  {
+   "id": 6,
+   "title": "Request Stop",
+   "flavor": "Everything that belongs is in there somewhere. Some things don't belong. Start from the end; that's where it started.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 7 words to do with the sleeper car."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "TOPEDNN",
+      "REFFUBO",
+      "AREDNET",
+      "MESKARS",
+      "BOILERI",
+      "EGUAGBP",
+      "RAILCAR"
+     ],
+     "plain": true,
+     "words": [
+      "BOILER",
+      "BUFFER",
+      "DEPOT",
+      "GAUGE",
+      "PISTON",
+      "RAILCAR",
+      "TENDER"
+     ]
+    }
+   ],
+   "hash": "d6998568101fc81549582d53fade1091f3bbd981a8ee244afb8c51bd98991f95",
+   "partials": {
+    "7b09e15bfacc903183a799a774e77892e1dc70cbf69addad07241bdc065a4adf": "You've decoded it, but it's not finished. One more layer.",
+    "5a241d44925ce35252b7983e323d9d52c261fb44f1e25d90e3cf8a1b8889b3e1": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer. Then one more layer: Read what you get backwards.",
+    "The hidden words are: BOILER, BUFFER, DEPOT, GAUGE, PISTON, RAILCAR, TENDER."
+   ],
+   "length": 8
+  },
+  {
+   "id": 7,
+   "title": "Last Call",
+   "flavor": "Fill the gaps.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SWIT_H",
+      "STE_M",
+      "FI_EMAN",
+      "RAILCA_",
+      "PI_TON",
+      "LOCOMOT_VE",
+      "TURNT_BLE",
+      "SIDIN_",
+      "TUNN_L"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "fd0ead09e308f40d44c5999040ff012d376f1cdd35b060cd519e395d9cab2451",
+   "partials": {
+    "a79a8d85f399752f7301b8c83a440892ffdcc5554d7f9ecd9f9e526ce6a15fe0": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Night Train",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 7,
+  "hash": "aee84fa66d7b1db6a5f621ba09ddff401b6f90ef0aea019347529fd3fd24238a",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

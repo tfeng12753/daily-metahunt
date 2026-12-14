@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-13",
+ "number": 78,
+ "difficulty": "easy",
+ "final": "CALDERA",
+ "metaType": "title_diagonal",
+ "explain": "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Pyroclastic",
+   "answer": "MOLTEN",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "MOLTEN",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Richter",
+   "answer": "GEYSER",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "GEYSER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Lahar",
+   "answer": "LAVA",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "LAVA",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Deep Time",
+   "answer": "CORE",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "CORE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Pahoehoe",
+   "answer": "SULFUR",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "SULFUR",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Ring Of Fire",
+   "answer": "FELDSPAR",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "FELDSPAR",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Plate Boundary",
+   "answer": "CINDER",
+   "mechanism": "Resistor colour bands",
+   "transform": null,
+   "encoded": "CINDER",
+   "mutated": null
+  }
+ ]
+}

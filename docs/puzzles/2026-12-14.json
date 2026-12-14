@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-14",
+ "difficulty": "hard",
+ "salt": "2026-12-14",
+ "number": 79,
+ "round": "The Night Train",
+ "intro": "Somewhere between two stations that no longer exist, the night train stopped. When it started again, every ticket had been replaced with a puzzle, and the passengers took them as calmly as they took the tea trolley, folding each one into a coat pocket or pressing it between the pages of a book. The old man in the corner berth has been keeping a ledger all evening, not of names or berths, but of small slips: a smudge on a timetable, a name written twice, the wrong cream in a coffee cup. He calls it his notebook of near-misses, and he never mentions it to anyone, though he adds to it without fail at every stop.",
+ "echo": "Something has come off the rails, and not only the train.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Night Mail",
+   "flavor": "Some letters stand tall; most stay low.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "boiLer LUGgAgE borDER CoNdUCtor FOr COnDucTOr."
+    }
+   ],
+   "hash": "6589082ddd2594f47521f50aec183bba261df53fa52f29959912598303f1d6b1",
+   "partials": {
+    "a9d3d8b0cc2ea4f6f9eeb9525091e95687e4b2c0ca35bb228b89fcc503f4c568": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Two kinds of letter, big and small. How many of them would you need to spell twenty-six different things?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Rolling Stock",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ASK",
+      "ATS",
+      "AVE",
+      "DTH",
+      "E",
+      "EAN",
+      "ECR",
+      "EPT",
+      "ETI",
+      "FOR",
+      "GEH",
+      "ITS",
+      "ONG",
+      "RET",
+      "RTE",
+      "RYL",
+      "SEC",
+      "SPA",
+      "SPO",
+      "THI",
+      "TIM"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 4 3 6 3 1 4 4 4 3 4 6 2 6)"
+    }
+   ],
+   "hash": "e1419fcc084875caf413282afd0f51a6d1b390294bdf4a67d7a40b53ceb07b80",
+   "partials": {
+    "b5997902ccb0d589365b830e07e9079f5a3bb010143365f4f0c5ec4a4915329d": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Request Stop",
+   "flavor": "The radio operator had everything back to front, but only from A to Z.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "India",
+      "Lima",
+      "India",
+      "Mike",
+      "Whiskey",
+      "Sierra",
+      "Lima",
+      "Foxtrot",
+      "Hotel",
+      "Victor"
+     ]
+    }
+   ],
+   "hash": "8282af8b8cc28f24a52c7c7f8955e7c139c9d6bae1d1066ad68d7ea162fd1aca",
+   "partials": {
+    "6df40b123638778ea0acae3ce73582298b7e28103f07446827e7ad00f9fe66c0": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each word stands for a letter, the way radio operators spell. Do those letters read? If not, try the alphabet backwards."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Change Here",
+   "flavor": "Matter, counted, and then spelled.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      88,
+      53,
+      89,
+      18
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "f19a5b8ef20b5b515f9198f123578edb8a92564584de0a115728d8bbbd7147b1",
+   "partials": {
+    "90857889364278c1fd85658a916ffa674fe7db0843f87440609eb3e046664658": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Mind The Gap",
+   "flavor": "It goes round and round, and only gets anywhere in the middle.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "EHTGNIH",
+      "OILEHTT",
+      "PNMESET",
+      "EEA·SRS",
+      "RWI·AOA",
+      "AEHEWFL",
+      "TNORDEE",
+      "OTDEABH",
+      "RTYPEDT"
+     ]
+    }
+   ],
+   "hash": "f68e7143bca0f7061bd6d0f714c3fa778e8bf748940de6481ab1c9155c77c86a",
+   "partials": {
+    "a22376631c8c3f894998d2fe1135d511233e0371c107826cfe31b2e150402c3a": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Platform Nine",
+   "flavor": "Some squares have been given to you for free. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       5,
+       4,
+       5,
+       1,
+       1,
+       3,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       5,
+       1,
+       1,
+       5,
+       1,
+       1,
+       3,
+       1,
+       1,
+       4
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "givens": [
+      [
+       3,
+       24,
+       1
+      ],
+      [
+       4,
+       32,
+       0
+      ],
+      [
+       2,
+       20,
+       1
+      ],
+      [
+       4,
+       31,
+       0
+      ],
+      [
+       0,
+       25,
+       1
+      ],
+      [
+       4,
+       33,
+       0
+      ],
+      [
+       0,
+       31,
+       0
+      ],
+      [
+       0,
+       30,
+       1
+      ],
+      [
+       1,
+       33,
+       1
+      ],
+      [
+       2,
+       32,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "a6c67fadcf07c029955b0c8e4d6e7747830c85ed80ddf7341ceffc292b143066",
+   "partials": {
+    "fec0b0121e7668a8ec0daee9d9f1f85c4421e676210713883787e4505aec0bc3": "You've decoded it, but it's not finished. One more layer.",
+    "0f49274a0f3bbeb8907b882f34f63eaf04253ad24abb7026a9a8ea64797e0a4d": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Dining Car",
+   "flavor": "An inventory, tangled.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the sleeper car."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "STATIONLR",
+      "EGSIDINGE",
+      "LALAOCOCP",
+      "TUTRACKOE",
+      "SGHCTIWSE",
+      "IEETOPEDL",
+      "HREDNETOS",
+      "WREDROBTI",
+      "THGIERFVE"
+     ],
+     "plain": true,
+     "words": [
+      "BORDER",
+      "COAL",
+      "DEPOT",
+      "FREIGHT",
+      "GAUGE",
+      "SIDING",
+      "SLEEPER",
+      "STATION",
+      "SWITCH",
+      "TENDER",
+      "TRACK",
+      "WHISTLE"
+     ]
+    }
+   ],
+   "hash": "c0eb77830330038d47360e42f757a0b642644468804ba3a3d49cee67c725e51b",
+   "partials": {
+    "0a16f8a711934271e2006796caffb61d178b8300fe2206b6e9b08ca0a9bbbd94": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: BORDER, COAL, DEPOT, FREIGHT, GAUGE, SIDING, SLEEPER, STATION, SWITCH, TENDER, TRACK, WHISTLE."
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Signal Failure",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "A.IL.S...",
+      ".........",
+      "...IHP..C",
+      "N.C....D.",
+      ".........",
+      ".P.D.IHL.",
+      "D....L..S",
+      "P........",
+      ".....NI.A"
+     ],
+     "alphabet": "ACDHILNPS",
+     "marks": [
+      [
+       2,
+       2
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       4,
+       4
+      ]
+     ]
+    }
+   ],
+   "hash": "2602652a0576ba6edf0e51fdb12495c67daa1d508a9561947155dc5d45b0ce95",
+   "partials": {
+    "fefbbfda8bce652c7ec3b2236ee59e9e345d6becc6dd1bd0262b04c4b2918ff1": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Night Train",
+  "flavor": "Nothing reached the sleeper car undamaged. The damage, though, was remarkably consistent.",
+  "blocks": [],
+  "length": 8,
+  "hash": "b3cfc5ebd0034de4c800acb2a97556b09915850f84a2f1ea7a8f1ce69cb47561",
+  "hints": [
+   "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
+  ]
+ },
+ "described": true
+}

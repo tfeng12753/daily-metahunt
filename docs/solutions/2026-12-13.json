@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-13",
+ "number": 78,
+ "difficulty": "hard",
+ "final": "TECTONIC",
+ "metaType": "mutation",
+ "explain": "Each feeder decodes to its answer with a single wrong letter. Those substituted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Deep Time",
+   "answer": "CINDER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "CINDET",
+   "mutated": "CINDET"
+  },
+  {
+   "id": 2,
+   "title": "Aa",
+   "answer": "TSUNAMI",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "GHFMZNV",
+   "mutated": "TSUNAME"
+  },
+  {
+   "id": 3,
+   "title": "Richter",
+   "answer": "LIMESTONE",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "LIMECTONE",
+   "mutated": "LIMECTONE"
+  },
+  {
+   "id": 4,
+   "title": "Lahar",
+   "answer": "SULFUR",
+   "mechanism": "Knight's path",
+   "transform": "Reversal",
+   "encoded": "RUFLTS",
+   "mutated": "STLFUR"
+  },
+  {
+   "id": 5,
+   "title": "Tephra",
+   "answer": "MANTLE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "MAOTLE",
+   "mutated": "MAOTLE"
+  },
+  {
+   "id": 6,
+   "title": "Pyroclastic",
+   "answer": "BASALT",
+   "mechanism": "Tap code",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "YZHZMG",
+   "mutated": "BASANT"
+  },
+  {
+   "id": 7,
+   "title": "Subduction",
+   "answer": "STRATA",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "STIATA",
+   "mutated": "STIATA"
+  },
+  {
+   "id": 8,
+   "title": "Plate Boundary",
+   "answer": "MOLTEN",
+   "mechanism": "Number trivia",
+   "transform": "Reversal",
+   "encoded": "NCTLOM",
+   "mutated": "MOLTCN"
+  }
+ ]
+}

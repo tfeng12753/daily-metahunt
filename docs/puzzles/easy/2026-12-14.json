@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-14",
+ "difficulty": "easy",
+ "salt": "2026-12-14/easy",
+ "number": 79,
+ "round": "The Night Train",
+ "intro": "Somewhere between two stations that no longer exist, the night train stopped. When it started again, every ticket had been replaced with a puzzle, and the passengers in the sleepers found the puzzles ordinary enough until they reached the conductor's ledger. That ledger is written in ink that smells of coal tar, and every entry is only ever two numbers: the first says which puzzle the passenger was holding, the second says where inside that puzzle a word is hiding. The conductor will not tell anyone the answers; she only taps the two columns and says the left one is the name and the right one is the place to stand. The sleepers are learning to read the ledger before they read the puzzles.",
+ "echo": "The last car of the freight train, where the brakeman kept his stove.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Up Line",
+   "flavor": "Scrambled inventory. Each entry picked up one hitchhiker on the way through the machine.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "OICELRB",
+      "OPRTPSSAA",
+      "RRNUEOHUSOD",
+      "CRRRALAI",
+      "EGGUAI",
+      "CIKTEAT",
+      "EITWLHSG",
+      "ECOVOTEMILO"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "5d2e700d7ac6051d734068842848c21f6abaf62f281bc64e647db15a6e6e8418",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Last Call",
+   "flavor": "The quartermaster insists on a perfect distribution: no duplicates, anywhere. The numbered bins are the ones that matter.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "P.LFR..ES",
+      "FX.YPS...",
+      "...EL..XP",
+      "..F.Y.ER.",
+      "LE.R.PXFY",
+      "..X..E...",
+      "..R...O..",
+      "O..L.R..X",
+      ".YS.OFR.E"
+     ],
+     "alphabet": "EFLOPRSXY",
+     "marks": [
+      [
+       2,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       1,
+       8
+      ]
+     ]
+    }
+   ],
+   "hash": "d99149c356177dc195125afc72bfc6c90127fb52e4fda2a64b32e4b5cdd2b049",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Letter sudoku",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Rolling Stock",
+   "flavor": "A sensor that only knows up and down, six times over.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "110000",
+      "101010",
+      "111010",
+      "100110",
+      "100010",
+      "111010"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "50dea4304fbe9127ddef988e3fe4041fbe8e490c5d534c7a8d996d06b64c1e99",
+   "partials": {},
+   "hints": [
+    "Six-bit strings: the k-th character is 1 if Braille dot k is raised (dots 1-2-3 down the left, 4-5-6 down the right).",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Braille as bit strings",
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Points Failure",
+   "flavor": "Up and down, up and down: four rows, one long sentence, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EOTIN RHYTH EKVGO NEWTI GODTE DONFT IGIAE EYDUN SHSLW ADWRU ARMSA SRMNR HDAEN OWOPB A",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "e9443a6adce4a7195474c9463c34f81e05a3e19bc7d590915e637cfe0899f31e",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Night Train",
+  "flavor": "Someone underlined a few verses. This page has its own chapters.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 1 v. 1",
+     "Ch. 4 v. 3",
+     "Ch. 3 v. 1",
+     "Ch. 3 v. 2",
+     "Ch. 3 v. 2",
+     "Ch. 2 v. 1",
+     "Ch. 4 v. 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "a39ff63bee0dbc5027ba83a2d42da6378fdde294a9019883a7fda2bc06feb3a0",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with C."
+  ]
+ },
+ "described": true
+}
