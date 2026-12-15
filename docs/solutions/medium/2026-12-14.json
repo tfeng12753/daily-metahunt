@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-14",
+ "number": 79,
+ "difficulty": "medium",
+ "final": "EXPRESS",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Leaves On The Line",
+   "answer": "TICKET",
+   "mechanism": "Morse code (audio)",
+   "transform": null,
+   "encoded": "TIECKET",
+   "mutated": "TIECKET"
+  },
+  {
+   "id": 2,
+   "title": "Rolling Stock",
+   "answer": "SLEEPER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "SLEEPXER",
+   "mutated": "SLEEPXER"
+  },
+  {
+   "id": 3,
+   "title": "The Up Line",
+   "answer": "COMPARTMENT",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "COMPARTMENTP",
+   "mutated": "COMPARTMENTP"
+  },
+  {
+   "id": 4,
+   "title": "Points Failure",
+   "answer": "CONDUCTOR",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "CONDUCTORR",
+   "mutated": "CONDUCTORR"
+  },
+  {
+   "id": 5,
+   "title": "Night Mail",
+   "answer": "STATION",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "STATIEON",
+   "mutated": "STATIEON"
+  },
+  {
+   "id": 6,
+   "title": "Request Stop",
+   "answer": "BRAKEMAN",
+   "mechanism": "Word search leftovers",
+   "transform": "Reversal",
+   "encoded": "NAMESKARB",
+   "mutated": "BRAKSEMAN"
+  },
+  {
+   "id": 7,
+   "title": "Last Call",
+   "answer": "CARRIAGE",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "CARRSIAGE",
+   "mutated": "CARRSIAGE"
+  }
+ ]
+}

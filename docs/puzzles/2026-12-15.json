@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-15",
+ "difficulty": "hard",
+ "salt": "2026-12-15",
+ "number": 80,
+ "round": "The Travelling Show",
+ "intro": "The circus arrived overnight in a town that isn't on any map, its wagons drawn by horses that leave no prints on the damp earth. Admission is free, but the ticket-taker only lets you in if you can read your ticket, and every ticket is written in a different hand. Inside, the sawdust is fresh and the ropes are still damp from the river, and the performers move through the half-light as though they have all the time in the world. The strongman heaves a great iron weight onto a rack of hooks, each one shaped to take exactly one size of burden, and the ringmaster nods as though he has seen this done a thousand times. A girl in a velvet coat sorts the evening's programmes by length, slipping each into a slot no wider than its spine, and the whole big top hums with the quiet certainty of things that have a place to rest.",
+ "echo": "The Tower of London once kept lions, and nobody thought it strange.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Grand Finale",
+   "flavor": "A snail wrote this.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "ANYONETOG",
+      "DRIZEISJE",
+      "EPDPRETUT",
+      "TER·LEZST",
+      "CHOWENOTH",
+      "ETOSRAFSI",
+      "PXEYDOBON"
+     ]
+    }
+   ],
+   "hash": "907f3d2b478813dae68155d99e50fcd1622d0cfb644f71d6ede04aa7e53ac2e7",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Roll Up",
+   "flavor": "Numbers that nothing divides, written the old way.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "LXXI",
+      "XXIII",
+      "XVII",
+      "XIX",
+      "LXXI",
+      "LXI",
+      "XLVII",
+      "LIII",
+      "XI"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "47a5d24aa4ff51a7b6238c149a8ad72c1864c4616d064f162f17af9c98b4b510",
+   "partials": {},
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "The Human Cannonball",
+   "flavor": "Everything that belongs is in there somewhere. Some things don't belong. Unlucky for some, and the same distance either way.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the big top."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "REKRABSH",
+      "TEKCITOR",
+      "EENVFOJZ",
+      "TNWWPPRE",
+      "AOOHUOEB",
+      "MILIRNGR",
+      "ELCPRYIA",
+      "RPUPPETY"
+     ],
+     "plain": true,
+     "words": [
+      "BARKER",
+      "CLOWN",
+      "HOOP",
+      "LION",
+      "PONY",
+      "PUPPET",
+      "TAMER",
+      "TICKET",
+      "TIGER",
+      "WHIP",
+      "ZEBRA"
+     ]
+    }
+   ],
+   "hash": "ba4cddcd72e8e4d3bfafd063930b40f5798781a34ba1fa4d1c63db1cb7004674",
+   "partials": {
+    "07a234c1c61a1756053b3184599445cc71861c779e8d3d6e29d54f0925213d93": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "The hidden words are: BARKER, CLOWN, HOOP, LION, PONY, PUPPET, TAMER, TICKET, TIGER, WHIP, ZEBRA."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Sawdust",
+   "flavor": "Rhythm without rests, and a finger pointing into each line.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": ".--.---.--.-.-.---.-.-.",
+       "len": 7,
+       "index": 4
+      },
+      {
+       "code": "....-..-..--.---..-",
+       "len": 9,
+       "index": 2
+      },
+      {
+       "code": "-...-...---.-.---.-...-..",
+       "len": 8,
+       "index": 4
+      },
+      {
+       "code": ".---....-..-.",
+       "len": 6,
+       "index": 2
+      },
+      {
+       "code": "-.-..-.-...-....---.--..",
+       "len": 8,
+       "index": 3
+      }
+     ]
+    }
+   ],
+   "hash": "65ac1909b08ca48db9c74daa409826c01da3fa5ba942b2c149bcf8667a679eb5",
+   "partials": {},
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Two Shows Daily",
+   "flavor": "Dressed overall, and saying far more than hello.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "C",
+      "O",
+      "N",
+      "T",
+      "O",
+      "R",
+      "T",
+      "I",
+      "O",
+      "N",
+      "I",
+      "S",
+      "T"
+     ]
+    }
+   ],
+   "hash": "428d866eb728ae06eb0d928ca2cb443f35b4cfea1aee29f07128686f94735ca6",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Without A Net",
+   "flavor": "The picture is worth exactly one word.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       5,
+       5,
+       1,
+       1,
+       5
+      ],
+      [
+       1,
+       1,
+       2,
+       1,
+       1
+      ],
+      [
+       1,
+       4,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       5,
+       1,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "givens": []
+    }
+   ],
+   "hash": "43610b2d1bb8d7e83ebdab1d530a9079ff84368ff2bc1750af0e804ced118099",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "The Flying Act",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "☾■☀▲✚○ ♫■◇☾ □☀♫♣ ⚑☁✚✚ ◇□♫☀ ♫■♣ ▼♥☀□♦ ■☁□○☾ ✿✚♣☁☾♣ ⚑☀♥♦♣♫ ♫■♣ ▼☀♥○ ♠◇♥♥☀♥",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "385c6ce75f7b2d33cb0943a2c18eb13fa9d71e8fec495948b3ecc356bb89a6cb",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Hall Of Mirrors",
+   "flavor": "Static, then something that isn't static.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "morse",
+     "groups": [
+      "--",
+      ".-",
+      "--.",
+      "..",
+      "-.-.",
+      "..",
+      ".-",
+      "-."
+     ]
+    }
+   ],
+   "hash": "4dd2de3d74a0a5b7e4c07f4ddbecf97bde8025e6d2c5f964d0d07e2750e7ac14",
+   "partials": {},
+   "hints": [
+    "Only two kinds of mark, in groups of one to four. Which old alphabet is built from exactly that?"
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Strongman",
+   "flavor": "What the teletype said, before anyone could read it. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "63a78018d2c92ac6efb0be6d46d620458636b3ae89efb3356b030d3d85320bf8",
+   "partials": {
+    "cfc06d52bed10ec9ee0e0a0bbd356724ca7b25cccae454858fa09ef0421c1096": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Travelling Show",
+  "flavor": "Everything under the big top has a place.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 0
+     },
+     {
+      "len": 5,
+      "shade": 3
+     },
+     {
+      "len": 4,
+      "shade": 2
+     },
+     {
+      "len": 14,
+      "shade": 7
+     },
+     {
+      "len": 8,
+      "shade": 2
+     },
+     {
+      "len": 7,
+      "shade": 5
+     },
+     {
+      "len": 13,
+      "shade": 5
+     },
+     {
+      "len": 9,
+      "shade": 1
+     },
+     {
+      "len": 11,
+      "shade": 9
+     }
+    ]
+   }
+  ],
+  "length": 9,
+  "hash": "22b50b7cbc6d860750c2932a87cf38283377e166a73996b0f064cb2d02609276",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

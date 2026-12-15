@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-14",
+ "number": 79,
+ "difficulty": "hard",
+ "final": "DERAILED",
+ "metaType": "mutation",
+ "explain": "Each feeder decodes to its answer with a single wrong letter. Those substituted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Night Mail",
+   "answer": "COUPLING",
+   "mechanism": "Baconian cipher",
+   "transform": null,
+   "encoded": "COUPLDNG",
+   "mutated": "COUPLDNG"
+  },
+  {
+   "id": 2,
+   "title": "Rolling Stock",
+   "answer": "PORTER",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "PORTEE",
+   "mutated": "PORTEE"
+  },
+  {
+   "id": 3,
+   "title": "Request Stop",
+   "answer": "ROUNDHOUSE",
+   "mechanism": "Mirrored NATO",
+   "transform": null,
+   "encoded": "RORNDHOUSE",
+   "mutated": "RORNDHOUSE"
+  },
+  {
+   "id": 4,
+   "title": "Change Here",
+   "answer": "RAILCAR",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "RAIACAR",
+   "mutated": "RAIACAR"
+  },
+  {
+   "id": 5,
+   "title": "Mind The Gap",
+   "answer": "SEMAPHORE",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "SEMAIHORE",
+   "mutated": "SEMAIHORE"
+  },
+  {
+   "id": 6,
+   "title": "Platform Nine",
+   "answer": "VIADUCT",
+   "mechanism": "Nonogram",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "ERZWOXG",
+   "mutated": "VIADLCT"
+  },
+  {
+   "id": 7,
+   "title": "Dining Car",
+   "answer": "LOCOMOTIVE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "LOCOEOTIVE",
+   "mutated": "LOCOEOTIVE"
+  },
+  {
+   "id": 8,
+   "title": "Signal Failure",
+   "answer": "SIGNAL",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "SIDNAL",
+   "mutated": "SIDNAL"
+  }
+ ]
+}

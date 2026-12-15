@@ -1,0 +1,580 @@
+{
+ "date": "2026-12-15",
+ "difficulty": "medium",
+ "salt": "2026-12-15/medium",
+ "number": 80,
+ "round": "The Travelling Show",
+ "intro": "The circus arrived overnight in a town that isn't on any map. Admission is free, but the ticket-taker only lets you in if you can read your ticket. Inside, the ringmaster keeps a tall cabinet beside the calliope, its front a row of shallow pigeonholes, each cut to a different depth, and each evening the performers file past and drop one thing into their hole—no two holes alike, no two hands alike, and the cabinet never once lets a thing rest in the wrong one. The strongman says it hums when the night's collection is complete, and the child who sells programmes will not look at it directly.",
+ "echo": "Roll up: the whole show exists only to be looked at.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Sideshow",
+   "flavor": "The spy always carried a novel. This page will have to do. Start from the end; that's where it started.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The circus arrived overnight in a town that isn't on any map. Admission is free, but the ticket-taker only lets you in if you can read your ticket.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "20.1",
+      "4.3",
+      "15.3",
+      "4.8",
+      "7.3",
+      "2.6",
+      "9.1",
+      "26.1",
+      "2.3",
+      "15.4",
+      "23.2"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "d42bf5915ef7f6e8333e19393bd89e9fcd38b42eddbc00299708c4f4c9d2f003",
+   "partials": {
+    "badb46dde87fd40b35f9cd2e99ea053c9df6b28979a61e68f4b34fc4cfb843a5": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count? And if what you get still isn't a word, reread the flavour text.",
+    "The first number finds a word on the page; the second finds a letter in it. Then one more layer: Read what you get backwards."
+   ],
+   "length": 11
+  },
+  {
+   "id": 2,
+   "title": "Greasepaint",
+   "flavor": "Only the count of each run was kept.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       1,
+       1,
+       5,
+       4,
+       1,
+       1,
+       4,
+       1,
+       5
+      ],
+      [
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       1,
+       1,
+       5,
+       4,
+       1,
+       4,
+       5,
+       5
+      ]
+     ],
+     "cols": [
+      [
+       4
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       0,
+       18,
+       0
+      ],
+      [
+       0,
+       8,
+       0
+      ],
+      [
+       1,
+       28,
+       0
+      ],
+      [
+       1,
+       34,
+       0
+      ],
+      [
+       0,
+       24,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "3d01c9296473711dde96aa021456cbaa4c57e59b70764d3540a5ec879c53b89a",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?",
+    "Paint by numbers. The picture is written, not drawn."
+   ],
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "The Flying Act",
+   "flavor": "Fill the gaps.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "POP_ORN",
+      "P_RADE",
+      "TA_ER",
+      "FORTUN_",
+      "BA_LOON"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "2335cddf64e87f45e9a0822ed4d46e955f84cfc5f8a711bcba60913e3252ca24",
+   "partials": {},
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Two Shows Daily",
+   "flavor": "The spaces, at least, are honest.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YOZ BIEY YOAQW YOZ NGZFIYNF YKGZX SZJNFZ YOZ BAQZ DZQY XZIX DIE GFZYMZB",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "94e62214e5079047a55327bf18907136d44838891f6f72fb4825bc699a500013",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Without A Net",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "SILEN EHOOH HSALH WADSF TEWRL WOTNF ITRHS AOTWS DLEUD OENOO GPERE ODSAR LTTNL GRW",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "ab8ac7109fd7d1a2edf2cae2e93020182b02bfee2274f95eae076d47b00feca1",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 14
+  },
+  {
+   "id": 6,
+   "title": "Grand Finale",
+   "flavor": "The labels matter more than the colours.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#544947",
+      "#485452",
+      "#4F5045"
+     ]
+    }
+   ],
+   "hash": "00836e58f360db55ecf47bf69c80856781f457cd80627d10c1dd006640f2477f",
+   "partials": {},
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?",
+    "Each pair of hex digits is an ASCII code: three characters per colour."
+   ],
+   "length": 9
+  },
+  {
+   "id": 7,
+   "title": "The Human Cannonball",
+   "flavor": "Count everything. Then count again, differently.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Primary colours of light",
+      "Wheels on a unicycle",
+      "Lines in a sonnet",
+      "Days in a fortnight",
+      "Players on a rugby union side",
+      "Days in a fortnight",
+      "Humps on a Bactrian camel",
+      "Wheels on a unicycle",
+      "Months in a year",
+      "Signs of the Western zodiac"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "7d716edc818173963ff37ec5f3420444901ddfc39354fbe2c9dc47e16ffbaeff",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?",
+    "They're all between 1 and 26: A = 1, B = 2…"
+   ],
+   "length": 10
+  },
+  {
+   "id": 8,
+   "title": "Strongman",
+   "flavor": "Everyone here counts differently. The little number says how.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "10₁₆",
+      "10101₂",
+      "14₁₂",
+      "24₆",
+      "5₉",
+      "26₇"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "9e2fbc4f5ca4e17e786d8792fefb8575bebb37e93513816b0f5555aa48eb7d39",
+   "partials": {},
+   "hints": [
+    "The subscript is a base. Once everything is in ordinary decimal, what range are the numbers in?",
+    "Convert each one to base ten; each is a letter position (A = 1)."
+   ],
+   "length": 6
+  },
+  {
+   "id": 9,
+   "title": "Hall Of Mirrors",
+   "flavor": "Stopped hands, raised arms.",
+   "blocks": [
+    {
+     "type": "clocks",
+     "items": [
+      [
+       7,
+       4
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       7,
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       7,
+       5
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       0,
+       7
+      ]
+     ]
+    }
+   ],
+   "hash": "88d9db9bccd882d537a91c9edec3a25cf9f0df1ec25f29c226f7df8de6db14e1",
+   "partials": {},
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that.",
+    "Flag semaphore: the two hands are the two arms, and each pair of angles is a letter."
+   ],
+   "length": 13
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Travelling Show",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 14,
+      "shade": 5
+     },
+     {
+      "len": 6,
+      "shade": 2
+     },
+     {
+      "len": 8,
+      "shade": 7
+     },
+     {
+      "len": 13,
+      "shade": 0
+     },
+     {
+      "len": 7,
+      "shade": 3
+     },
+     {
+      "len": 5,
+      "shade": 1
+     },
+     {
+      "len": 10,
+      "shade": 0
+     },
+     {
+      "len": 11,
+      "shade": 10
+     },
+     {
+      "len": 9,
+      "shade": 8
+     }
+    ]
+   }
+  ],
+  "length": 9,
+  "hash": "ba94794a5c993887a61629398cefa22ed2c9c398264933b041b3553a4a708e4d",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}

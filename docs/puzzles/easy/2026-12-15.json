@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-15",
+ "difficulty": "easy",
+ "salt": "2026-12-15/easy",
+ "number": 80,
+ "round": "The Travelling Show",
+ "intro": "The circus arrived overnight in a town that isn't on any map. Admission is free, but the ticket-taker only lets you in if you can read your ticket. Inside, the ringmaster keeps a ledger on a velvet stand, and every entry in it is just two numbers: which act, and which seat in that act's line-up. The strongman checks it twice a night, frowning at the second number as if it were the weight of someone's name. Newcomers are told not to worry about what the numbers mean, only to find the act they belong to and count their way in.",
+ "echo": "The daring young man flew through the air with the greatest of ease.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Flying Act",
+   "flavor": "Everything under the big top got thrown in the tumble dryer, and every item came out with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "KABERRT",
+      "MACILE",
+      "CNGCEYLUI",
+      "ONEWLC",
+      "LMURLRRDO"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "fc25c3124e37909187715d5b5c67910cc1bb714c1c7d892fe7cb0cee4e26001a",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 5
+  },
+  {
+   "id": 2,
+   "title": "Greasepaint",
+   "flavor": "Confetti, sorted alphabetically by a very tidy intern. Put it back together.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ASK",
+      "ATS",
+      "AVE",
+      "DTH",
+      "EAN",
+      "ECR",
+      "EPT",
+      "ETI",
+      "FET",
+      "FOR",
+      "GEH",
+      "ITS",
+      "ONG",
+      "RET",
+      "RYL",
+      "SEC",
+      "SPA",
+      "SSA",
+      "T",
+      "THI",
+      "TIM",
+      "YNE"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 4 3 6 3 1 4 4 4 3 4 6 2 9)"
+    }
+   ],
+   "hash": "afcce2900f78bb2e1af3cfe62f5f45d9e6f62ed3267da8269b7f52947041a17e",
+   "partials": {},
+   "hints": [
+    "The sentence was cut into three-letter fragments (spaces removed) and alphabetised. Reassemble it using the word lengths; it tells you the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Shredded sentence",
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Strongman",
+   "flavor": "How many? How many? How many? The answers go somewhere after that.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Ounces in a pound",
+      "Holes on a full golf course",
+      "Sides of a pentagon",
+      "Faces on an icosahedron",
+      "Whole miles in a marathon",
+      "Rings on the Olympic flag",
+      "Signs of the Western zodiac"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "798abf0380ee14ac7f38211b35f1a6d97a8b83ebd9c0b511c86df9d9ffa0fbc2",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Number trivia",
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Without A Net",
+   "flavor": "The chemist under the big top spelled the word out with the periodic table, one or two letters at a time.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      15,
+      8,
+      15,
+      27,
+      86
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "31e71de1dc3278c8ed8ffa3403e0e8dc2f1205e6f50b2b8d0f395f0c35f9741e",
+   "partials": {},
+   "hints": [
+    "Each number is an atomic number. Write down each element's chemical symbol and read the symbols together as one word.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Element spelling",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Travelling Show",
+  "flavor": "Someone underlined a few verses. This page has its own chapters.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 1 v. 1",
+     "Ch. 4 v. 6",
+     "Ch. 2 v. 2",
+     "Ch. 4 v. 1",
+     "Ch. 3 v. 3",
+     "Ch. 3 v. 5",
+     "Ch. 3 v. 6"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "29d6c15c8d0f0ce96c428da479e576a426e8fd179b428efb5bde452a9527df1a",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with T."
+  ]
+ },
+ "described": true
+}
