@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-16",
+ "difficulty": "easy",
+ "salt": "2026-12-16/easy",
+ "number": 81,
+ "round": "Opening Night",
+ "intro": "Ten minutes before curtain, every part in the pit was swapped for something else, and the pages now sit in a tall wooden rack by the stage door, each slot cut to hold exactly one folder. The conductor refuses to go on until the real score is found, and the players drift past the rack, lifting and setting down folders until each one fits its place. The second violinist says the music still sounds right to him, only the homes are wrong. Outside, the hall is full of the smell of rosin and the hum of a city settling in, and a stagehand is sorting the spare strings by length, one peg each.",
+ "echo": "The one person on stage who makes no sound at all.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Tacet",
+   "flavor": "The quizmaster in the concert hall only ever asks questions with a number for an answer, and never a big one.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Lines in a villanelle",
+      "Red balls racked at the start of a snooker frame",
+      "Ounces in a pound",
+      "Holes on a full golf course",
+      "Wheels on a unicycle",
+      "Days in a fortnight",
+      "Red balls racked at the start of a snooker frame"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "65b3e9aab2a136196de1a236d804e404d7e243c6564783c2e81438c242fe5800",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Number trivia",
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Pizzicato",
+   "flavor": "Bumps on a lift button, copied carefully.",
+   "blocks": [
+    {
+     "type": "braille",
+     "items": [
+      "010100",
+      "101110",
+      "011110",
+      "100010",
+      "111010",
+      "101100",
+      "010100",
+      "011100",
+      "011100",
+      "010100",
+      "101010",
+      "101110"
+     ]
+    }
+   ],
+   "hash": "718449c76bb6b61340b6ba6779e419b401ba9a0eb495759880cef667cbc178bc",
+   "partials": {},
+   "hints": [
+    "Braille cells, drawn as raised and flat dots.",
+    "To check you're on track: the answer begins with I."
+   ],
+   "technique": "Braille (drawn)",
+   "length": 12
+  },
+  {
+   "id": 3,
+   "title": "First Chair",
+   "flavor": "The knight never moves in a straight line, and neither does the truth in the concert hall.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "ZVRNHDCB",
+      "XYNUPAVU",
+      "PURAEOAZ",
+      "BSKGAZTT",
+      "KDOXADEA",
+      "BKTQIBYU",
+      "YDRFXCFN",
+      "ECPVCLZP"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from c7: Ne8 Nd6 Nc8 Ne7."
+    }
+   ],
+   "hash": "09a80d6e14115dad05dfe2c200efe28eb9038d42891d2118c1e4ed6a6bcab498",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Knight's path",
+   "length": 4
+  },
+  {
+   "id": 4,
+   "title": "Tuning Note",
+   "flavor": "Every part described by its first two stripes, and nothing else.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "black–orange",
+      "brown–red",
+      "black–brown",
+      "brown–grey",
+      "black–white",
+      "brown–yellow",
+      "black–green",
+      "red–black"
+     ]
+    }
+   ],
+   "hash": "ff3461ed5113152fd58b5273592b405761f17aa1ebcd0c663d467a1cbd3ca605",
+   "partials": {},
+   "hints": [
+    "Resistor colour code: each pair of colours is two digits (black 0 … white 9), a letter position.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Resistor colour code (written)",
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Cadenza",
+   "flavor": "Scrambled inventory. Each entry picked up one hitchhiker on the way through the machine.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TBANTO",
+      "TERONOCEC",
+      "EPUNERDL",
+      "OMTOEP",
+      "LOCARBYN"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "21974465886762ff896b853b65dcce49cf8b0eb620e182036c4bbe845d76e760",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 5
+  },
+  {
+   "id": 6,
+   "title": "Tutti",
+   "flavor": "The host in the concert hall fussed over the seating plan for days. Every guest pays for their chair with one letter of their name: the further along the row, the deeper into the name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Gilbert",
+      "Camilla",
+      "Nicholas",
+      "Cornelius",
+      "Greta",
+      "Sylvester"
+     ],
+     "clues": [
+      "Exactly one person sits between Gilbert and Sylvester.",
+      "Gilbert sits somewhere between Camilla and Nicholas.",
+      "Gilbert sits somewhere to the left of Nicholas.",
+      "Sylvester sits somewhere to the left of Camilla.",
+      "Sylvester sits somewhere between Cornelius and Greta.",
+      "Greta sits somewhere between Nicholas and Sylvester."
+     ],
+     "logic": [
+      [
+       "gap",
+       "GILBERT",
+       "SYLVESTER",
+       1
+      ],
+      [
+       "between",
+       "CAMILLA",
+       "GILBERT",
+       "NICHOLAS"
+      ],
+      [
+       "left_of",
+       "GILBERT",
+       "NICHOLAS"
+      ],
+      [
+       "left_of",
+       "SYLVESTER",
+       "CAMILLA"
+      ],
+      [
+       "between",
+       "CORNELIUS",
+       "SYLVESTER",
+       "GRETA"
+      ],
+      [
+       "between",
+       "NICHOLAS",
+       "GRETA",
+       "SYLVESTER"
+      ]
+     ]
+    }
+   ],
+   "hash": "ec1dafd43b88fa036c038c0af4d5adc9368d66db9ae00b08174f8c74faf8c198",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 6
+  },
+  {
+   "id": 7,
+   "title": "Dal Segno",
+   "flavor": "Knock, knock. Pause. Knock knock knock.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•••",
+       "••"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "••••",
+       "••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•••",
+       "••"
+      ],
+      [
+       "•",
+       "•••••"
+      ]
+     ]
+    }
+   ],
+   "hash": "73730ff9d15eca308cc85e8db94d93276acfd60721c65840a897de43870029c0",
+   "partials": {},
+   "hints": [
+    "Tap code: first burst = row, second = column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Tap code",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: Opening Night",
+  "flavor": "Everything in the concert hall has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 2
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 5,
+      "shade": 1
+     },
+     {
+      "len": 12,
+      "shade": 7
+     },
+     {
+      "len": 8,
+      "shade": 7
+     },
+     {
+      "len": 7,
+      "shade": 3
+     },
+     {
+      "len": 9,
+      "shade": 4
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "d7afca037c74f0e57ebed3fab8457b06c0810a4837519fda44b86e566a17f08c",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with M."
+  ]
+ },
+ "described": true
+}

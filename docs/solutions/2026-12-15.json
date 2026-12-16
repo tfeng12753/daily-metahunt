@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-15",
+ "number": 80,
+ "difficulty": "hard",
+ "final": "MENAGERIE",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Grand Finale",
+   "answer": "PRETZEL",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "PRETZEL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Roll Up",
+   "answer": "TIGHTROPE",
+   "mechanism": "Prime indices in Roman numerals",
+   "transform": null,
+   "encoded": "TIGHTROPE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Human Cannonball",
+   "answer": "FERRISWHEEL",
+   "mechanism": "Word search leftovers",
+   "transform": "ROT13",
+   "encoded": "SREEVFJURRY",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Sawdust",
+   "answer": "CAMEL",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "CAMEL",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Two Shows Daily",
+   "answer": "CONTORTIONIST",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "CONTORTIONIST",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Without A Net",
+   "answer": "TENT",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "TENT",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "The Flying Act",
+   "answer": "MIRROR",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "MIRROR",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Hall Of Mirrors",
+   "answer": "MAGICIAN",
+   "mechanism": "Morse code (audio)",
+   "transform": null,
+   "encoded": "MAGICIAN",
+   "mutated": null
+  },
+  {
+   "id": 9,
+   "title": "Strongman",
+   "answer": "SWORDSWALLOWER",
+   "mechanism": "Punched tape",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "HDLIWHDZOOLDVI",
+   "mutated": null
+  }
+ ]
+}

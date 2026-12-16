@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-15",
+ "number": 80,
+ "difficulty": "medium",
+ "final": "SPECTACLE",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Sideshow",
+   "answer": "FERRISWHEEL",
+   "mechanism": "Book cipher",
+   "transform": "Reversal",
+   "encoded": "LEEHWSIRREF",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Greasepaint",
+   "answer": "UNICYCLE",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "UNICYCLE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Flying Act",
+   "answer": "CAMEL",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "CAMEL",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Two Shows Daily",
+   "answer": "PRETZEL",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "PRETZEL",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Without A Net",
+   "answer": "SWORDSWALLOWER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "SWORDSWALLOWER",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Grand Finale",
+   "answer": "TIGHTROPE",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "TIGHTROPE",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "The Human Cannonball",
+   "answer": "CANNONBALL",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "CANNONBALL",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Strongman",
+   "answer": "PUPPET",
+   "mechanism": "Mixed number bases",
+   "transform": null,
+   "encoded": "PUPPET",
+   "mutated": null
+  },
+  {
+   "id": 9,
+   "title": "Hall Of Mirrors",
+   "answer": "CONTORTIONIST",
+   "mechanism": "Semaphore clocks",
+   "transform": null,
+   "encoded": "CONTORTIONIST",
+   "mutated": null
+  }
+ ]
+}

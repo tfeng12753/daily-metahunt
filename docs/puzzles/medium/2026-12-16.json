@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-16",
+ "difficulty": "medium",
+ "salt": "2026-12-16/medium",
+ "number": 81,
+ "round": "Opening Night",
+ "intro": "Ten minutes before curtain, every part in the pit was swapped for something else. The conductor refuses to go on until the real music is found. In the green room, the stage secretary has spread the substitute parts across the table like a hand of cards, fanned so each length finds its own gap, and the rehearsal pianist has set to sorting them by how many bars each one measures, tapping the edge of the table with a pencil as she counts. The librarian keeps bringing new bundles from the archive room, and the room smells of rosin and and the dry glue of old binding.",
+ "echo": "No soloists tonight: everyone plays together, or nobody does.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rehearsal Mark",
+   "flavor": "Caesar counted only things that could not be shared.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "LXXIX",
+      "XXIII",
+      "XLVII",
+      "XXXVII",
+      "XXIII",
+      "XLIII"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "b9c0e6b4ca3b1aa8034f7c4a46bd3c461f0cde02761734051d2b485fa47b4f5d",
+   "partials": {},
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes?",
+    "Find each prime's place in the list of primes (2 is 1st, 3 is 2nd…), then count through the alphabet."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Con Sordino",
+   "flavor": "A parts list read aloud by someone who only knew the stripes.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "brown–orange",
+      "black–green",
+      "red–black",
+      "brown–grey",
+      "brown–green",
+      "brown–yellow",
+      "brown–green",
+      "brown–orange",
+      "black–green"
+     ]
+    }
+   ],
+   "hash": "a9c60e6b0497abd9f446077c995cb794856d78adec56bc2183d9d50d526a1622",
+   "partials": {},
+   "hints": [
+    "Engineers read stripes like these as numbers. What number does each part give, and what is a number up to 26?",
+    "Resistor colour code: the first two bands are two digits; that number is a letter position."
+   ],
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Tuning Note",
+   "flavor": "No duplicates anywhere.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      "I..T..",
+      "..T.I.",
+      "P....M",
+      ".IA...",
+      "......",
+      "...PN."
+     ],
+     "alphabet": "AIMNPT",
+     "marks": [
+      [
+       5,
+       5
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   ],
+   "hash": "2d876bcc7a7145f0160b957510ecfd41e429530fc7d6f1a431beb08013ef4257",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Coda",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NDPEY TTSSE ZJOON MIOOY XETDN OEOET IFROH PIESU TNWRI TRISO BECAN GHATR ISEDE SN",
+     "wide": true,
+     "rails": 3
+    }
+   ],
+   "hash": "6b0cee79db443ce9ef59210e96acceaa583f54dd5ab4e21838fe9856d9a6bc4f",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 12
+  },
+  {
+   "id": 5,
+   "title": "Tutti",
+   "flavor": "An inventory, tangled.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 13 words to do with the concert hall."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "OPMETROF",
+      "LONARPOS",
+      "OTRUMPET",
+      "CUOLLECB",
+      "CBHETULF",
+      "IALOIVOW",
+      "PPRELUDE",
+      "BATONAIP"
+     ],
+     "plain": true,
+     "words": [
+      "BATON",
+      "CELLO",
+      "FLUTE",
+      "FORTE",
+      "HORN",
+      "PIANO",
+      "PICCOLO",
+      "PRELUDE",
+      "SOPRANO",
+      "TEMPO",
+      "TRUMPET",
+      "TUBA",
+      "VIOLA"
+     ]
+    }
+   ],
+   "hash": "b34c99e8c4d1e3da65a6916144942cac38ce7fc5fca9323428265d8415934cec",
+   "partials": {},
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer.",
+    "The hidden words are: BATON, CELLO, FLUTE, FORTE, HORN, PIANO, PICCOLO, PRELUDE, SOPRANO, TEMPO, TRUMPET, TUBA, VIOLA."
+   ],
+   "length": 3
+  },
+  {
+   "id": 6,
+   "title": "Fermata",
+   "flavor": "The words are nonsense. The typesetting isn't.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "CymBal roSin TRUmPet cOncErto."
+    }
+   ],
+   "hash": "f0c83549b41029a0fec2e0b4851473d9699c56e33582848e041f0a889623442a",
+   "partials": {},
+   "hints": [
+    "Two kinds of letter, big and small. How many of them would you need to spell twenty-six different things?",
+    "Baconian cipher: groups of five, lowercase = a, uppercase = b; aaaaa is A."
+   ],
+   "length": 5
+  },
+  {
+   "id": 7,
+   "title": "Grand Pause",
+   "flavor": "An emperor's idea of privacy.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YJCV VJG EQWTKGT ECTTKGF YCU PQV IQNF QT UGETGVU DWV C UKPING YQTF QDQG",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "06de74389a4472c2a8595dddcb4d2a450d8b9652a31666ae7858d601f708f821",
+   "partials": {},
+   "hints": [
+    "Try moving every letter the same distance. How far turns the short words into English?",
+    "A Caesar shift: find the one shift that fixes a short word, then apply it everywhere."
+   ],
+   "length": 4
+  },
+  {
+   "id": 8,
+   "title": "Da Capo",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "DBE",
+      "DEA",
+      "DWA",
+      "ELI",
+      "ENT",
+      "ETH",
+      "FOR",
+      "ING",
+      "LAS",
+      "NEW",
+      "ONE",
+      "OPE",
+      "ORT",
+      "RAT",
+      "RIT",
+      "SBA",
+      "THE",
+      "THE",
+      "TTH",
+      "YPE"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (3 4 5 3 8 5 6 3 4 4 4 3 8)"
+    }
+   ],
+   "hash": "937558a43c5ae9d8b8a801c30e9ce9246d2288f66064befcbc378ce0e64dfa7e",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: Opening Night",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 8,
+      "shade": 7
+     },
+     {
+      "len": 7,
+      "shade": 5
+     },
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 4,
+      "shade": 3
+     },
+     {
+      "len": 12,
+      "shade": 5
+     },
+     {
+      "len": 3,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 3
+     },
+     {
+      "len": 9,
+      "shade": 8
+     }
+    ]
+   }
+  ],
+  "length": 8,
+  "hash": "27c9c78f1a6a50c74db0aafacacd1a53dfea0946c308765c97ae5c9330197ff0",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}

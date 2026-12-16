@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-16",
+ "difficulty": "hard",
+ "salt": "2026-12-16",
+ "number": 81,
+ "round": "Opening Night",
+ "intro": "Ten minutes before curtain, every part in the pit was swapped for something else. The conductor refuses to go on until the real score is found.",
+ "echo": "Four movements, a hundred players, and Beethoven wrote nine of them.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Tuning Note",
+   "flavor": "Dressed overall, and saying far more than hello. Unlucky for some, and the same distance either way.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "O",
+      "N",
+      "E",
+      "V",
+      "G",
+      "B",
+      "F",
+      "R"
+     ]
+    }
+   ],
+   "hash": "253edd6ae8f990752e0faa47984cfa63aa33ccc43b70a7730709d34e0977aeba",
+   "partials": {
+    "4c3640883fa566c54d219cddec8556b63de412aa764e14bbd359849a651867d0": "You've decoded it, but it's not finished. One more layer.",
+    "f74c921f36ec2860b8bad1f33a989d8fee3b7c4772bc24316b5f81faaa3c53c9": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Grand Pause",
+   "flavor": "Everything came out of the wash with a little something extra. The tape was spooled back onto the wrong reel.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TOBANO",
+      "YNOERT",
+      "LCOEOL",
+      "UETCFL",
+      "SATCTCAOC",
+      "IRNOIS",
+      "XLHYOPPEON"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "b11a1c09f2cdd77aefe54ec289e43627e0e40699f4a185875788632ae9b80d87",
+   "partials": {
+    "cef0a51d75c959046644314ce751b0b059b005a3ebbe84234e3bb76e2b44ec6a": "You've decoded it, but it's not finished. One more layer.",
+    "51c102622e132697a0b175fb38b386b1a960275e3c62733a0a4dc85cc7a15f32": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Cadenza",
+   "flavor": "Call signs, reflected.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "X-ray",
+      "November",
+      "Mike",
+      "Whiskey",
+      "Foxtrot",
+      "X-ray",
+      "Golf",
+      "Lima",
+      "India"
+     ]
+    }
+   ],
+   "hash": "708b77ebac932353524c1fa9e4a299857c24b75284ffa54a9558ca910ea8223d",
+   "partials": {
+    "b2ba41e42856f553ad1fbc2efd0e2c38f9b35111b06facf0f9de9f697d658f53": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each word stands for a letter, the way radio operators spell. Do those letters read? If not, try the alphabet backwards."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Con Sordino",
+   "flavor": "Read the heading twice: once to learn what this is called, and once to open it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EMZTOG",
+     "big": true
+    }
+   ],
+   "hash": "e0cea75deb74d589614710012efcf9c509d45d87017ab74aca36404b1383db8f",
+   "partials": {
+    "8d1476fd5f8bb018e3538f16feec1d8dab1f2ceab49083e0d48822474779c438": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "A cipher with a word for a key. Which famous one works like that, and what word on this page could open it?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Fermata",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NDPEY TTSSE ZJOOA NOOYX ETDNO EOETI FROHP IESUT NWRBH OYBEC ANGHA TRISE DC",
+     "wide": true,
+     "rails": 3
+    }
+   ],
+   "hash": "10567e643cbc7e6776211aa2e82422ac1bd010415286438b7f88dc5784fa945c",
+   "partials": {
+    "81ca10c114a8aedd93dba0ee741c65f3b71d9446803c112da0219e90445dcf99": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Dal Segno",
+   "flavor": "Everything that belongs is in there somewhere. Some things don't belong.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the concert hall."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "OPIANOST",
+      "LTRINROH",
+      "LETROFNC",
+      "ENOAPRAH",
+      "CONCERTO",
+      "MRPTUBAR",
+      "EDULERPU",
+      "EETULFTS"
+     ],
+     "plain": true,
+     "words": [
+      "ARIA",
+      "CELLO",
+      "CHORUS",
+      "CONCERTO",
+      "FLUTE",
+      "FORTE",
+      "HARP",
+      "HORN",
+      "PIANO",
+      "PRELUDE",
+      "SONATA",
+      "TENOR",
+      "TUBA"
+     ]
+    }
+   ],
+   "hash": "7139baaa8838c5278be2adb88f91fdeb3725cbfe5faf39c5d891170c0417274a",
+   "partials": {
+    "ecad2353d28869b58574103aa5dc0d063136d11ebf1d3859d4c44a29e8a77c29": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: ARIA, CELLO, CHORUS, CONCERTO, FLUTE, FORTE, HARP, HORN, PIANO, PRELUDE, SONATA, TENOR, TUBA."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Da Capo",
+   "flavor": "Components from a dead board, stripes and all.",
+   "blocks": [
+    {
+     "type": "resistors",
+     "items": [
+      [
+       "red",
+       "black",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "grey",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "orange",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "yellow",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "yellow",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "green",
+       "black",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "hash": "0725849a5ec23e2f3072d5d69fa76041ecd12036acf2b97a76c68b336a11f862",
+   "partials": {
+    "7a1597a54d3b38bebf51bef16f75671402a2080935f11da69d72aa08805158b9": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Engineers read stripes like these as numbers. What number does each part give, and what is a number up to 26?"
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Tutti",
+   "flavor": "It isn't text. It was never text. It was always going to fold into something.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "000101 001101 001110 010111 100110 000011 110001"
+    }
+   ],
+   "hash": "e65239de0271282520f357d7bdac1ad826b2cbdcc3d91cfcc6a1ba66d3162fc8",
+   "partials": {
+    "ac846b43715d6d58d951dd847a1ab7635be0384f87df821601db2447e4161e46": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "How many different things can a pair of bits say? Four is a very biological number."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Opening Night",
+  "flavor": "Every report is one slip away from perfect.",
+  "blocks": [],
+  "length": 8,
+  "hash": "120f7cd32513562285a4ed085d3287d66b179fc705fd4ca269fcd9c5154ee3be",
+  "hints": [
+   "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
+  ]
+ }
+}

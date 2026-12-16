@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-15",
+ "number": 80,
+ "difficulty": "easy",
+ "final": "TRAPEZE",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Flying Act",
+   "answer": "TIGER",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "TIGER",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Greasepaint",
+   "answer": "SAFETYNET",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "SAFETYNET",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Strongman",
+   "answer": "PRETZEL",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "PRETZEL",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Without A Net",
+   "answer": "POPCORN",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "POPCORN",
+   "mutated": null
+  }
+ ]
+}
