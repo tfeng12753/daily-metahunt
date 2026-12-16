@@ -4,7 +4,7 @@
  "salt": "2026-12-16",
  "number": 81,
  "round": "Opening Night",
- "intro": "Ten minutes before curtain, every part in the pit was swapped for something else. The conductor refuses to go on until the real score is found.",
+ "intro": "Ten minutes before the curtain, the pit was a forest of the wrong wood: every part had been swapped for something else, and the man with the baton would not go on until the real score turned up. The orchestra sat in evening dress, bows and sticks resting against chairs, while the stage manager knocked a pencil against the lectern. In the wings an old copyist bound a fresh set, checking each page with a red pencil and setting aside every sheet that carried a single slip. The smell of rosin and paper was thick in the corridor, and the man with the baton watched the door. The first violinist turned a page over and over, though no page had arrived.",
  "echo": "Four movements, a hundred players, and Beethoven wrote nine of them.",
  "puzzles": [
   {
@@ -274,5 +274,6 @@
   "hints": [
    "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
   ]
- }
+ },
+ "described": true
 }
