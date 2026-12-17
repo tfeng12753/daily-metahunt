@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-16",
+ "number": 81,
+ "difficulty": "easy",
+ "final": "MAESTRO",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Tacet",
+   "answer": "SOPRANO",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "SOPRANO",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Pizzicato",
+   "answer": "INTERMISSION",
+   "mechanism": "Braille (drawn)",
+   "transform": null,
+   "encoded": "INTERMISSION",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "First Chair",
+   "answer": "HARP",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "HARP",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Tuning Note",
+   "answer": "CLARINET",
+   "mechanism": "Resistor colour code (written)",
+   "transform": null,
+   "encoded": "CLARINET",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Cadenza",
+   "answer": "TENOR",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "TENOR",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Tutti",
+   "answer": "CYMBAL",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "CYMBAL",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Dal Segno",
+   "answer": "METRONOME",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "METRONOME",
+   "mutated": null
+  }
+ ]
+}

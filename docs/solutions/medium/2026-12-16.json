@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-16",
+ "number": 81,
+ "difficulty": "medium",
+ "final": "ENSEMBLE",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rehearsal Mark",
+   "answer": "VIOLIN",
+   "mechanism": "Prime indices in Roman numerals",
+   "transform": null,
+   "encoded": "VIOLIN",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Con Sordino",
+   "answer": "METRONOME",
+   "mechanism": "Resistor colour code (written)",
+   "transform": null,
+   "encoded": "METRONOME",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Tuning Note",
+   "answer": "TIMPANI",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "TIMPANI",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Coda",
+   "answer": "INTERMISSION",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "INTERMISSION",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Tutti",
+   "answer": "BOW",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "BOW",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Fermata",
+   "answer": "SCORE",
+   "mechanism": "Baconian cipher",
+   "transform": null,
+   "encoded": "SCORE",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Grand Pause",
+   "answer": "OBOE",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "OBOE",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Da Capo",
+   "answer": "BARITONE",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "BARITONE",
+   "mutated": null
+  }
+ ]
+}

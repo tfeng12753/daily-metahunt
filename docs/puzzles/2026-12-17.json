@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-17",
+ "difficulty": "hard",
+ "salt": "2026-12-17",
+ "number": 82,
+ "round": "The Endgame Study",
+ "intro": "The old tournament hall has not been swept since the game that broke it: the tables stand folded, the clocks still carry the dust of round after round, and the players speak of the man who resigned with a winning position as if he were a rumour. He left through the service door and was never seen at a board again, though a scoresheet remained, pinned to the wall by the arbiter. It was not a game at all, but a quiet argument with the notation, in the same careful hand. In the corner sits the hall's proofreader, whose habit is never to mend a sheet on the spot; he copies the discrepancy into a separate notebook and only then returns the page to play. The lamp above that notebook is still burning.",
+ "echo": "Every good opening starts by giving something away.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Zwischenzug",
+   "flavor": "Pay attention to how it stands, not what it says.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Pin FiAncheTtO dragon a fiANcheTto."
+    }
+   ],
+   "hash": "a6c5add2285edad23aca66268639d433f3d2acec4eb52bdcd204065ded9d35dc",
+   "partials": {
+    "43258d10f2ba748944f35e537d85d76c53f8873a9cc473fd195b73bea88f215e": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Two kinds of letter, big and small. How many of them would you need to spell twenty-six different things?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Windmill",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ALDYERA",
+      "ETH",
+      "HTEN",
+      "ARSNEW",
+      "UNDFO",
+      "OANFDRA",
+      "SI",
+      "OUY",
+      "UYO",
+      "NAC",
+      "ENTEESNC",
+      "RDEA",
+      "IHST",
+      "VEAH",
+      "HWHIC",
+      "FI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "b120523e110c7facdc006d82ce810f9876409c2a77b02b465ce2a680d68c4f1c",
+   "partials": {
+    "1a4150a3067427005fdb0af60355292d67ffbd9f63e43915e1f8d7cc4e0a5668": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Queen's Gambit",
+   "flavor": "An inventory, tangled. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the tournament hall."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "ARKETSZ",
+      "RKRAMTD",
+      "BCOFIKN",
+      "IOFLIWN",
+      "TLBNALA",
+      "ECGPMGE",
+      "RREWEKS"
+     ],
+     "plain": true,
+     "words": [
+      "ARBITER",
+      "BLITZ",
+      "CLOCK",
+      "FILE",
+      "FORK",
+      "KING",
+      "PAWN",
+      "SKEWER"
+     ]
+    }
+   ],
+   "hash": "69c98f1c082701bc20483dedf6d742c63ad78006052f30b63b32c75a725fc527",
+   "partials": {
+    "cd62d8cd539f64594b97663f45cfb15d9e376c05469c3512fbd5258ed0de9633": "You've decoded it, but it's not finished. One more layer.",
+    "71f4e13a82daebaae432cd6939a5a99d18e64c3e52bd02045873c18892dd410e": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "The hidden words are: ARBITER, BLITZ, CLOCK, FILE, FORK, KING, PAWN, SKEWER."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Opposition",
+   "flavor": "Everyone has a place. Everyone pays for it in their own name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Andrew",
+      "Abigail",
+      "Kirsten",
+      "Archibald",
+      "Bartholomew",
+      "Bridget"
+     ],
+     "clues": [
+      "Abigail sits somewhere between Bartholomew and Kirsten.",
+      "Archibald has an end seat.",
+      "Exactly 2 people sit between Archibald and Bridget.",
+      "Abigail sits somewhere to the left of Archibald.",
+      "Andrew sits immediately to the right of Kirsten.",
+      "Andrew and Bridget sit side by side."
+     ],
+     "logic": [
+      [
+       "between",
+       "BARTHOLOMEW",
+       "ABIGAIL",
+       "KIRSTEN"
+      ],
+      [
+       "end",
+       "ARCHIBALD"
+      ],
+      [
+       "gap",
+       "ARCHIBALD",
+       "BRIDGET",
+       2
+      ],
+      [
+       "left_of",
+       "ABIGAIL",
+       "ARCHIBALD"
+      ],
+      [
+       "right_of",
+       "ANDREW",
+       "KIRSTEN"
+      ],
+      [
+       "beside",
+       "ANDREW",
+       "BRIDGET"
+      ]
+     ]
+    }
+   ],
+   "hash": "92bda4def5163890daafda6e8ae45a35a9fdbec8574bec1ce86f5ae24e59f0b7",
+   "partials": {
+    "7e97a96643ce9eec613c4a2ca2ff8bacaf63f2f24a2424d7f5bda79e469876a0": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Adjournment",
+   "flavor": "What the teletype said, before anyone could read it.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "60f5cf2a53437510fd7216d5d590efee9a1d02012e9a75893029f14d1f8f799b",
+   "partials": {
+    "fd9c8bb617ad952c6c6c867e2e389563c5afaf95b177909fea4af8ab57482c0d": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Desperado",
+   "flavor": "Arms out, arms up, arms down: a dance with no music. Half a turn of the wheel and you'd have it.",
+   "blocks": [
+    {
+     "type": "semaphore",
+     "items": [
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       6,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "2d2b1556c94a2200b4924e054fa711e78b5dfaa447d867f4e53240cb8c0d7d39",
+   "partials": {
+    "77bd37d4826ac95dc13ec091c1e9d8d9c1fa5aa7936d7520e6c56cbdb193b457": "You've decoded it, but it's not finished. One more layer.",
+    "a332ff2e9c0b72bcebe7b1b19fc5b3478a6ef14396211c5b9c5a2b1ec82b9fab": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that. And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Endgame Study",
+  "flavor": "Nothing reached the tournament hall undamaged. The damage, though, was remarkably consistent.",
+  "blocks": [],
+  "length": 6,
+  "hash": "c4925d816a149bfab28b1a4a6719357ceb46b9178b89bdef03386aeb76fca999",
+  "hints": [
+   "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
+  ]
+ },
+ "described": true
+}

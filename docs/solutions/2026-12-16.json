@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-16",
+ "number": 81,
+ "difficulty": "hard",
+ "final": "SYMPHONY",
+ "metaType": "mutation",
+ "explain": "Each feeder decodes to its answer with a single wrong letter. Those substituted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Tuning Note",
+   "answer": "BARITONE",
+   "mechanism": "Maritime signal flags",
+   "transform": "ROT13",
+   "encoded": "ONEVGBFR",
+   "mutated": "BARITOSE"
+  },
+  {
+   "id": 2,
+   "title": "Grand Pause",
+   "answer": "PICCOLO",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": "Reversal",
+   "encoded": "OYOCCIP",
+   "mutated": "PICCOYO"
+  },
+  {
+   "id": 3,
+   "title": "Cadenza",
+   "answer": "CONDUCTOR",
+   "mechanism": "Mirrored NATO",
+   "transform": null,
+   "encoded": "CMNDUCTOR",
+   "mutated": "CMNDUCTOR"
+  },
+  {
+   "id": 4,
+   "title": "Con Sordino",
+   "answer": "CYMBAL",
+   "mechanism": "Vigenère keyed by the title",
+   "transform": null,
+   "encoded": "CYMBAP",
+   "mutated": "CYMBAP"
+  },
+  {
+   "id": 5,
+   "title": "Fermata",
+   "answer": "BALCONY",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "BAHCONY",
+   "mutated": "BAHCONY"
+  },
+  {
+   "id": 6,
+   "title": "Dal Segno",
+   "answer": "TRUMPET",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "TROMPET",
+   "mutated": "TROMPET"
+  },
+  {
+   "id": 7,
+   "title": "Da Capo",
+   "answer": "TROMBONE",
+   "mechanism": "Resistor colour bands",
+   "transform": null,
+   "encoded": "TROMNONE",
+   "mutated": "TROMNONE"
+  },
+  {
+   "id": 8,
+   "title": "Tutti",
+   "answer": "TIMPANI",
+   "mechanism": "Binary codons",
+   "transform": null,
+   "encoded": "TIMPANY",
+   "mutated": "TIMPANY"
+  }
+ ]
+}

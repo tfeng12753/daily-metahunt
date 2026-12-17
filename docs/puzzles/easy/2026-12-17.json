@@ -1,0 +1,490 @@
+{
+ "date": "2026-12-17",
+ "difficulty": "easy",
+ "salt": "2026-12-17/easy",
+ "number": 82,
+ "round": "The Endgame Study",
+ "intro": "At the last interzonal in the old seaside hall, the player of the highest rank resigned a won ending, folded his collar, and walked out without a word; he has not been seen at a board since. The sheet he left behind was not a record of a game at all, only an empty grid with a few headings along the side. Behind the clock, the hall keeps a wall of pigeonholes, each bored to a different depth, and the front of every other compartment is painted black. He used to say that an envelope never lies about where it belongs, and that the dark boxes are the ones worth opening. The players who remain still post their results in the deep holes, while a vacancy the size of a bye sits by the door.",
+ "echo": "The only move where two pieces go at once, and the king hides behind a tower.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Smothered Mate",
+   "flavor": "Everything in the tournament hall got thrown in the tumble dryer, and every item came out with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TBZTIL",
+      "ODBREA",
+      "ISOHBMP",
+      "EEQPNU",
+      "GIOOEPNN"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "b014d2f18e25ada1182ab266a5cbd2ffdfe1ec74b691f2ea2979640fa34f7066",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 5
+  },
+  {
+   "id": 2,
+   "title": "Fianchetto",
+   "flavor": "An inventory of the tournament hall, tangled up. Whatever is left over when every item is accounted for is yours.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the tournament hall (lengths 4, 4, 4, 4, 5, 5, 5, 6, 6), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "NBBGNIK",
+      "OOIEKXC",
+      "GASHRKR",
+      "ARHOOCA",
+      "RDOAFON",
+      "DKPNGLK",
+      "NEEUQCE"
+     ],
+     "plain": true,
+     "words": [
+      "BISHOP",
+      "BOARD",
+      "CLOCK",
+      "DRAGON",
+      "FORK",
+      "KING",
+      "QUEEN",
+      "RANK",
+      "ROOK"
+     ]
+    }
+   ],
+   "hash": "5fa831f3926197a9ec0decf6416d3468e1c42f2c5a3385b78540e496bf61a545",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: BISHOP, BOARD, CLOCK, DRAGON, FORK, KING, QUEEN, RANK, ROOK.",
+    "To check you're on track: the answer begins with E."
+   ],
+   "technique": "Word search leftovers",
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "Zwischenzug",
+   "flavor": "Knock, knock. Pause. Knock knock knock.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•",
+       "•"
+      ],
+      [
+       "••••",
+       "••"
+      ],
+      [
+       "•",
+       "••"
+      ],
+      [
+       "••",
+       "••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••"
+      ]
+     ]
+    }
+   ],
+   "hash": "d8bc07e0c033df35db0b126a78e4c1bf7d1876de9454c2315e7f962bc9ae1895",
+   "partials": {},
+   "hints": [
+    "Tap code: first burst = row, second = column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Tap code",
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "Zugzwang",
+   "flavor": "The spy's handbook said to always carry a novel. It never said which one; this page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "A grandmaster resigned in a winning position, left the hall, and never played again. His scoresheet was not a game at all.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "7.1",
+      "6.2",
+      "6.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "66d3fc5d9e99457257d60299dfa3bb0419d1f5bf32a00db3725da522b8ffb219",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Book cipher",
+   "length": 3
+  },
+  {
+   "id": 5,
+   "title": "Desperado",
+   "flavor": "Paint by numbers. The picture is worth exactly one word.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       1,
+       1,
+       5,
+       4,
+       1,
+       1,
+       5
+      ],
+      [
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       5,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       5,
+       4,
+       1,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "givens": [
+      [
+       1,
+       4,
+       0
+      ],
+      [
+       0,
+       8,
+       0
+      ],
+      [
+       2,
+       4,
+       0
+      ],
+      [
+       4,
+       4,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "32a2168a12a0c4f31693da6071808368ab54d61afd98eaaf6d05df3390482964",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with K."
+   ],
+   "technique": "Nonogram",
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Poisoned Pawn",
+   "flavor": "The scale is very precise; the list is very short.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "12.011",
+      "18.998",
+      "24.305",
+      "10.81"
+     ],
+     "inline": true,
+     "variant": "masses"
+    }
+   ],
+   "hash": "dc36ba07625e7a0386189dff9e730bda4b56ac47566010584cb1a5e39d68429f",
+   "partials": {},
+   "hints": [
+    "Standard atomic masses: identify each element, then use its atomic number as a letter position.",
+    "To check you're on track: the answer begins with F."
+   ],
+   "technique": "Atomic numbers (by mass)",
+   "length": 4
+  },
+  {
+   "id": 7,
+   "title": "Opposition",
+   "flavor": "Start in a corner, follow the edge, and keep turning inward. Which corner, and which way, is up to you to find.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "FETONSIH",
+      "AAELPSDT",
+      "LSSDROND",
+      "LECEEWAL",
+      "IFOTHEHU",
+      "NORESHGO",
+      "TRGETTNH",
+      "OTHEWROS"
+     ]
+    }
+   ],
+   "hash": "df78fc3b2c2bd3d51700c92c83ab3410e12a88752f55ec9dd467f6d1cc245f4a",
+   "partials": {},
+   "hints": [
+    "A sentence was written into the grid along a spiral, starting in one corner and winding inward. Find the corner and the direction, read the sentence (dots are padding), and it tells you the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Spiral route",
+   "length": 10
+  },
+  {
+   "id": 8,
+   "title": "Time Trouble",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "■□●□✿☁ ☆☂◇☆✈▼☆✿ ○■☁□■☆ ▼□ ▲☆▼ ▼♣★♪ ☾○♦ ♪□ ▼♣☆ ◇♦★⚑☆ ★♪ ▽♥♪▼ □■☆ ✚□♦✿ ▲♦○■✿△○♪▼☆♦",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "8a266b6b322848892a640669d26e946af3f19c7aa40b8e9814aefbdef5091bf0",
+   "partials": {},
+   "hints": [
+    "Each symbol stands for one letter (a simple substitution); word breaks are kept. Solve the sentence; it tells you the answer.",
+    "To check you're on track: the answer begins with G."
+   ],
+   "technique": "Symbol cryptogram",
+   "length": 11
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Endgame Study",
+  "flavor": "Pigeonholes, each cut to fit one thing, and some of them marked.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 8,
+      "shade": 2
+     },
+     {
+      "len": 7,
+      "shade": 0
+     },
+     {
+      "len": 10,
+      "shade": 0
+     },
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 4,
+      "shade": 2
+     },
+     {
+      "len": 3,
+      "shade": 1
+     },
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 11,
+      "shade": 0
+     }
+    ]
+   }
+  ],
+  "length": 8,
+  "hash": "c11a8ff62efc258c1d20c96766b6699452e2d00bcb38e27f63b1cbafb61fc342",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with C."
+  ]
+ },
+ "described": true
+}
