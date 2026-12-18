@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-18",
+ "difficulty": "medium",
+ "salt": "2026-12-18/medium",
+ "number": 83,
+ "round": "Hut Eight",
+ "intro": "In the corner of Hut Eight stands a tall filing cabinet, its drawers labelled with the names of old stations. Each drawer holds its papers neatly, and each morning the duty clerk checks them: one page always sticks out past the edge, bearing only a single stray letter, like a name half-remembered. The clerk smooths it flat and files it with the rest, never speaking of the extra page, and never removing the pencil mark beside the handle that records the count.",
+ "echo": "One wonder of the ancient world stood astride the harbour at Rhodes; its namesake stood in Block H.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Enigma Variations",
+   "flavor": "Some letters stand tall; most stay low.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "telEprinteR indEX pigEoN wheel kEyspAce NotcH."
+    }
+   ],
+   "hash": "56870cf5ccd817c3f1d43be8f58b341710c2f28f18bd0d103224cc08b071a1f9",
+   "partials": {
+    "0af3866a1fb5c47b5c3f8d1efaed07c4736900388fd3c9632f16f7e0597f18a4": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Two kinds of letter, big and small. How many of them would you need to spell twenty-six different things?",
+    "Baconian cipher: groups of five, lowercase = a, uppercase = b; aaaaa is A."
+   ],
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Room Forty",
+   "flavor": "One horseman, and a field full of noise.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "GKYGESRU",
+      "EQVBPBAO",
+      "INNNMLAO",
+      "BETJXCUA",
+      "FODRRWKO",
+      "MTYTBSRM",
+      "CWYLKQPB",
+      "KUXNEEVU"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from h4: Nf3 Ne1 Nd3 Nc5 Na6 Nb4 Nc6 Nd8."
+    }
+   ],
+   "hash": "8fcfa2ab5af4931ae3afd46ce686cffd56ae15754fc316d150d876382a351f7c",
+   "partials": {
+    "5ad0fc5311e7bd121b9469b87a36a72addbbb68a73f857fe4aedec3624801b31": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Banburismus",
+   "flavor": "The labels in Hut Eight have faded.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "MANS_ON",
+      "PIGEO_",
+      "NO_CH",
+      "OP_RATOR",
+      "C_OSSWORD",
+      "WHEE_",
+      "_ODEBOOK",
+      "SCRAMBL_R",
+      "_UNCHCARD",
+      "UBOA_"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "bcc176781f444adca634aaee71f8f2af395224484853c134c7d901b2f2b53b8c",
+   "partials": {
+    "8c2fb5bcf6a7f794065e4c84c140c3d6dc9d9aff6312212eb980e110e384dde6": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 9
+  },
+  {
+   "id": 4,
+   "title": "Herivel Tip",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ARS",
+      "DDE",
+      "ECT",
+      "EDA",
+      "EPR",
+      "EXP",
+      "ISF",
+      "ISJ",
+      "IZE",
+      "NET",
+      "NOB",
+      "NYO",
+      "OCR",
+      "ODY",
+      "OGE",
+      "ONE",
+      "OTH",
+      "TTH",
+      "UST",
+      "WOR",
+      "YPT"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (6 8 6 2 3 4 3 2 3 5 2 4 3 4 8)"
+    }
+   ],
+   "hash": "6bf94375d7f7458e77ee8798964df9e72cd729891a9ce7f00242a1f511e98566",
+   "partials": {
+    "35b2425646c4dfc6199f7bc53881aa5cd69778296b80813ee41ada90f0405914": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Shark",
+   "flavor": "Turn the wheel until it talks.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "XMTZQI YMNX STYJ KFQQ NSYT YMJ BWTSL MFSIX UQJFXJ KTWLJY YMJ BTWI KWJVZJXSHD",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "b805da33db0ff281a283f1a5af81cfcdf06551e4abcbdcd176283aa6821f11e2",
+   "partials": {
+    "afe14137f32c9eee8a34ff84c02b8519fd45130d5b7e0ae8b2f553acedf9fee5": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Try moving every letter the same distance. How far turns the short words into English?",
+    "A Caesar shift: find the one shift that fixes a short word, then apply it everywhere."
+   ],
+   "length": 9
+  },
+  {
+   "id": 6,
+   "title": "Weather Report",
+   "flavor": "Only the count of each run was kept.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       5,
+       4,
+       4,
+       3,
+       4,
+       4,
+       5
+      ],
+      [
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       4,
+       3,
+       3,
+       5,
+       3,
+       1,
+       2,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       5,
+       4,
+       4,
+       1,
+       1,
+       4,
+       4,
+       5
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       3,
+       16,
+       1
+      ],
+      [
+       0,
+       27,
+       1
+      ],
+      [
+       4,
+       30,
+       1
+      ],
+      [
+       3,
+       18,
+       0
+      ],
+      [
+       1,
+       34,
+       0
+      ],
+      [
+       0,
+       18,
+       0
+      ],
+      [
+       0,
+       16,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "f703aa39cf55b5799d6bf6561cb58c1960586a4bd7426dc957ebece044f539a3",
+   "partials": {
+    "79caaf3a58a2c7a2d931984ec4a1ac9a59a23f20bd8f4ce1223b24c38881b331": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?",
+    "Paint by numbers. The picture is written, not drawn."
+   ],
+   "length": 7
+  },
+  {
+   "id": 7,
+   "title": "Menu",
+   "flavor": "Dressed overall, and saying far more than hello.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "T",
+      "E",
+      "L",
+      "E",
+      "G",
+      "R",
+      "U",
+      "A",
+      "M"
+     ]
+    }
+   ],
+   "hash": "c90e2871fb49a2fc4c2fdb5ec875a0c73d3fc87c2bfc338cd57732ba5edc6b35",
+   "partials": {
+    "63906261818cc6a32f07b9122b6f3adc1b5b32b8fae5541a384ed4e346dd4fe2": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?",
+    "International maritime signal flags: one letter each, left to right."
+   ],
+   "length": 8
+  },
+  {
+   "id": 8,
+   "title": "Depth",
+   "flavor": "Heard over the radio from the other side of the glass.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "India",
+      "Victor",
+      "Uniform",
+      "Oscar",
+      "Victor",
+      "X-ray",
+      "Golf",
+      "Hotel",
+      "Lima",
+      "India"
+     ]
+    }
+   ],
+   "hash": "eccd20f8c48b04996afb3b520c3bc2ceedb25fb53237c04637ff8c67dd07544d",
+   "partials": {
+    "1dc111b32ab63aa8fc1613ad4b76a539f4fb1abfb199f90563255299f03d1be6": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word stands for a letter, the way radio operators spell. Do those letters read? If not, try the alphabet backwards.",
+    "Take the NATO call signs' initials, then swap each letter for its mirror: A for Z, B for Y."
+   ],
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: Hut Eight",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 8,
+  "hash": "2dfd44a16eeaacbdcede175f5e16f173521b585a7326160d64ea4d48e0817a14",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

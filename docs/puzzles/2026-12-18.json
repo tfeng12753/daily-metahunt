@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-18",
+ "difficulty": "hard",
+ "salt": "2026-12-18",
+ "number": 83,
+ "round": "Hut Eight",
+ "intro": "The drawer yielded its secret with a scrape of brass, and there beneath the false bottom lay the intercepts, each pinned to a page of the crossword like a specimen pressed in a book of hours. The codebreakers do not speak of them; they only set the pages down, and when they do, they pause for the length of a breath, their eyes passing over the page's edge as if checking something against the day's light. At the window, the watch-keeper writes in a slim notebook, and each time a page is set aside she makes a mark that is not quite a cross and not quite a tick, two strokes by the margin, one for the page and one for what she has taken from it. I have begun to see the marks everywhere: on the tea-tin, on the cuff of her sleeve, on the blotting-paper where the last page was laid. The kettle has boiled dry, and no one has stirred from the table.",
+ "echo": "Elgar wrote variations on it; the Kriegsmarine typed on it.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Weather Report",
+   "flavor": "Tidy up the inventory.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "MNSOATNI",
+      "CEYTLBEELH",
+      "OEALPRORT",
+      "HTSCEAPID",
+      "ARLGYMIDAT",
+      "NLIGSRA",
+      "DCPERYAT",
+      "YMCOVON"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "70cb7fee5385a7788ec6f7b8141c5cb2f519504b8d1be4782c88dde65f6dbc4f",
+   "partials": {},
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Shark",
+   "flavor": "Some squares have been given to you for free. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       3,
+       5,
+       5,
+       1,
+       1,
+       1,
+       5,
+       5,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       1,
+       1,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       3,
+       1,
+       1,
+       1,
+       5,
+       5,
+       5,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       7,
+       1
+      ],
+      [
+       3,
+       24,
+       0
+      ],
+      [
+       1,
+       9,
+       0
+      ],
+      [
+       0,
+       26,
+       0
+      ],
+      [
+       1,
+       27,
+       1
+      ],
+      [
+       1,
+       25,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       4,
+       9,
+       1
+      ],
+      [
+       4,
+       3,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "390570b623d19ba64b6647f8dd2f26ec6ecfb8025a1910151037a3e5e0a13da8",
+   "partials": {
+    "baaa32c920924490fba26ea5a6e024a3d397b832a851f7fe2e713b6f53eb0b7f": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Banburismus",
+   "flavor": "The operator never once took a breath. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "--........---..",
+       "len": 7,
+       "index": 6
+      },
+      {
+       "code": "-.-----.-.....",
+       "len": 5,
+       "index": 1
+      },
+      {
+       "code": "--.--......----.",
+       "len": 7,
+       "index": 5
+      },
+      {
+       "code": "..-.-..-.-.-...--.-",
+       "len": 9,
+       "index": 3
+      },
+      {
+       "code": ".--..--...-..-.-..--.--",
+       "len": 9,
+       "index": 8
+      },
+      {
+       "code": "-....-...--.-......-...-.--",
+       "len": 9,
+       "index": 3
+      },
+      {
+       "code": "-.-..-.---.......-----.-.-..",
+       "len": 9,
+       "index": 4
+      }
+     ]
+    }
+   ],
+   "hash": "04a6b48143ce8213016ac00f9fa9ef92105474cd359f643ea178093d819ec278",
+   "partials": {
+    "12935e38bb24f99ada81b5a7b168c55f814c14f00ddc7ccf2b6d343dc7b62d20": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Menu",
+   "flavor": "Take stock of everything you recognise.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with Hut Eight."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "PULIGRN",
+      "GBANIIO",
+      "NONONBI",
+      "IAGTDBS",
+      "RTICEON",
+      "EOSHXNA",
+      "WHEELNM"
+     ],
+     "plain": true,
+     "words": [
+      "INDEX",
+      "MANSION",
+      "NOTCH",
+      "RIBBON",
+      "RING",
+      "SIGNAL",
+      "UBOAT",
+      "WHEEL"
+     ]
+    }
+   ],
+   "hash": "8c06f51b440d34f3c82a61d2881133805a0916e29a95e4bcb5b3935f078a85f0",
+   "partials": {},
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: INDEX, MANSION, NOTCH, RIBBON, RING, SIGNAL, UBOAT, WHEEL."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Kiss",
+   "flavor": "Arms out, arms up, arms down: a dance with no music.",
+   "blocks": [
+    {
+     "type": "semaphore",
+     "items": [
+      [
+       2,
+       4
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       1
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       2,
+       7
+      ]
+     ]
+    }
+   ],
+   "hash": "e627a2760faf2948e4232fb6ec48c207ff2272f1aacf29e2dc5fe67c0e111f77",
+   "partials": {},
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Hut Eight",
+  "flavor": "Someone underlined a few verses.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 5 v. 6",
+     "Ch. 3 v. 6",
+     "Ch. 4 v. 2",
+     "Ch. 1 v. 5",
+     "Ch. 1 v. 8",
+     "Ch. 2 v. 7"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "23b0caf776a0340634efaada95e29fb82f3569f6691cad2cb31abe11e72dbd5d",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

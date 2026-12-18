@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-17",
+ "number": 82,
+ "difficulty": "easy",
+ "final": "CASTLING",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Smothered Mate",
+   "answer": "TEMPO",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "TEMPO",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Fianchetto",
+   "answer": "EXCHANGE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "EXCHANGE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Zwischenzug",
+   "answer": "ARBITER",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "ARBITER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Zugzwang",
+   "answer": "PIN",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "PIN",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Desperado",
+   "answer": "KNIGHT",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "KNIGHT",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Poisoned Pawn",
+   "answer": "FILE",
+   "mechanism": "Atomic numbers (by mass)",
+   "transform": null,
+   "encoded": "FILE",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Opposition",
+   "answer": "SCORESHEET",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "SCORESHEET",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Time Trouble",
+   "answer": "GRANDMASTER",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "GRANDMASTER",
+   "mutated": null
+  }
+ ]
+}

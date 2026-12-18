@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-17",
+ "number": 82,
+ "difficulty": "hard",
+ "final": "GAMBIT",
+ "metaType": "mutation",
+ "explain": "Each feeder decodes to its answer with a single wrong letter. Those substituted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Zwischenzug",
+   "answer": "SQUARE",
+   "mechanism": "Baconian cipher",
+   "transform": null,
+   "encoded": "SQUAGE",
+   "mutated": "SQUAGE"
+  },
+  {
+   "id": 2,
+   "title": "Windmill",
+   "answer": "NAJDORF",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "NAADORF",
+   "mutated": "NAADORF"
+  },
+  {
+   "id": 3,
+   "title": "Queen's Gambit",
+   "answer": "GRANDMASTER",
+   "mechanism": "Word search leftovers",
+   "transform": "Reversal",
+   "encoded": "RETSAMDNAMG",
+   "mutated": "GMANDMASTER"
+  },
+  {
+   "id": 4,
+   "title": "Opposition",
+   "answer": "KNIGHT",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "KNIGHB",
+   "mutated": "KNIGHB"
+  },
+  {
+   "id": 5,
+   "title": "Adjournment",
+   "answer": "TOURNAMENT",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "TOURNAIENT",
+   "mutated": "TOURNAIENT"
+  },
+  {
+   "id": 6,
+   "title": "Desperado",
+   "answer": "ENDGAME",
+   "mechanism": "Semaphore (figures)",
+   "transform": "ROT13",
+   "encoded": "RGQTNZR",
+   "mutated": "ETDGAME"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-18",
+ "difficulty": "easy",
+ "salt": "2026-12-18/easy",
+ "number": 83,
+ "round": "Hut Eight",
+ "intro": "The watch-keeper logs the night in two columns, whether the bell is rung or not: column one for the day, column two for the hour, and nothing else ever goes down. The new girl in Hut Eight asks why he bothers writing on the quiet nights, and he says a ledger that only records what matters is a ledger that has already begun to lie. The intercepts pinned beneath that false-bottomed drawer are his kind of thing, the senior codebreaker says, each one folded to a square of white where two numbers sit together like a day and a bell. Nobody writes a message the way you would write a diary, he tells the new girl; you write what the next reader will need to look up.",
+ "echo": "A nobody, a zero and a secret, all spelled the same way.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Kiss",
+   "flavor": "Somebody shook the sentence and all the letters fell to the bottom of their columns.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "DESSTY",
+      "IPVW",
+      "AEENPTT",
+      "AGHNNR",
+      "DEGLTY",
+      "EES",
+      "FGW",
+      "IOORWW",
+      "IOOORS",
+      "DDMRT",
+      "DDH",
+      "EHTY",
+      "AACHOU",
+      "INNRU"
+     ],
+     "mask": [
+      ".....#....#...",
+      ".#....#....#.#",
+      "......#....#..",
+      ".#...#....#...",
+      "#....#....#...",
+      ".#....#..#....",
+      "...###########"
+     ]
+    }
+   ],
+   "hash": "75e06a2faaa2d731f75afafa2d39e3ff99e7667daeee6d1026a636bae2110b66",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Drop quote",
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Menu",
+   "flavor": "An inventory of Hut Eight, tangled up. Whatever is left over when every item is accounted for is yours.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 10 words to do with Hut Eight (lengths 4, 4, 5, 5, 5, 6, 6, 7, 7, 8), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "OPLOIDAR",
+      "PTRUNCZE",
+      "EAIGDONI",
+      "RONCENER",
+      "ABGRXVRR",
+      "TUBIOOOA",
+      "OARBDYLC",
+      "RMESSAGE"
+     ],
+     "plain": true,
+     "words": [
+      "CARRIER",
+      "CONVOY",
+      "CRIB",
+      "INDEX",
+      "LORENZ",
+      "MESSAGE",
+      "OPERATOR",
+      "RADIO",
+      "RING",
+      "UBOAT"
+     ]
+    }
+   ],
+   "hash": "db87173986a68d18d06c6199acde953ad8c3da349d82ceec0891da9563b97fcd",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: CARRIER, CONVOY, CRIB, INDEX, LORENZ, MESSAGE, OPERATOR, RADIO, RING, UBOAT.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Word search leftovers",
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Station X",
+   "flavor": "Every line is a word you'd expect in Hut Eight, keyed without a single gap. Find the word, then take the letter the number points to.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "--........---..",
+       "len": 7,
+       "index": 4
+      },
+      {
+       "code": "-........--..---.-.....",
+       "len": 8,
+       "index": 2
+      },
+      {
+       "code": ".-...-.--.",
+       "len": 4,
+       "index": 4
+      },
+      {
+       "code": ".-..---.-..-.--..",
+       "len": 6,
+       "index": 5
+      },
+      {
+       "code": "--.--......----.",
+       "len": 7,
+       "index": 2
+      },
+      {
+       "code": ".--..--...-..-.-..--.--",
+       "len": 9,
+       "index": 7
+      }
+     ],
+     "bank": [
+      "ADMIRALTY",
+      "CONVOY",
+      "DISPATCH",
+      "LAMPBOARD",
+      "LORENZ",
+      "MANSION",
+      "MESSAGE",
+      "RADIO",
+      "RING",
+      "WHEEL"
+     ]
+    }
+   ],
+   "hash": "177b0d7f46ae8014521229401f272afffcf50fbd25b6cf0e1441a4b727899d9f",
+   "partials": {},
+   "hints": [
+    "Each line is a word from this round's theme in Morse code with the gaps between letters lost. Work out which word fits the dots, dashes and letter count, then take the letter at the position shown.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Gapless Morse",
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Room Forty",
+   "flavor": "The spy's handbook said to always carry a novel. It never said which one; this page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "A drawer at Bletchley Park was found to have a false bottom. Beneath it: a stack of intercepts that were never logged, each one pinned to a different page of a crossword.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "12.1",
+      "11.3",
+      "24.3",
+      "19.4",
+      "23.3",
+      "13.7",
+      "22.1",
+      "23.1",
+      "4.9"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "4c56f6acd3e8e0339720da805e0e34dd2900ea29dc077347dd0a5eb3c8afdb71",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Book cipher",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: Hut Eight",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell. Every day was one of your puzzles.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 1, 3 bells",
+     "Day 3, 2 bells",
+     "Day 2, 1 bells",
+     "Day 4, 6 bells",
+     "Day 4, 3 bells",
+     "Day 1, 4 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "2b32bbd6da42c6b8c433d6f4cb4e77b720d58b792dbbdf7ba17ee8fc00767398",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with C."
+  ]
+ },
+ "described": true
+}
