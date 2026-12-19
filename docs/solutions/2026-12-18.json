@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-18",
+ "number": 83,
+ "difficulty": "hard",
+ "final": "ENIGMA",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Weather Report",
+   "answer": "TELEGRAM",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "TELEGRAM",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Shark",
+   "answer": "PLUGBOARD",
+   "mechanism": "Nonogram",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "KOFTYLZIW",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Banburismus",
+   "answer": "SETTING",
+   "mechanism": "Gapless Morse",
+   "transform": "Reversal",
+   "encoded": "GNITTES",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Menu",
+   "answer": "PIGEON",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "PIGEON",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Kiss",
+   "answer": "FREQUENCY",
+   "mechanism": "Semaphore (figures)",
+   "transform": null,
+   "encoded": "FREQUENCY",
+   "mutated": null
+  }
+ ]
+}

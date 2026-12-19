@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-19",
+ "difficulty": "hard",
+ "salt": "2026-12-19",
+ "number": 84,
+ "round": "Dead Men's Chest",
+ "intro": "The captain died with the map in his head. Luckily for the crew, he was a paranoid man, and he had it tattooed, in pieces, on each of them.",
+ "echo": "The ship's articles set out exactly how the spoils would be divided.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Keelhauled",
+   "flavor": "Bumps on a lift button, copied carefully.",
+   "blocks": [
+    {
+     "type": "braille",
+     "items": [
+      "111000",
+      "100000",
+      "110110",
+      "111100",
+      "101010",
+      "101110"
+     ]
+    }
+   ],
+   "hash": "de7b867eafb6299cc92e9a0d70928c6d3d0d76a7249e774d8eb6d24722051591",
+   "partials": {
+    "91b85893d324f2c31266614518b517588ffb911a1d92234a13c842120aa7a5d5": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Write each number in binary. Six yes-or-no choices: is there an alphabet built from exactly that?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Brig",
+   "flavor": "Each column remembers what it held, but not in what order.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "EEKORW",
+      "HTT",
+      "ACSW",
+      "AGOT",
+      "BORR",
+      "DLRTU",
+      "DHIT",
+      "EES",
+      "ADLO",
+      "CIR",
+      "OPSW",
+      "AISUW",
+      "ENRRS",
+      "CEGI",
+      "CELNR"
+     ],
+     "mask": [
+      "....#...#......",
+      ".#.......#...#.",
+      "..#....#..#....",
+      "...#...#.#.....",
+      ".#....#........",
+      ".##############"
+     ]
+    }
+   ],
+   "hash": "bb811e5f6053ac3c003ab2185d1429cfb1addba2f5527c153cae18aa083465ea",
+   "partials": {
+    "cddbf699a135b268ffb8789fafa8c02c43e725bd6af21209b8e2ae372af005b1": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Letter Of Marque",
+   "flavor": "No duplicates anywhere.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      "......",
+      "....O.",
+      "O.R.F.",
+      "PF....",
+      "AO..RF",
+      "F..P.."
+     ],
+     "alphabet": "AFOPRU",
+     "marks": [
+      [
+       1,
+       1
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "9348a58fc120242d9dceb52d172e45dd4b0a03a7291b972948491857e0020bc4",
+   "partials": {
+    "6e85e6ee51dcce10378adc29ca64b504a6cd2e9946dacc865226a3e90d0d078d": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Pieces Of Eight",
+   "flavor": "Everything that belongs is in there somewhere. Some things don't belong.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with the ship."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "ECHESTS",
+      "TORTUGA",
+      "YBOSUNI",
+      "DECKEEL",
+      "TSAMEPA",
+      "TNONNAC",
+      "CKNALPN"
+     ],
+     "plain": true,
+     "words": [
+      "BOSUN",
+      "CANNON",
+      "CHEST",
+      "DECK",
+      "KEEL",
+      "MAST",
+      "PLANK",
+      "SAIL",
+      "TORTUGA"
+     ]
+    }
+   ],
+   "hash": "e632ade879f8a65c19d67910e87ec74b367df995e318f8f3e6e00ea0a7596f45",
+   "partials": {
+    "75959fad0b99f45edc043c2aa7f9ec9a020fdf83be012f1eda96f72117e0f457": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "The hidden words are: BOSUN, CANNON, CHEST, DECK, KEEL, MAST, PLANK, SAIL, TORTUGA."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Davy Jones",
+   "flavor": "All the right letters, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "RO",
+      "SLIGEN",
+      "ORDW",
+      "RCSTEES",
+      "EHT",
+      "RIDERCA",
+      "WATH",
+      "A",
+      "SWA",
+      "REWDGUNPD",
+      "IOURRCE",
+      "OTN",
+      "BTU",
+      "DLOG"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "0a2f443740331814c1ea95e6a405d775b5b41268750b87333cadcd9bf67aa089",
+   "partials": {
+    "9cc73fd44b852f3938b26f631c7e2946c01fa596cbfde7a5927d76b4fdd94d49": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "X Marks The Spot",
+   "flavor": "Arms out, arms up, arms down: a dance with no music.",
+   "blocks": [
+    {
+     "type": "semaphore",
+     "items": [
+      [
+       4,
+       7
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       4,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "a76512745616169d197003fa3d635ba7a565a65846e651c70d9bd3921eb7970a",
+   "partials": {
+    "ff264060b4b8f40978b1c4d7cac49dd3167ffe9eb79fadfbeed993b6882c5aef": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Imagine each of these as a person holding two flags out at arm's length. Sailors had an alphabet for that."
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Black Spot",
+   "flavor": "Caesar counted only things that could not be shared.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "XIX",
+      "II",
+      "LXI",
+      "III",
+      "LXI",
+      "LXI"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "c3385cefa5a4166d73744385d6707b67998b286c5356eefa386dfade356228bd",
+   "partials": {
+    "0008fdaa220cfa88d76aca851a6ccac7fa96b07ac66fa0e00b1e3f4d9b2815da": "So close. Exactly one thing is wrong here. Fix it (and remember what you fixed)."
+   },
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Dead Men's Chest",
+  "flavor": "Nothing reached the ship undamaged. The damage, though, was remarkably consistent.",
+  "blocks": [],
+  "length": 7,
+  "hash": "2464b02d74efdf8d01ac94fe7432deecc4a075c2a78250aae4eb7533ab0a992a",
+  "hints": [
+   "Did every answer come out clean the first time? Each had exactly one wrong letter. Did you keep them?"
+  ]
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-19",
+ "difficulty": "easy",
+ "salt": "2026-12-19/easy",
+ "number": 84,
+ "round": "Dead Men's Chest",
+ "intro": "The captain died with the map in his head. Luckily for the crew, he was a paranoid man, and he had it tattooed, in pieces, on each of them. His last act was not a drawing but a ledger: every line held two numbers and no name, as if writing the ink out would let it sink. The purser says the first number always meant which man to look at, and the second was never a count of days or cargoes, only a count along that man's skin. The crew has stopped asking what the pairs mean and has started counting.",
+ "echo": "Every year the Spanish fleet sailed home low in the water, heavy with silver.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Shore Leave",
+   "flavor": "Nothing was lost in transcription; everything simply moved over.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "LTSLRM",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "46765dc5296085eff31a63e1bf0c66767224c76c1127be68e317acd9dad618a6",
+   "partials": {},
+   "hints": [
+    "Every letter was typed one key to the side on a QWERTY keyboard.",
+    "To check you're on track: the answer begins with K."
+   ],
+   "technique": "Keyboard shift",
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Dead Reckoning",
+   "flavor": "Unjumble the kit list. You'll have one letter left over every time, and you'll want to keep those.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "GATTRUBO",
+      "ESCHIT",
+      "RULVCSY",
+      "EDWGPUNORG",
+      "LKEANP"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "d76f05969343353877a786bb3df0aa04ee57674431f4dad47599dc9299581e54",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Walk The Plank",
+   "flavor": "Moths got into the inventory: one letter eaten out of every entry.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "GUNPOW_ER",
+      "ANCH_R",
+      "TORT_GA",
+      "_OSUN",
+      "_ANTERN",
+      "CANN_N",
+      "HARB_R",
+      "PLA_K"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "d2018f47d70908dd04317d14c916d5622d608857f90e1a3aea3f8b722ef48419",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Missing letters",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Davy Jones",
+   "flavor": "Look up each atomic number, keep the symbol, and run the symbols together.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      67,
+      8,
+      19
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "a070c84b924639ca68bfd87aa0b32a25608fc6ee8c2d8d1cc7d08a0aa7f8c4c5",
+   "partials": {},
+   "hints": [
+    "Each number is an atomic number. Write down each element's chemical symbol and read the symbols together as one word.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Element spelling",
+   "length": 4
+  }
+ ],
+ "meta": {
+  "title": "Meta: Dead Men's Chest",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell. Every day was one of your puzzles.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 2, 4 bells",
+     "Day 1, 3 bells",
+     "Day 3, 5 bells",
+     "Day 3, 5 bells",
+     "Day 1, 5 bells",
+     "Day 4, 3 bells",
+     "Day 3, 8 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "9d3459ded829e569f78679e6a90e1a9a6ee9377cd1d2d9079f22a254008fe202",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with G."
+  ]
+ },
+ "described": true
+}

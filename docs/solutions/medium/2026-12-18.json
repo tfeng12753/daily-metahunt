@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-18",
+ "number": 83,
+ "difficulty": "medium",
+ "final": "COLOSSUS",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Enigma Variations",
+   "answer": "CARRIER",
+   "mechanism": "Baconian cipher",
+   "transform": null,
+   "encoded": "CARRICER",
+   "mutated": "CARRICER"
+  },
+  {
+   "id": 2,
+   "title": "Room Forty",
+   "answer": "SETTING",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "SETTIONG",
+   "mutated": "SETTIONG"
+  },
+  {
+   "id": 3,
+   "title": "Banburismus",
+   "answer": "INTERCEPT",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "INTERLCEPT",
+   "mutated": "INTERLCEPT"
+  },
+  {
+   "id": 4,
+   "title": "Herivel Tip",
+   "answer": "DECRYPT",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "DEOCRYPT",
+   "mutated": "DEOCRYPT"
+  },
+  {
+   "id": 5,
+   "title": "Shark",
+   "answer": "FREQUENCY",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "FREQUESNCY",
+   "mutated": "FREQUESNCY"
+  },
+  {
+   "id": 6,
+   "title": "Weather Report",
+   "answer": "MESSAGE",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "MESSASGE",
+   "mutated": "MESSASGE"
+  },
+  {
+   "id": 7,
+   "title": "Menu",
+   "answer": "TELEGRAM",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "TELEGRUAM",
+   "mutated": "TELEGRUAM"
+  },
+  {
+   "id": 8,
+   "title": "Depth",
+   "answer": "REFLECTOR",
+   "mechanism": "Mirrored NATO",
+   "transform": null,
+   "encoded": "REFLECTSOR",
+   "mutated": "REFLECTSOR"
+  }
+ ]
+}
