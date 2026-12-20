@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-20",
+ "difficulty": "medium",
+ "salt": "2026-12-20/medium",
+ "number": 85,
+ "round": "The Inside Job",
+ "intro": "The plan was perfect, so nobody wrote it down. Each of the crew hid their part of it where only the others would think to look: a folded note behind the brass plaque above the bar, a lipstick kiss on the back of a $100 chip, the dealer's cufflink left on the change tray. The pit boss's shift roll call is the oldest habit in the house, and it has never once balanced. There are forty-two names on the board and forty-one chairs in the staff room; the extra name is always the same, smudged as if it had been added in a hurry, and nobody has ever asked who it belongs to.",
+ "echo": "Everyone in the crew has seen the films, and everyone thinks theirs will end differently.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Casing The Joint",
+   "flavor": "Only one page survived. It was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The plan was perfect, which is why nobody wrote it down. Instead, each member of the crew hid their part of it somewhere only the others would think to look.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "13.3",
+      "26.3",
+      "20.2",
+      "23.3",
+      "19.3",
+      "9.2",
+      "13.2"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "88e33522689fca315cb902e3ffbdb4f29ffa2013ac4b6b0130ba3fdb4670fdc2",
+   "partials": {
+    "a7c5e3c050de04cde0ffbd272a8ed14a9c9ecbaf80c2dc77daace421cc8fe240": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?",
+    "The first number finds a word on the page; the second finds a letter in it."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Blind Spot",
+   "flavor": "Fill the gaps.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "G_OVES",
+      "SL_TMACHINE",
+      "K_YCARD",
+      "BA_CARAT",
+      "BLAC_JACK",
+      "CHI_S",
+      "CROUP_ER",
+      "BRIEF_ASE",
+      "LOO_OUT"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "ec59bcb25193ebbe6f75bf0f1edf8d09467cb213eb239ff7e0b6752590c1b181",
+   "partials": {
+    "58baeaa33543349d2b2eac38fe73f3cd4c5f38985efeccba19f9f55f8c0c3562": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "Getaway Driver",
+   "flavor": "Knock, knock. Pause. Knock knock knock.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "••••",
+       "••"
+      ],
+      [
+       "••",
+       "••••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "••••",
+       "•••••"
+      ],
+      [
+       "•••",
+       "•"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "•",
+       "•••••"
+      ]
+     ]
+    }
+   ],
+   "hash": "c5c50787f3708c64ad9206eb0afcb6f383504b48de4fb483a939efbf738f7297",
+   "partials": {
+    "1298e70c2cb158b66040dbccaaf624eb515447d746352bfe222822653fb8bd43": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?",
+    "Tap code: the first count is the row, the second the column, in a 5×5 alphabet with no K."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Cold Deck",
+   "flavor": "A shopping list for a very small, very specific chemist.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      15,
+      8,
+      19,
+      68,
+      16
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "8f34edca849c14bdac47c2da14710a942a901dcbede481793aa1eb923a6c0fe5",
+   "partials": {
+    "47c1a6a7e9f225aaccda87168597f402ba5e5b635f52c1c1bcfd42f9bf5e55f8": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?",
+    "Atomic numbers: write each element's symbol and run the symbols together into one word."
+   ],
+   "length": 5
+  },
+  {
+   "id": 5,
+   "title": "Inside Man",
+   "flavor": "Nothing is missing. Nothing is where it was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "HTE",
+      "SSAMEGE",
+      "SWA",
+      "DDEHIN",
+      "NI",
+      "NILAP",
+      "TIGSH",
+      "LAL",
+      "AOGLN",
+      "DAN",
+      "TI",
+      "PMSILY",
+      "SYAS",
+      "VTTLTANIEONI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "d4151292b41e174e6aaee47fb3d55ad64b8f77ef3297f41d0fc86929cc016fe1",
+   "partials": {
+    "6286e7257a4719555fa55cdb07450d88d612037c887718ffd06fdf8dfa23574e": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 11
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Inside Job",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 5,
+  "hash": "8f9da7bf32a49771ff696f0ab14f07c6f2f1972de3afe027c51f0436ae69d05a",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

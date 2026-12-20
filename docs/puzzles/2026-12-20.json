@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-20",
+ "difficulty": "hard",
+ "salt": "2026-12-20",
+ "number": 85,
+ "round": "The Inside Job",
+ "intro": "The plan was perfect, which is why nobody wrote it down. Instead, each member of the crew hid their part of it somewhere only the others would think to look, and the floor manager, who trusts no one, keeps a private tally of everything that passes over the baize. His ledger never records a name, never a face, never a reason; only the quiet, constant scratch of the nib, evening after evening, the same two marks settled side by side like a pair of dice waiting to be rolled. The croupiers have long stopped trying to read it over his shoulder, and the whisky buyer has learned to leave the ink well alone. Somewhere beneath the felt, in the crawlspace where the air tastes of dust and old carpet, the rest of the plan waits for hands that know exactly where to put them.",
+ "echo": "The driver has been idling around the corner since before any of this began.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Cold Deck",
+   "flavor": "The pipes have been knocking all night, and not at random.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "taps",
+     "groups": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "717e673c5f1f2a66e39e8b4f9dd4cde2f9fed1d6ef891edb674cab889c94a3ee",
+   "partials": {},
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Getaway Driver",
+   "flavor": "The typist's hands were fine. Their aim was not. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "CXMBOX",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "c250ab9b4afa98aad58cb78f91858d11dc715fdd116b51fc6b1cb8e1b5494659",
+   "partials": {
+    "ac5721b9062cf33851c37e6d8a90326ede954d7829f77e3de2e2779c39b5a94f": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands. And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Loaded Dice",
+   "flavor": "The label is not decoration.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "RIAUH",
+     "big": true
+    }
+   ],
+   "hash": "48033db5a86faa6b5cebe2c3e82447c56bb3031bc427f1a7c719ee8c38d6774a",
+   "partials": {},
+   "hints": [
+    "A cipher with a word for a key. Which famous one works like that, and what word on this page could open it?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Alibi",
+   "flavor": "Each entry picked up a hitchhiker on the way.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ESTEUHOTNP",
+      "TOOOULKU",
+      "KIKCPLNOC",
+      "TURYISCEN",
+      "ICEHESRA",
+      "EULTTLEOR"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "c3cb7bc11c8325db3665189269d540a180ada1a28ff323ea5ad800284d388a45",
+   "partials": {},
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "House Edge",
+   "flavor": "A sentence that came loose from its lines.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "AHSTY",
+      "HIINS",
+      "DDEG",
+      "ADH",
+      "EILMT",
+      "AENT",
+      "ARS",
+      "ILMSS",
+      "AILN",
+      "GM",
+      "AEPP",
+      "LLL",
+      "AOWY",
+      "AIN",
+      "GNSS",
+      "A"
+     ],
+     "mask": [
+      "...#.......#...#",
+      "......#..#.....#",
+      ".....#...#.....#",
+      "...#..#......#..",
+      "..#.....########"
+     ]
+    }
+   ],
+   "hash": "ebfcff503192a424654c2c6976e3f94dfa4df562366af8d8185a9056b3f5c424",
+   "partials": {},
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Shift Change",
+   "flavor": "Only the first shelves of the cabinet were ever opened.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "beryllium",
+      "boron",
+      "lithium",
+      "phosphorus",
+      "manganese"
+     ]
+    }
+   ],
+   "hash": "8d2e335d6329ee2952a09cfa3a0bd309af3a71dfd2ea5a275eed046226f41a54",
+   "partials": {},
+   "hints": [
+    "Everything here has a number in a famous chemical line-up. What number does each one have?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Inside Job",
+  "flavor": "The porter only ever noted where each passenger boarded.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 3, car 1",
+     "Platform 6, car 2",
+     "Platform 4, car 1",
+     "Platform 2, car 2",
+     "Platform 1, car 4",
+     "Platform 5, car 3",
+     "Platform 6, car 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "8ad086e9420ba3ad28311817823474128908b988ae7eefaca811b00d3eaed690",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

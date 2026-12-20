@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-20",
+ "difficulty": "easy",
+ "salt": "2026-12-20/easy",
+ "number": 85,
+ "round": "The Inside Job",
+ "intro": "The plan was perfect, which is why nobody wrote it down. Instead, each member of the crew hid their part of it inside the other jobs – a number here, a number there – so that only the whole crew, standing in line, could read what the joint had really promised. The ledger at the back of the safe is the same muscle memory: every entry is two numbers, a job and a position, and nobody who opens it can unsee the habit. The floor manager keeps it that way on purpose, because a ledger that points at things is the only kind the crew trusts.",
+ "echo": "Three cherries in a row, and every light and bell in the building goes off.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Loaded Dice",
+   "flavor": "The note inside the casino was written round and round the page, from the edge towards the middle.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "YOUMAYNO",
+      "EPSANDMW",
+      "NITHENOW",
+      "OHO··EVR",
+      "DCT··XEI",
+      "LDN··TQT",
+      "LROENOUE",
+      "EOYLTEID",
+      "WWEHTNWO"
+     ]
+    }
+   ],
+   "hash": "fdc39efa27f1cd2bd74d9463d8ac16931df3853ed1c798e231f709cd46c15cb6",
+   "partials": {},
+   "hints": [
+    "A sentence was written into the grid along a spiral, starting in one corner and winding inward. Find the corner and the direction, read the sentence (dots are padding), and it tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Spiral route",
+   "length": 5
+  },
+  {
+   "id": 2,
+   "title": "Blind Spot",
+   "flavor": "Every word inside the casino went through the blender, but each one came out whole.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "FI",
+      "OYU",
+      "CNA",
+      "ARDE",
+      "HSIT",
+      "NECTEESN",
+      "NTHE",
+      "YUO",
+      "EAVH",
+      "YARDLAE",
+      "FODNU",
+      "HTE",
+      "ESNWRA",
+      "CIHWH",
+      "SI",
+      "BMRUTLE"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "62c11edb2d52749ec51b56ab63f5360dc42c57f1ecdd69d12de33e8b7ac4ba02",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Inside Man",
+   "flavor": "A mosaic inside the casino was taken apart tile by tile, and all that was kept was the count of each run.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       5,
+       3,
+       1,
+       5,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       4,
+       5,
+       1,
+       4,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       5,
+       1,
+       1,
+       5,
+       5,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       15,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "468159f878400cbd8ea0fa89f5aa9037de22f8b51a2596916613cf2be42addff",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Nonogram",
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Casing The Joint",
+   "flavor": "An inventory of the casino, tangled up. Whatever is left over when every item is accounted for is yours.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the casino (lengths 4, 5, 5, 5, 6, 6, 6, 8, 8), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "ELEVATOR",
+      "SGALARML",
+      "OOMOSNAR",
+      "TLTUNNEL",
+      "MDSEVOLG",
+      "TIMERACH",
+      "LLIRDINE",
+      "ESIUGSID"
+     ],
+     "plain": true,
+     "words": [
+      "ALARM",
+      "DISGUISE",
+      "DRILL",
+      "ELEVATOR",
+      "GLOVES",
+      "GOLD",
+      "RANSOM",
+      "TIMER",
+      "TUNNEL"
+     ]
+    }
+   ],
+   "hash": "8b1bdef479c9e5419c5e2e13f27dcd70668ecc0d24934aa7cc7d4b0f12405cfe",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: ALARM, DISGUISE, DRILL, ELEVATOR, GLOVES, GOLD, RANSOM, TIMER, TUNNEL.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Word search leftovers",
+   "length": 11
+  },
+  {
+   "id": 5,
+   "title": "Plan B",
+   "flavor": "Every row inside the casino holds one of everything. So does every column, and every box. Then read the numbered squares.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      "JB....",
+      "L..JAB",
+      "..LB..",
+      ".A...C",
+      "AL.KCJ",
+      ".CJ..L"
+     ],
+     "alphabet": "ABCJKL",
+     "marks": [
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "2a3ef02d907a5bc04dff20310dda12e9b20abd9206dcecb2987d99d4d08442c2",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Letter sudoku",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Inside Job",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell. Every day was one of your puzzles.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 5, 6 bells",
+     "Day 3, 3 bells",
+     "Day 5, 8 bells",
+     "Day 5, 9 bells",
+     "Day 1, 4 bells",
+     "Day 4, 3 bells",
+     "Day 2, 1 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "7b6067bc8626743cd744d49eeb9369c4d1e29355c9dbe230d6355b43c55a063e",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with J."
+  ]
+ },
+ "described": true
+}

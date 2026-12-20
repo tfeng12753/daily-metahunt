@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-19",
+ "number": 84,
+ "difficulty": "medium",
+ "final": "BUCCANEER",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "X Marks The Spot",
+   "answer": "SCURVY",
+   "mechanism": "Letter sudoku",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "HXFIEB",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Black Spot",
+   "answer": "PEGLEG",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "PEGLEG",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Articles",
+   "answer": "LANTERN",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "LANTERN",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Shiver Me Timbers",
+   "answer": "DOUBLOON",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "DOUBLOON",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "The Brig",
+   "answer": "PARROT",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "PARROT",
+   "mutated": null
+  }
+ ]
+}
