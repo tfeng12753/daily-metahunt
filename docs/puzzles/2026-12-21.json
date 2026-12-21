@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-21",
+ "difficulty": "hard",
+ "salt": "2026-12-21",
+ "number": 86,
+ "round": "The Bathysphere Logs",
+ "intro": "Eleven hundred metres down, the cable went slack and the radio went strange. What came back up the line was not speech. The divers have a way of things here: every log is written twice, once in the cabin and once in the margin, and the spare copy is never read aloud. Below, the lamp light shivers against the glass, and the pressure hull hums a tune the hull of no ship has ever sung. One of them is always the last to sign the log, and tonight it is Marek again, though the others had sworn it was Noll's turn to hold the pencil. The tea in the tin has gone cold, and nobody has poured the second cup.",
+ "echo": "Stare long enough into the dark below, the philosopher warned, and something stares back.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Pressure Hull",
+   "flavor": "A sentence that came loose from its lines.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "IRUWY",
+      "OSTT",
+      "HTUY",
+      "DEHORS",
+      "AIOU",
+      "ALOS",
+      "AGNNT",
+      "HIOOPS",
+      "ENTTUW",
+      "EIRZ",
+      "IRSTTZ",
+      "ELTY",
+      "EFHL",
+      "BLOO"
+     ],
+     "mask": [
+      "....#......#..",
+      ".#....#......#",
+      "..#.........#.",
+      "..#..#...#....",
+      "#...#......#..",
+      ".#...#...#..##"
+     ]
+    }
+   ],
+   "hash": "2fa947b5d7b1dff46147cf3a3d743cfdd6f105d22f1d7d77081b79ec86c81ee5",
+   "partials": {
+    "2a9a0fb0f38f4fe5e481fb1b6a4c726ad2ced55304b547c3f0050d01210459bc": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Snow That Falls Upward",
+   "flavor": "The Senate admitted only the indivisible. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "LXXXIII",
+      "XXXVII",
+      "XLVII",
+      "XXXI",
+      "XCVII",
+      "LXVII",
+      "LXI",
+      "XLI"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "5fbb6d01893b2ebb8e77940e135eebebde77b8b7f1d5adf0701c1c425685842a",
+   "partials": {
+    "4e5d944711c5428bea0615346ed4feab9a5ac6a3a5863bef9f55adcb2823ed29": "You've decoded it, but it's not finished. One more layer.",
+    "3cf82f612b56f83ca19d3e320176d0267963654a9548f0dc9c9416788d34c003": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Read the numerals. They're all prime. Is there a natural way to number the primes? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Thermocline",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AILPN",
+      "AGERNYLHECL",
+      "EMSAGSE",
+      "YSSA",
+      "LAL",
+      "TI",
+      "SMLPYI",
+      "GITSH",
+      "EHT",
+      "NDA",
+      "SAW",
+      "OGNLA",
+      "NI",
+      "IDEHND"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "06f4d610895ccc7674d3b44cc54b8815d64c0797fe4e403eb73deacde95538da",
+   "partials": {
+    "b288a55d3fde7267ae7ddb4fa34532068a9be97d807529bbfc445bf1903a2f2d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Marine Snow",
+   "flavor": "Only one page survived. It was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Eleven hundred metres down, the cable went slack and the radio went strange. What came back up the line was not speech.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "7.1",
+      "10.2",
+      "9.1",
+      "8.2",
+      "20.3",
+      "22.3"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "aaa91e4ae0f6d80cba67a944cdd659cd5e0197960e786842310aa5c4068508f0",
+   "partials": {
+    "bf0c72b1b1c72f59bdd37e616c5d9de19725fc091383aeb943547f8ca4040743": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Ballast",
+   "flavor": "Everything came out of the wash with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "SASNRO",
+      "EFESHILLJY",
+      "USOCOPTA",
+      "RCLOFA",
+      "LINSUUATL",
+      "EBTLOSRO",
+      "COAHRNO",
+      "MWSBETROU",
+      "OISERECRPP"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "122cfd5b7bd4dcbf0f9e83605737c123b88c20a7f40a46fa37b3e76a5639e0d3",
+   "partials": {
+    "9c64c508232a29b0782a4674e6785db80314a0febc35ecdf156f475be655455e": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Bathysphere Logs",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 5,
+  "hash": "e9a251d2d1b593ddf26ad995f2ab8bcadb34a25a3232cdedc10f032f31f8e220",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?"
+  ]
+ },
+ "described": true
+}

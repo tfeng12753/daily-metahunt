@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-21",
+ "difficulty": "easy",
+ "salt": "2026-12-21/easy",
+ "number": 86,
+ "round": "The Bathysphere Logs",
+ "intro": "Eleven hundred metres down, the cable went slack and the radio went strange. What came back up the line was not speech. The divers hauled the first sealed brass tubes into the lamp-lit cabin and, without a word, began sorting them into the ship's pigeonholes, a row of compartments cut so that each one will take exactly a single item and no other. Some of the tubes are long, some short, and each finds its own place by length alone; a few compartments are lined with blackened tin, and the lining shows only when the right tube is home. The lamps sway, the pressure creaks, and the cabin fills with the soft sound of brass sliding into its own compartment.",
+ "echo": "Soldiers once lived for years in long ditches; the sea keeps one seven miles deep.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Dead Reckoning",
+   "flavor": "Each column remembers what it held, but not in what order.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "GITY",
+      "DDHHI",
+      "DERTT",
+      "EO",
+      "AMNST",
+      "EHIL",
+      "EILMS",
+      "NPRS",
+      "AALM",
+      "AGLPY",
+      "ELLO",
+      "ANS",
+      "AGIW",
+      "ANY",
+      "ASS",
+      "NS",
+      "DHHI"
+     ],
+     "mask": [
+      "...#.......#...#.",
+      ".....#..#.....#..",
+      "...#...#.....#...",
+      "#..#......#....#.",
+      "...........######"
+     ]
+    }
+   ],
+   "hash": "f9c5d4561d3cbb616886168227b3f01a9fe9bc86758c14ed3b67dceb26403a98",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Drop quote",
+   "length": 12
+  },
+  {
+   "id": 2,
+   "title": "The Long Descent",
+   "flavor": "Every letter aboard the bathysphere took the same number of steps down the road, and none of them came back.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "KZGMDV LZAK FGLW XSDD AFLG LZW OJGFY ZSFVK HDWSKW XGJYWL LZW OGJV HWJAKUGHW",
+     "wide": true,
+     "solver": "substitution",
+     "wheel": true
+    }
+   ],
+   "hash": "93902e7ea74e2f283ace3ee8db22f7793de4c11fcdd93721b90c2a38e9dab86f",
+   "partials": {},
+   "hints": [
+    "Every letter of the sentence was shifted along the alphabet by the same amount. Find the shift; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Caesar shift",
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Porthole",
+   "flavor": "Cross off everything you recognise. What nobody claims is what you came for.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 11 words to do with the bathysphere (lengths 4, 4, 5, 5, 5, 5, 5, 5, 6, 7, 8), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "LAROCNSE",
+      "WHALEOTA",
+      "HNNCDTOO",
+      "SIORIKRD",
+      "KHSAUNPI",
+      "ECABQAEV",
+      "LRRRSLDE",
+      "PUSEKPOR"
+     ],
+     "plain": true,
+     "words": [
+      "CORAL",
+      "CRAB",
+      "DIVER",
+      "KELP",
+      "PLANKTON",
+      "SHARK",
+      "SONAR",
+      "SQUID",
+      "TORPEDO",
+      "URCHIN",
+      "WHALE"
+     ]
+    }
+   ],
+   "hash": "c3b65c8c5c2fbe2f6923a3dd24125f5eaf9c98e2c0938a1434ee83a3376893f7",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: CORAL, CRAB, DIVER, KELP, PLANKTON, SHARK, SONAR, SQUID, TORPEDO, URCHIN, WHALE.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Word search leftovers",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Snow That Falls Upward",
+   "flavor": "Seat them correctly first. Then each guest owes you the letter of their name that matches their seat number.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Antonia",
+      "Ingrid",
+      "Desmond",
+      "Geoffrey",
+      "Zephyr",
+      "Michael"
+     ],
+     "clues": [
+      "Exactly 3 people sit between Geoffrey and Ingrid.",
+      "Antonia has seat 1.",
+      "Zephyr sits somewhere between Antonia and Desmond.",
+      "Exactly one person sits between Ingrid and Zephyr.",
+      "Zephyr sits somewhere to the left of Geoffrey."
+     ],
+     "logic": [
+      [
+       "gap",
+       "GEOFFREY",
+       "INGRID",
+       3
+      ],
+      [
+       "at",
+       "ANTONIA",
+       1
+      ],
+      [
+       "between",
+       "ANTONIA",
+       "ZEPHYR",
+       "DESMOND"
+      ],
+      [
+       "gap",
+       "INGRID",
+       "ZEPHYR",
+       1
+      ],
+      [
+       "left_of",
+       "ZEPHYR",
+       "GEOFFREY"
+      ]
+     ]
+    }
+   ],
+   "hash": "6887a1a2381c293e7be9b96ce45b724a8e0705a4f649cda259dfa7583e0ee1e4",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Lantern Hours",
+   "flavor": "Recorded through a wall. Count carefully.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "taps",
+     "groups": [
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       4,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "88cb315791a6185c6405ff0c1becf9c2f73d551ef9f8637aefdb5a1faa23af77",
+   "partials": {},
+   "hints": [
+    "Tap code, as knocks: a burst for the row, a burst for the column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Tap code (audio)",
+   "length": 7
+  },
+  {
+   "id": 6,
+   "title": "Black Smoker",
+   "flavor": "Scrambled inventory. Each entry picked up one hitchhiker on the way through the machine.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "CPIOSOD",
+      "LHEGLARUCNE",
+      "SRKTAH",
+      "TANRECALB",
+      "LCEUTRNR",
+      "NNTOAPKEL",
+      "REODOFPT",
+      "EIAMNRIBUS",
+      "NROSSA",
+      "TNLASIHUU"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "4abc50dfeda48569509fd02a3bbb586ecf108ac3f1bd10926df4d963dda474a7",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 10
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Bathysphere Logs",
+  "flavor": "Everything aboard the bathysphere has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 7,
+      "shade": 4
+     },
+     {
+      "len": 12,
+      "shade": 3
+     },
+     {
+      "len": 10,
+      "shade": 5
+     },
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 3
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "e8aa61936367fe780ab582bb54bcd8b53033e1a537ddcce13bbe138412f2686a",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with T."
+  ]
+ },
+ "described": true
+}

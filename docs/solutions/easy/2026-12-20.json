@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-20",
+ "number": 85,
+ "difficulty": "easy",
+ "final": "JACKPOT",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Loaded Dice",
+   "answer": "CHIPS",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "CHIPS",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Blind Spot",
+   "answer": "TUMBLER",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "TUMBLER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Inside Man",
+   "answer": "DEALER",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "DEALER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Casing The Joint",
+   "answer": "SLOTMACHINE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "SLOTMACHINE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Plan B",
+   "answer": "BLACKJACK",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "BLACKJACK",
+   "mutated": null
+  }
+ ]
+}

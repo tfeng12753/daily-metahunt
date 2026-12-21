@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-20",
+ "number": 85,
+ "difficulty": "medium",
+ "final": "HEIST",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Casing The Joint",
+   "answer": "CAMERA",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "CHAMERA",
+   "mutated": "CHAMERA"
+  },
+  {
+   "id": 2,
+   "title": "Blind Spot",
+   "answer": "LOCKPICK",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "LOECKPICK",
+   "mutated": "LOECKPICK"
+  },
+  {
+   "id": 3,
+   "title": "Getaway Driver",
+   "answer": "ROULETTE",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "RIOULETTE",
+   "mutated": "RIOULETTE"
+  },
+  {
+   "id": 4,
+   "title": "Cold Deck",
+   "answer": "POKER",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "POKERS",
+   "mutated": "POKERS"
+  },
+  {
+   "id": 5,
+   "title": "Inside Man",
+   "answer": "VENTILATION",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "VENTILATIONT",
+   "mutated": "VENTILATIONT"
+  }
+ ]
+}

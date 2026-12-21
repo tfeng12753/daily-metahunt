@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-20",
+ "number": 85,
+ "difficulty": "hard",
+ "final": "GETAWAY",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Cold Deck",
+   "answer": "CROWBAR",
+   "mechanism": "Tap code (audio)",
+   "transform": null,
+   "encoded": "CROWBAR",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Getaway Driver",
+   "answer": "CAMERA",
+   "mechanism": "Keyboard shift",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "XZNVIZ",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Loaded Dice",
+   "answer": "GUARD",
+   "mechanism": "Vigenère keyed by the title",
+   "transform": null,
+   "encoded": "GUARD",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Alibi",
+   "answer": "TUNNEL",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "TUNNEL",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "House Edge",
+   "answer": "ALARM",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "ALARM",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Shift Change",
+   "answer": "DECOY",
+   "mechanism": "Atomic numbers",
+   "transform": null,
+   "encoded": "DECOY",
+   "mutated": null
+  }
+ ]
+}
