@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-21",
+ "number": 86,
+ "difficulty": "easy",
+ "final": "TRENCH",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Dead Reckoning",
+   "answer": "HYDROTHERMAL",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "HYDROTHERMAL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "The Long Descent",
+   "answer": "PERISCOPE",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "PERISCOPE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Porthole",
+   "answer": "SEAHORSE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "SEAHORSE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Snow That Falls Upward",
+   "answer": "ANCHOR",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "ANCHOR",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Lantern Hours",
+   "answer": "LOBSTER",
+   "mechanism": "Tap code (audio)",
+   "transform": null,
+   "encoded": "LOBSTER",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Black Smoker",
+   "answer": "CUTTLEFISH",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "CUTTLEFISH",
+   "mutated": null
+  }
+ ]
+}

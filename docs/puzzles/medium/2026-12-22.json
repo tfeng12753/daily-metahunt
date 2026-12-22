@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-22",
+ "difficulty": "medium",
+ "salt": "2026-12-22/medium",
+ "number": 87,
+ "round": "The Clockmaker's Will",
+ "intro": "The old clockmaker left everything to whichever apprentice could finish the last clock, a silent case with no face and no hands and fourteen drawers. The first crates from his house arrived yesterday on the cob, smelling of lavender and rust, and inside each one the parts for one named job rattled with something loose that was not on the card. The apprentices did not throw the extras away; they laid them on the velvet tray by the bench, where they gleamed like found teeth. No one has asked why the late clockmaker would pack a stranger into every crate.",
+ "echo": "Galileo timed a swinging lamp in Pisa cathedral against his own pulse.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Moonphase",
+   "flavor": "Same quantities, different fingers. Unlucky for some: the letters were all nudged by the same unlucky amount.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "101₅",
+      "26₈",
+      "1₇",
+      "8₁₆",
+      "3₁₂",
+      "21₃",
+      "24₇"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "66ee0e5b430386f5afbb5ceb768a9dd248f146bf15d71ec20814ff8698db575a",
+   "partials": {
+    "15b44435a758c65e7cadbddc43edf53a939587c75fc8012cbe2a24f968412a2e": "You've decoded it, but it's not finished. One more layer.",
+    "5a68d0f9af48b24bba2ad0ca83d6d4733e6cd4663a20e3eb8708e83747648530": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The subscript is a base. Once everything is in ordinary decimal, what range are the numbers in? And if what you get still isn't a word, reread the flavour text.",
+    "Convert each one to base ten; each is a letter position (A = 1). Then one more layer: Shift every letter 13 places (A↔N)."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Escapement",
+   "flavor": "The operator never once took a breath.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "-.-..-.---.---.",
+       "len": 5,
+       "index": 4
+      },
+      {
+       "code": ".---..--..-..",
+       "len": 5,
+       "index": 2
+      },
+      {
+       "code": "--...-...-....",
+       "len": 6,
+       "index": 6
+      },
+      {
+       "code": "-.-..-.-...-.-...-.-.",
+       "len": 8,
+       "index": 4
+      },
+      {
+       "code": ".--...--.....-",
+       "len": 6,
+       "index": 2
+      },
+      {
+       "code": "-.....-.-..",
+       "len": 4,
+       "index": 4
+      }
+     ],
+     "bank": [
+      "BRASS",
+      "CALENDAR",
+      "CROWN",
+      "DIAL",
+      "GEAR",
+      "JEWEL",
+      "METRONOME",
+      "ROTOR",
+      "WEIGHT",
+      "ZENITH"
+     ]
+    }
+   ],
+   "hash": "47494d84b310f63981105be503e65a83b43537e1087b11b49ed5fe53fd47b95c",
+   "partials": {
+    "aa9c84d5ad5f5bd70d1518a9f36155fc1a3700fb83c113f98d2c93d45fa410d9": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?",
+    "Each line is a theme word in Morse with the letter gaps removed; find it, then take the letter at the position shown."
+   ],
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Complication",
+   "flavor": "Only the count of each run was kept.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       1,
+       1,
+       5,
+       5,
+       5,
+       1
+      ],
+      [
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       1,
+       1,
+       1,
+       4,
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       1,
+       1,
+       5,
+       5,
+       5,
+       5
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "givens": []
+    }
+   ],
+   "hash": "2aa58e45a6684d9ec26fecf8a9212bcff00b781b69c1a5f2cc6644591e949e8b",
+   "partials": {
+    "d4f9e42147c7382c8ea4bbb2c73ba873d1a78582b50cab936d80e2065a961d66": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?",
+    "Paint by numbers. The picture is written, not drawn."
+   ],
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Beat Error",
+   "flavor": "Everything came out of the wash with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "OPRRAB",
+      "BSSRAI",
+      "NNROCW",
+      "ICMEHI",
+      "PLEOUO",
+      "EEJLNW",
+      "OTDCTHSWPA"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "016228224fb5d0149d6e5d8b8bc020b592f39aced9911c52486ee1af2e1c7673",
+   "partials": {
+    "c06715ee14c2e03f3ff587a24b3d3cdde7ffdbb2902a9a597a8ac6020451a80c": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each jumble is almost a word from this round, but with a letter to spare. Which letter, every time?",
+    "Rearrange each into a theme word; the spare letters, in order, are the answer."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Perpetual Calendar",
+   "flavor": "An inventory, tangled. Unlucky for some: the letters were all nudged by the same unlucky amount.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the workshop."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "NYNRUOH",
+      "TOCKCIT",
+      "BALANCE",
+      "HDIALEH",
+      "CHIMEZA",
+      "ROHCNAN",
+      "DNOCESD"
+     ],
+     "plain": true,
+     "words": [
+      "ANCHOR",
+      "BALANCE",
+      "CHIME",
+      "DIAL",
+      "HAND",
+      "HOUR",
+      "SECOND",
+      "TICK",
+      "TOCK"
+     ]
+    }
+   ],
+   "hash": "8aa9264de95bab03c331eba8bfc0bc1ca65ff28cbaf228d4838de200869ce5cf",
+   "partials": {
+    "810f3bebe108b10f19e05cfd10592bee51c32a89864a094225956c73d21d45b4": "You've decoded it, but it's not finished. One more layer.",
+    "14c484abbeb39466aec9b953ded437ec42acb97a49c2a1fffde78253433a4c0b": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer. Then one more layer: Shift every letter 13 places (A↔N).",
+    "The hidden words are: ANCHOR, BALANCE, CHIME, DIAL, HAND, HOUR, SECOND, TICK, TOCK."
+   ],
+   "length": 5
+  },
+  {
+   "id": 6,
+   "title": "Fusee Chain",
+   "flavor": "Fenced in, and copied out in a hurry.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "IATNT ULFHE HLFCN DHETE HOHAR YOTEW RCIWE YURAI SECEY AEEDU DASWI SOROE SNNVA NNHT",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "c32bc3f8d47630828330bdfe8c3b48cfed688cd272249395d4186a64bca5e863",
+   "partials": {
+    "3b5c3a36eb1c7a61a250412582cbc0bd6d73167c7d8aa813e321a89bd1bf0d13": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 5
+  },
+  {
+   "id": 7,
+   "title": "Power Reserve",
+   "flavor": "Three letters to a strip, and a note of how long each word was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AND",
+      "AYS",
+      "DDE",
+      "ENT",
+      "EUM",
+      "EWA",
+      "IGH",
+      "IMP",
+      "INS",
+      "ITS",
+      "LAL",
+      "LYS",
+      "MES",
+      "MOV",
+      "NIN",
+      "ONG",
+      "PLA",
+      "SAG",
+      "SHI",
+      "TAL",
+      "THE"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (3 7 3 6 2 5 5 3 5 3 2 6 4 9)"
+    }
+   ],
+   "hash": "0c96c1153657e62501140a4da1ef091b99b227f51f634f4a7ed3211d3b7d9661",
+   "partials": {
+    "0598ad380207b93ccd27f1fd570d92192eb9f3bbe44a5f3304d5145900086d1e": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 8,
+   "title": "Jewelled Bearing",
+   "flavor": "Fill the gaps.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "LOU_E",
+      "STR_P",
+      "JEWE_",
+      "BA_ANCE",
+      "WIND_R",
+      "S_OPWATCH",
+      "_ETRONOME"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "b99eb077643f71e325428c5d7de5f1d79e05d91089f306200b6ac92ec727ef01",
+   "partials": {
+    "24e81f1062ccb31e5c5816a4bb5d84ed12626e46db602a841370be0a53b80979": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 6
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Clockmaker's Will",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 8,
+  "hash": "b34e1c6d7f00c9fbd46501eb96e3d0f678522a6e50887a77ea8c0a1b80d09ce7",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

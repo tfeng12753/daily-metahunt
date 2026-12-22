@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-22",
+ "difficulty": "easy",
+ "salt": "2026-12-22/easy",
+ "number": 87,
+ "round": "The Clockmaker's Will",
+ "intro": "The old clockmaker left everything to whichever apprentice could finish the last clock. It has no face, no hands, and fourteen drawers. The drawers are cut from a single block of pearwood, each one a finger's-width narrower than the next, and the apprentices have learned never to force a part into a drawer that resists it. Master Aldous used to say that a clockmaker's bench is a confession: every piece of brass and steel that ever crossed it found its own groove, or was swept away. The last clock's gears lie unsorted on the leather pad, and the drawers, each sized for exactly one component, wait in patient rows.",
+ "echo": "The oldest clock in the garden is useless after dark and honest all day.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Perpetual Calendar",
+   "flavor": "The labels in the workshop have faded. Each one lost exactly one letter.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "RAT_HET",
+      "ANC_OR",
+      "ALA_M",
+      "T_WER",
+      "WI_DER",
+      "CR_WN",
+      "WEI_HT",
+      "_OTOR",
+      "BR_SS",
+      "_ALLET",
+      "ZENIT_"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "15c4628ea1a6d737ff7fb48382e7ee8dc0cb41501cd42091edbe68d2c919cc40",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Missing letters",
+   "length": 11
+  },
+  {
+   "id": 2,
+   "title": "Remontoire",
+   "flavor": "Start in a corner, follow the edge, and keep turning inward. Which corner, and which way, is up to you to find.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "TSALEHT",
+      "TROFEBD",
+      "HEAWDAE",
+      "ITS··EP",
+      "NHQ··DY",
+      "GEU·ZTT",
+      "TLARTNR",
+      "HINEWEO",
+      "EOPERAT"
+     ]
+    }
+   ],
+   "hash": "1717f2f371841be96ae77e833113066b7aea39b5fa17993812c631cad20e1043",
+   "partials": {},
+   "hints": [
+    "A sentence was written into the grid along a spiral, starting in one corner and winding inward. Find the corner and the direction, read the sentence (dots are padding), and it tells you the answer.",
+    "To check you're on track: the answer begins with Q."
+   ],
+   "technique": "Spiral route",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Escapement",
+   "flavor": "A pub quiz where every answer is a count. Keep a tally, then keep counting.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Primary colours of light",
+      "Moons orbiting Earth",
+      "Signs of the Western zodiac",
+      "Sides of a pentagon",
+      "Days in a fortnight",
+      "Strings on a violin",
+      "Moons orbiting Earth",
+      "Holes on a full golf course"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "59d05bf5f9831724c6889b5a4b717d4d1924922c892ff6463c992d8791e51db9",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Number trivia",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Fusee Chain",
+   "flavor": "A light on the far shore that refuses to stay on.",
+   "blocks": [
+    {
+     "type": "lamp",
+     "groups": [
+      "...",
+      "-",
+      ".-.",
+      ".-",
+      ".--."
+     ]
+    }
+   ],
+   "hash": "104ff3f4aa701aa1b3a0d0cbd2dbe5209886580f4f1bda67908197dfc1994446",
+   "partials": {},
+   "hints": [
+    "Morse code: short flashes are dots, long flashes are dashes; each row is a letter.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Morse code (signal lamp)",
+   "length": 5
+  },
+  {
+   "id": 5,
+   "title": "Beat Error",
+   "flavor": "Seat them correctly first. Then each guest owes you the letter of their name that matches their seat number.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Patrick",
+      "Beatrice",
+      "Valentine",
+      "Julian",
+      "Geoffrey",
+      "Sebastian",
+      "Jacinta"
+     ],
+     "clues": [
+      "Valentine sits somewhere between Julian and Patrick.",
+      "Exactly one person sits between Jacinta and Sebastian.",
+      "Geoffrey has seat 7.",
+      "Patrick sits somewhere between Geoffrey and Sebastian.",
+      "Julian sits somewhere between Jacinta and Patrick.",
+      "Exactly 3 people sit between Beatrice and Valentine."
+     ],
+     "logic": [
+      [
+       "between",
+       "JULIAN",
+       "VALENTINE",
+       "PATRICK"
+      ],
+      [
+       "gap",
+       "JACINTA",
+       "SEBASTIAN",
+       1
+      ],
+      [
+       "at",
+       "GEOFFREY",
+       7
+      ],
+      [
+       "between",
+       "GEOFFREY",
+       "PATRICK",
+       "SEBASTIAN"
+      ],
+      [
+       "between",
+       "JACINTA",
+       "JULIAN",
+       "PATRICK"
+      ],
+      [
+       "gap",
+       "BEATRICE",
+       "VALENTINE",
+       3
+      ]
+     ]
+    }
+   ],
+   "hash": "eb89b1c23ec93727ce61fd1306d5126543213984da9ac9708ee3b4de557ab322",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 7
+  },
+  {
+   "id": 6,
+   "title": "Minute Repeater",
+   "flavor": "A signaller with no flags and no sense of time left these behind.",
+   "blocks": [
+    {
+     "type": "clocks",
+     "items": [
+      [
+       7,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       0,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "63455821d7cd587746c766a693ebfa7982a89717f69115a75c750f0889271069",
+   "partials": {},
+   "hints": [
+    "Each clock's two hands are the two arms of a flag-semaphore signaller (hand length doesn't matter).",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Semaphore clocks",
+   "length": 4
+  },
+  {
+   "id": 7,
+   "title": "Moonphase",
+   "flavor": "Everything here has been weighed, not counted.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "26.982",
+      "10.81",
+      "40.078",
+      "39.95",
+      "30.974",
+      "28.085",
+      "30.974",
+      "26.982",
+      "10.81"
+     ],
+     "inline": true,
+     "variant": "masses"
+    }
+   ],
+   "hash": "925a1d9ed143a625d09de58cce4d22ae9961c6ea28d0142c6fe5ba8bbab1fb51",
+   "partials": {},
+   "hints": [
+    "Standard atomic masses: identify each element, then use its atomic number as a letter position.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Atomic numbers (by mass)",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Clockmaker's Will",
+  "flavor": "Everything in the workshop has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 5
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 11,
+      "shade": 8
+     },
+     {
+      "len": 7,
+      "shade": 2
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "0f7a94f7a43bdbdb5d08c6b0025bccdfc890b3cae878d281cf53e0b474054eed",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with S."
+  ]
+ },
+ "described": true
+}

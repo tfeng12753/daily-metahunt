@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-21",
+ "number": 86,
+ "difficulty": "medium",
+ "final": "LEVIATHAN",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Pressure Hull",
+   "answer": "HYDROTHERMAL",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "HYDROTHERMAL",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Cold Seep",
+   "answer": "NAUTILUS",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "NAUTILUS",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Marine Snow",
+   "answer": "CRAB",
+   "mechanism": "DTMF multi-tap (audio)",
+   "transform": null,
+   "encoded": "CRAB",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Snow That Falls Upward",
+   "answer": "SARDINE",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "SARDINE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Siphon",
+   "answer": "CUTTLEFISH",
+   "mechanism": "Pigpen cipher",
+   "transform": null,
+   "encoded": "CUTTLEFISH",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Ballast",
+   "answer": "URCHIN",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "URCHIN",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Lantern Hours",
+   "answer": "LANTERNFISH",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "LANTERNFISH",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Sounding Line",
+   "answer": "DIVER",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "DIVER",
+   "mutated": null
+  },
+  {
+   "id": 9,
+   "title": "Dead Reckoning",
+   "answer": "JELLYFISH",
+   "mechanism": "Braille as bit strings",
+   "transform": null,
+   "encoded": "JELLYFISH",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-21",
+ "number": 86,
+ "difficulty": "hard",
+ "final": "ABYSS",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Pressure Hull",
+   "answer": "SALINITY",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "SALAINITY",
+   "mutated": "SALAINITY"
+  },
+  {
+   "id": 2,
+   "title": "Snow That Falls Upward",
+   "answer": "DOLPHIN",
+   "mechanism": "Prime indices in Roman numerals",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "WLOKYSRM",
+   "mutated": "DOLPBHIN"
+  },
+  {
+   "id": 3,
+   "title": "Thermocline",
+   "answer": "CHALLENGER",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "CYHALLENGER",
+   "mutated": "CYHALLENGER"
+  },
+  {
+   "id": 4,
+   "title": "Marine Snow",
+   "answer": "WHALE",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "WHALSE",
+   "mutated": "WHALSE"
+  },
+  {
+   "id": 5,
+   "title": "Ballast",
+   "answer": "SEAFLOOR",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "SEAFLOOSR",
+   "mutated": "SEAFLOOSR"
+  }
+ ]
+}

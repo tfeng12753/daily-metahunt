@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-22",
+ "difficulty": "hard",
+ "salt": "2026-12-22",
+ "number": 87,
+ "round": "The Clockmaker's Will",
+ "intro": "The old clockmaker left everything to whichever apprentice could finish the last clock, and the workshop has been holding its breath since the will was read. The clock has no face, no hands, and fourteen drawers; each drawer is shut with a different tongue of brass, and none of the apprentices has dared to open the smallest one. Dust lies thick on the proving bench, and the only clean thing in the room is the ledger under the bench cushion, its pages ruled for a habit that outlived its maker. Every line in that ledger is a quiet pair: first the name of a drawer, then the place its unseen contents are meant to fall. The apprentices oil the gears, whisper over the escapement, and wait for the clock to ask for something.",
+ "echo": "Breguet put the whole escapement in a spinning cage, to cheat gravity.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Complication",
+   "flavor": "Fences and corners; some have an animal inside.",
+   "blocks": [
+    {
+     "type": "pigpen",
+     "items": [
+      {
+       "g": "hash",
+       "p": 7,
+       "dot": true
+      },
+      {
+       "g": "x",
+       "p": 2,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 0,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 8,
+       "dot": true
+      },
+      {
+       "g": "x",
+       "p": 1,
+       "dot": false
+      },
+      {
+       "g": "x",
+       "p": 3,
+       "dot": true
+      }
+     ]
+    }
+   ],
+   "hash": "432a59ad635be0dfe3e7ccd4baf2ab5b2f9d2da11bac5b25658083abe11f0b4f",
+   "partials": {},
+   "hints": [
+    "Picture the alphabet written into a couple of #-grids and X-grids. Which cell would each shape be?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Moonphase",
+   "flavor": "Typed in the dark, with one hand resting a key out of place.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "AOEUBF",
+     "big": true,
+     "shift": -1
+    }
+   ],
+   "hash": "4427c6e800c4f6b6f905345f33a5a83619375ff6018e84843b2498c23f520935",
+   "partials": {},
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Mainspring",
+   "flavor": "Beeps, pauses and more beeps, from a payphone that should be disconnected.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "dtmf",
+     "groups": [
+      "7777",
+      "8",
+      "666",
+      "7",
+      "9",
+      "2",
+      "8",
+      "222",
+      "44"
+     ]
+    }
+   ],
+   "hash": "daab3046be4d636efb700c823b4c627141928f9c151670d5f61af896b406a56c",
+   "partials": {},
+   "hints": [
+    "Two frequencies at once is the sound of a phone key being pressed. What letters did those keys carry?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Beat Error",
+   "flavor": "Two forward, one across.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "SHTNERLU",
+      "PNHKEVMH",
+      "MFXJLEBY",
+      "UGIWKDZH",
+      "ZBPDKTCM",
+      "SAGNRLPM",
+      "MYCBNNKA",
+      "NUWTSKKU"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from b6: Nd5 Nc7 Ne8 Nf6 Ng8."
+    }
+   ],
+   "hash": "fe8c40461f53b36fc95d7fb5de691a5a785323a5db91bfa9c066804eeaf5ef44",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Remontoire",
+   "flavor": "The spaces, at least, are honest.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "XKS ISAANRS ONA KBYYSG BG MPNBG ABRKX NPP NPCGR NGY BX ABIMPV ANVA DNPNGQS",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "7ea3fe118658aac254eb9f33bbde31dbecf98e0c6217855e88ca3165b8a1d07b",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Grande Sonnerie",
+   "flavor": "Everything travels in pairs here, and no pair is ever a twin.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "QK CV SO OR EC XR OF BN GB IK RT HD KI OB AC QN HZ HD HB DR ND NB PI ET UF WI NX BW IG KY QA",
+     "wide": true
+    }
+   ],
+   "hash": "b7b9ced8561436da4890762fa0b43210f1b5200e654f3e5de11e3ad645ea0324",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Clockmaker's Will",
+  "flavor": "The porter only ever noted where each passenger boarded.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 3, car 7",
+     "Platform 3, car 3",
+     "Platform 1, car 2",
+     "Platform 2, car 3",
+     "Platform 5, car 1",
+     "Platform 6, car 4",
+     "Platform 5, car 3",
+     "Platform 4, car 5",
+     "Platform 3, car 3",
+     "Platform 2, car 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 10,
+  "hash": "58a16938b66bb627acc625331cd6905d6d0a02e1e379ce7d91805eb64aa5cf4e",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}
