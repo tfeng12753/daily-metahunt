@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-23",
+ "difficulty": "hard",
+ "salt": "2026-12-23",
+ "number": 88,
+ "round": "Mission Control, Night Shift",
+ "intro": "The probe was declared lost in 1994, but last night it phoned home, and it had clearly been practising: the signal came back with a passenger riding along, one more passenger than the manifest had room for, and nobody at the desk had the heart to say so.",
+ "echo": "The brightest lights in the sky are hungry, and very far away.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Slingshot",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "NELGSI",
+      "FMOR",
+      "EYRVE",
+      "TEH",
+      "DRWO",
+      "IHWT",
+      "SI",
+      "A",
+      "SNDE",
+      "RWDO",
+      "UYO",
+      "ISTH",
+      "EPGA",
+      "LORAKQIC",
+      "NWAT",
+      "NAD",
+      "GODO",
+      "NUTH"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "ef665ff3a79ade0acca2c60c425d57512c60000d857a59e9a5148e5dda9c6560",
+   "partials": {
+    "493b2f4df4a0489a6521e8c404d071301015fdd5783e8eb42f0a17371188ebb6": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Houston",
+   "flavor": "Lord Playfair's friend got the credit, but the square is built from whatever is written above it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "HO LV CO UZ HO EC KU NL UM KL DO TM SZ LG NC FG TM KH NL QE EL VF DH NK BN OF HY LE BU ST",
+     "wide": true
+    }
+   ],
+   "hash": "e2f6ac806176cf0b44217b8833884fae971c418b7719b667e7a493d84604b556",
+   "partials": {
+    "1b36ea350de253bcf1faad5ea3c500efa90a7c52757ba28d853deb668fed01c0": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Apogee",
+   "flavor": "Some of these are far too big to be letters.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      90,
+      44,
+      16,
+      73,
+      68
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "1ba33b00d8f82ed4f9d517aa4c204fdd79623f33706761b0857067c8208711ec",
+   "partials": {
+    "be016ae2629f651d8b056ab8b863671e316e45a31ce0933fae36ef80b633e5a8": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Hohmann Transfer",
+   "flavor": "Fenced in, and copied out in a hurry.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EDSNA RTSAV OHDWI GDNOD NFIPL NEOUN ISLRD WYARH ASSRG NETAE OTEOW OTGID RYTHW HUMEE",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "612c98cc046ec4a8596c9f4e9e47e64ef786ce802a371fc25d7e6a9d44d01fa3",
+   "partials": {
+    "024cba368aef0b5ec346bd24c7501d10b5a6f1c3de0cede8bea7621d0ae25c15": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Re-entry",
+   "flavor": "Not a single letter on the page, and yet it says something.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "●○♦○★□ ☾◆✿☾▽✈☾★ ▼●□○●☾ ✈○ ⚑☾✈ ✈☂■☆ ♥▼♫ ☆○ ✈☂☾ ✿♫■♠☾ ■☆ ✚▲☆✈ ○●☾ ◇○♫★ ✿♣▲✈○▼",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "1d1c28d655ba693d7556a461e5b2386eda34f6aa59fa9b3a720acba63ce75d48",
+   "partials": {
+    "139be0b1417987a44fb50e82cefc289ddb09035b35e12deca849ba464f8f5df8": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Deep Space Network",
+   "flavor": "The picture is worth exactly one word. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       3,
+       4,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       3,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       5,
+       4,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       1,
+       1,
+       3,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       3
+      ]
+     ],
+     "cols": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       4
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       24,
+       1
+      ],
+      [
+       0,
+       15,
+       0
+      ],
+      [
+       4,
+       39,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "ae812666a7f2daf7cf00192e9ab813aaeb3e432dd3dabdd4dda5abd7bfa56362",
+   "partials": {
+    "92623d08b6b748aff3c2c2dee3824e9008e6f709e5bd6e1815cd5e9ea238b8a3": "You've decoded it, but it's not finished. One more layer.",
+    "245dbe0876d204e0002c32f452f7597a27fc450414f40cd3d9bfb94631e3b28d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Mission Control, Night Shift",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 6,
+  "hash": "4803b18341865195b928415ab1f2a07eb393f003f43ad0178120f7f233382558",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?"
+  ]
+ },
+ "described": true
+}

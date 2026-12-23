@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-22",
+ "number": 87,
+ "difficulty": "medium",
+ "final": "PENDULUM",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Moonphase",
+   "answer": "MINUTE",
+   "mechanism": "Mixed number bases",
+   "transform": "ROT13",
+   "encoded": "ZVAHCGR",
+   "mutated": "MINUPTE"
+  },
+  {
+   "id": 2,
+   "title": "Escapement",
+   "answer": "WHEEL",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "WEHEEL",
+   "mutated": "WEHEEL"
+  },
+  {
+   "id": 3,
+   "title": "Complication",
+   "answer": "BEZEL",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "BNEZEL",
+   "mutated": "BNEZEL"
+  },
+  {
+   "id": 4,
+   "title": "Beat Error",
+   "answer": "PINION",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "PINIOND",
+   "mutated": "PINIOND"
+  },
+  {
+   "id": 5,
+   "title": "Perpetual Calendar",
+   "answer": "ALARM",
+   "mechanism": "Word search leftovers",
+   "transform": "ROT13",
+   "encoded": "NYNHEZ",
+   "mutated": "ALAURM"
+  },
+  {
+   "id": 6,
+   "title": "Fusee Chain",
+   "answer": "TOWER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "TOWLER",
+   "mutated": "TOWLER"
+  },
+  {
+   "id": 7,
+   "title": "Power Reserve",
+   "answer": "MOVEMENT",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "MOVEUMENT",
+   "mutated": "MOVEUMENT"
+  },
+  {
+   "id": 8,
+   "title": "Jewelled Bearing",
+   "answer": "PALLET",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "PALLETM",
+   "mutated": "PALLETM"
+  }
+ ]
+}

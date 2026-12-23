@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-23",
+ "difficulty": "easy",
+ "salt": "2026-12-23/easy",
+ "number": 88,
+ "round": "Mission Control, Night Shift",
+ "intro": "The probe was declared lost in 1994, and the night shift in mission control treats its return like a misplaced letter that has finally reached the right desk. Last night it phoned home, and it had clearly been practising: the signal came in strips, and each strip has the clean, deliberate spacing of something composed rather than sent. The flight controllers are sorting the strips into an old compositor's type case in the corner, where every well is cut for one piece and a strip that fits lies without tilting. A strip in the wrong well tilts and leaves a ragged edge, but a strip in its own well leaves the small, even nick of pressure in the paper. They are keeping the nicks and throwing away the tilts, though no one will say why the nicks are worth reading.",
+ "echo": "Everything up there is falling. It just keeps missing.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Loss of Signal",
+   "flavor": "A parts list read aloud by someone who only knew the stripes.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "brown–white",
+      "black–brown",
+      "red–black",
+      "black–green",
+      "brown–red",
+      "brown–red",
+      "black–white",
+      "red–black",
+      "black–green"
+     ]
+    }
+   ],
+   "hash": "9ed71cd55656758371d7857d9fbdac252c3cf4c71173931ea54fcff1ed420a15",
+   "partials": {},
+   "hints": [
+    "Resistor colour code: each pair of colours is two digits (black 0 … white 9), a letter position.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Resistor colour code (written)",
+   "length": 9
+  },
+  {
+   "id": 2,
+   "title": "Apogee",
+   "flavor": "A strip of paper tape, seven holes wide, fed through the teletype at mission control.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "f08a823bd9cf0494935b9462899d94de9d642d9c82939193f2a604841da5cfe5",
+   "partials": {},
+   "hints": [
+    "Each row of the paper tape is a 7-bit ASCII character (hole = 1, most significant bit on the left).",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Punched tape",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Re-entry",
+   "flavor": "The fence around mission control zigzags between two rails. Walk it, don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TEATH NTEPR TRYEB FRTEI EETED ACNTL AINHL STIGH OEAOT PDEOE HLNWN DAWSO SELTO",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "08b1d8bc5016f25e2acce1ffd8b5ee66e6377199097ea0015057ad3720b0a851",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 13
+  },
+  {
+   "id": 4,
+   "title": "Countdown",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "L...VOIS.",
+      "NEOS..TCV",
+      "V.I.T...N",
+      "S..V..N.C",
+      ".V..N..L.",
+      ".N...CVI.",
+      "...L..CN.",
+      "TOSI..E.L",
+      ".L..EVS.."
+     ],
+     "alphabet": "CEILNOSTV",
+     "marks": [
+      [
+       5,
+       8
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       0,
+       8
+      ]
+     ]
+    }
+   ],
+   "hash": "5ec346fe0270515098971692c1d869e7334ffdfc527dba6110110f132c6983c5",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Letter sudoku",
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Houston",
+   "flavor": "Three letters to a strip. The strips are in order; the sentence isn't.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ADY",
+      "ANR",
+      "BOO",
+      "EAD",
+      "ERW",
+      "FOU",
+      "HEA",
+      "HIC",
+      "HIS",
+      "IFY",
+      "LRE",
+      "NCE",
+      "NDT",
+      "NSW",
+      "NTE",
+      "NYO",
+      "OUC",
+      "R",
+      "SSE",
+      "STE",
+      "THE",
+      "THI",
+      "UHA",
+      "VEA"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (2 3 3 4 4 8 4 3 4 7 5 3 6 5 2 7)"
+    }
+   ],
+   "hash": "99593694019c34f2c30de5a2fa73343d5bf093fe89625d73d9a05b63bba30f65",
+   "partials": {},
+   "hints": [
+    "The sentence was cut into three-letter fragments (spaces removed) and alphabetised. Reassemble it using the word lengths; it tells you the answer.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Shredded sentence",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: Mission Control, Night Shift",
+  "flavor": "Pigeonholes, each cut to fit one thing, and some of them marked.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 8,
+      "shade": 1
+     },
+     {
+      "len": 6,
+      "shade": 4
+     },
+     {
+      "len": 7,
+      "shade": 0
+     },
+     {
+      "len": 13,
+      "shade": 10
+     },
+     {
+      "len": 9,
+      "shade": 2
+     }
+    ]
+   }
+  ],
+  "length": 5,
+  "hash": "5effa56146e162ce68b1737b3e0e239305e07e858a975db479435fac9d722d1a",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with O."
+  ]
+ },
+ "described": true
+}

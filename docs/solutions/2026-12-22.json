@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-22",
+ "number": 87,
+ "difficulty": "hard",
+ "final": "TOURBILLON",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Complication",
+   "answer": "QUARTZ",
+   "mechanism": "Pigpen cipher",
+   "transform": null,
+   "encoded": "QUARTZ",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Moonphase",
+   "answer": "SPRING",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "SPRING",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Mainspring",
+   "answer": "STOPWATCH",
+   "mechanism": "DTMF multi-tap (audio)",
+   "transform": null,
+   "encoded": "STOPWATCH",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Beat Error",
+   "answer": "WHEEL",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "WHEEL",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Remontoire",
+   "answer": "BALANCE",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "BALANCE",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Grande Sonnerie",
+   "answer": "ZENITH",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "ZENITH",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-23",
+ "difficulty": "medium",
+ "salt": "2026-12-23/medium",
+ "number": 88,
+ "round": "Mission Control, Night Shift",
+ "intro": "The probe was declared lost in 1994. Last night, it phoned home, and it had clearly been practising. The signal came through faint but clean, and the duty controller, a man named Voss who keeps his pencils sharpened to identical lengths, ran the usual checks and then the unusual ones, comparing the probe's old telemetry logs against the new burst bit by bit. He found that every message block carried one character that had no business being there, a stray letter riding along like a stowaway in a crate that should have been sealed. He did not delete them. He laid them in a row on the corner of his desk, the way a child might line up pebbles, and went to make tea before he thought about what they might spell. The night shift, for the first time in thirty years, had something to file under 'unexpected'.",
+ "echo": "Newton blamed an apple; Einstein blamed the shape of space itself.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Deep Space Network",
+   "flavor": "Everyone moved along by the same number of seats.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "XLI PEWX XLMRK XLI STIVEXSV XCTIH FIJSVI XLI PMRI AIRX HIEH AEW ETKSKII",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "5659e5a772a1ece492ea6e91c518581c6ffc5151327efa73c82b657678475bb5",
+   "partials": {
+    "a951031c06447fb7717de22a2e2b7dfd1f59ff7c85ed920565a8d2d6ab4774cc": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Try moving every letter the same distance. How far turns the short words into English?",
+    "A Caesar shift: find the one shift that fixes a short word, then apply it everywhere."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Mission Elapsed Time",
+   "flavor": "Moths got into the inventory.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "UR_NUS",
+      "LA_DER",
+      "GAN_RY",
+      "THRUST_R",
+      "LAU_CH",
+      "CONSTELLATIO_",
+      "C_ATER",
+      "_POLLO"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "33a36677480dfe23ea26864eb282df2f7d6b247d6b49d5670bb7e281d9ae760d",
+   "partials": {
+    "3f4f8c7b10245bcba996df90631a4c2adcd4bf4c68d4bb16360e987f58a5b5c9": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Re-entry",
+   "flavor": "The sprocket keeps count; the holes do the talking.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "63b2e14dbac7e9aa5b99b3bc50f278c23662dc9b7abe11dc259cd9557726d41b",
+   "partials": {
+    "7847a082169e6489b643fd87ffec17b3e9359aaaf17bca1b2a831e9f070d589b": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for?",
+    "Seven-bit ASCII: a hole is 1, the leftmost hole is the highest bit."
+   ],
+   "length": 9
+  },
+  {
+   "id": 4,
+   "title": "Loss of Signal",
+   "flavor": "Take stock of everything you recognise.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 7 words to do with mission control."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "SATURNH",
+      "VVENUSE",
+      "ENUTPEN",
+      "METEORL",
+      "MRETARC",
+      "RETSOOB",
+      "EOTULPT"
+     ],
+     "plain": true,
+     "words": [
+      "BOOSTER",
+      "CRATER",
+      "METEOR",
+      "NEPTUNE",
+      "PLUTO",
+      "SATURN",
+      "VENUS"
+     ]
+    }
+   ],
+   "hash": "e08eaf853cc7f7bcf6b898382bd3a149e215e5a86dc6c1d12d591c33846943d2",
+   "partials": {
+    "6cccae40798eb380d85469cd2fb3493200ea0121ecd6dce34a080e03ac7b28ba": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer.",
+    "The hidden words are: BOOSTER, CRATER, METEOR, NEPTUNE, PLUTO, SATURN, VENUS."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Slingshot",
+   "flavor": "A snail wrote this.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "GASSEMEHT",
+      "EALLATHGI",
+      "WLYASYLPS",
+      "AOS·EEGMN",
+      "SNPEIRIII",
+      "HGANDITSA",
+      "IDDENINPL"
+     ]
+    }
+   ],
+   "hash": "accf64157303268a9921c290ad54ffaa1c02b6fe33a2b48d87a86bad7e55b8cf",
+   "partials": {
+    "1b805a861590fc5ff9a784f43d89294ce3278dba6bb5ccaa6f221adcfd2883d7": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would.",
+    "Start in one corner and spiral inward along the edges; one corner and one direction read as a sentence."
+   ],
+   "length": 7
+  },
+  {
+   "id": 6,
+   "title": "Station Keeping",
+   "flavor": "Everything fell straight down, and landed in the right column.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "HIY",
+      "FFIWY",
+      "HOOS",
+      "IUUY",
+      "CNOS",
+      "DEHHU",
+      "AN",
+      "CITTV",
+      "AEEHS",
+      "ENN",
+      "ACM",
+      "AEELR",
+      "ENRR",
+      "ACEST",
+      "ADHUW",
+      "DEER",
+      "NRTTY"
+     ],
+     "mask": [
+      "..#...#...#....#.",
+      "...#........#....",
+      "#...#....#.......",
+      "#.....#...#......",
+      "#.....#..#.......",
+      ".################"
+     ]
+    }
+   ],
+   "hash": "64572b43da5f1be0a70ce5d464b176dc476cf18323480d1129f2310b50d1c71c",
+   "partials": {
+    "44c288ddbb6c7afcf3cd58897b5638c732e3347a204e6ea2ea359af0405520db": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 7
+  },
+  {
+   "id": 7,
+   "title": "Countdown",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TEH",
+      "GSEAEMS",
+      "SWA",
+      "DEDHIN",
+      "NI",
+      "LNIAP",
+      "THISG",
+      "LAL",
+      "GANLO",
+      "NDA",
+      "TI",
+      "IPMSYL",
+      "YSAS",
+      "RTJYUEPI"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "47efe3d1c0656591214a60dbfc1646d1d5b4ae5a39718897c51fa7ca96e61f18",
+   "partials": {
+    "24e81da47ca4a32caa04a05dc68500186123177225dfe895199d5cd2c97f71bb": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: Mission Control, Night Shift",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 7,
+  "hash": "8041c74e34107ab6bc892fa9d553f6f430a07cc3d0011ac5cbcee11b82faa0a1",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

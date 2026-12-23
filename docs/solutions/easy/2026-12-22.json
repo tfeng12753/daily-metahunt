@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-22",
+ "number": 87,
+ "difficulty": "easy",
+ "final": "SUNDIAL",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Perpetual Calendar",
+   "answer": "CHRONOGRAPH",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "CHRONOGRAPH",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Remontoire",
+   "answer": "QUARTZ",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "QUARTZ",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Escapement",
+   "answer": "CALENDAR",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "CALENDAR",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Fusee Chain",
+   "answer": "STRAP",
+   "mechanism": "Morse code (signal lamp)",
+   "transform": null,
+   "encoded": "STRAP",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Beat Error",
+   "answer": "BALANCE",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "BALANCE",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Minute Repeater",
+   "answer": "TICK",
+   "mechanism": "Semaphore clocks",
+   "transform": null,
+   "encoded": "TICK",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Moonphase",
+   "answer": "METRONOME",
+   "mechanism": "Atomic numbers (by mass)",
+   "transform": null,
+   "encoded": "METRONOME",
+   "mutated": null
+  }
+ ]
+}
