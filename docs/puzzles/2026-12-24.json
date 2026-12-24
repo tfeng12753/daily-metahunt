@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-24",
+ "difficulty": "hard",
+ "salt": "2026-12-24",
+ "number": 89,
+ "round": "Insert Coin",
+ "intro": "The machine in the back corner has been unplugged since 1987, and the teenagers treat its dark screen like a shrine. Its high-score board still glows faintly, and the tags beside the names are never the same by closing time. Behind the ticket window, a winner's pass is stamped with a little screen and a seat on the high-score bench. The regulars argue about whether the last pass belonged to luck or to genuine practice, while the change machine rattles like a tired bird. Outside, rain puts the neon in the gutter, but inside the air still smells of hot resistors and old coins.",
+ "echo": "If it didn't work, you blew on the contacts and tried again.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Player Two",
+   "flavor": "Six switches at a time, some pressed, some not. The tape was spooled back onto the wrong reel.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "111010",
+      "100010",
+      "100110",
+      "100000",
+      "111001",
+      "101110",
+      "010100"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "ed0c4616da1d25fec06a7728415cd7bc62f8c6bb9de9937a57e82b2c9e4cf74e",
+   "partials": {
+    "ff32d19b81ca9a79652ed78d0ba75e9e26453180cf1cfe0f71ed4d6da12fddea": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Write each number in binary. Six yes-or-no choices: is there an alphabet built from exactly that? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Kill Screen",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "N.R..Q.U.",
+      "E.....R..",
+      ".Q..R...S",
+      ".........",
+      ".....N.EL",
+      "U..Q...AG",
+      ".SL.UE.QR",
+      "..A..R...",
+      ".U......."
+     ],
+     "alphabet": "AEGLNQRSU",
+     "marks": [
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "07194a67d079ebd0f381948429fc74f040c07dcf7bbf1566c0bc8cd418cf94f2",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Frame Perfect",
+   "flavor": "Three characters to a colour, if you ask the right way.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#434142",
+      "#494E45",
+      "#542020"
+     ]
+    }
+   ],
+   "hash": "8e4bb19b27d7c61305f08e73b859a4ef72703a30783074705db13a3eddf22da2",
+   "partials": {},
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Up Up Down Down",
+   "flavor": "The operator never once took a breath.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "-.-.------...---",
+       "len": 5,
+       "index": 4
+      },
+      {
+       "code": "-....--.--..----.",
+       "len": 7,
+       "index": 2
+      },
+      {
+       "code": "-.-.......--",
+       "len": 5,
+       "index": 5
+      },
+      {
+       "code": "-.-..-...-.-...",
+       "len": 6,
+       "index": 4
+      },
+      {
+       "code": "-...-..---.----.",
+       "len": 6,
+       "index": 5
+      },
+      {
+       "code": "-.-.----....---.-...",
+       "len": 7,
+       "index": 3
+      }
+     ]
+    }
+   ],
+   "hash": "2a4f3f8535446d00e892229e37f82f2eca765ba22b23bb8bf3e19e0e8b32a10d",
+   "partials": {},
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Save State",
+   "flavor": "Two forward, one across. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "DTZNHBRU",
+      "QCFIEVEH",
+      "MYXFXMJL",
+      "HTSGIHSS",
+      "NOOMODBS",
+      "AOYJKXNX",
+      "AXBEUAGC",
+      "FXAEGNLK"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from g1: Nf3 Ng5 Nf7 Ne5 Nd7 Nf8."
+    }
+   ],
+   "hash": "741265a5c3625962fc274f5f72391c28f73c9409a0d42d4adfe64010597e1999",
+   "partials": {
+    "b263b0b1bb3acd3844608f00e547fdb2a1b33e49b054b83cfc3ac6f0ca38cac5": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Insert Coin",
+  "flavor": "Someone underlined a few verses.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 3 v. 1",
+     "Ch. 1 v. 4",
+     "Ch. 5 v. 5",
+     "Ch. 4 v. 4",
+     "Ch. 5 v. 4",
+     "Ch. 3 v. 4",
+     "Ch. 1 v. 5",
+     "Ch. 2 v. 6",
+     "Ch. 3 v. 6"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 9,
+  "hash": "46e991961cb629f3079e2774cefb40d96455443e0d5e2aedce09403b0be2098c",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

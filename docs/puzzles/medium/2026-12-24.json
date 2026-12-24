@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-24",
+ "difficulty": "medium",
+ "salt": "2026-12-24/medium",
+ "number": 89,
+ "round": "Insert Coin",
+ "intro": "The cabinet in the back corner of the arcade has been unplugged since 1987, but the glass still holds the smell of hot plastic and old cigarettes. Its high-score table is chalked in white, and the initials on it keep changing: MAR, JEN, OI, then a fourth letter that does not fit the three-box frame and glows for a second before the chalk dust settles. Nobody has touched the cabinet; the night cashier says the light only comes on when someone finishes a game elsewhere in the room and forgets to look at the score. The other players treat it as a guest book, adding their own monograms to the wall, but the spare letter always appears on the cabinet's line. The cabinet's fan still hums, though the plug has never been put back in.",
+ "echo": "Up close, every face on the screen is made of tiny squares.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Extra Life",
+   "flavor": "Noughts and crosses, with a few stray dots.",
+   "blocks": [
+    {
+     "type": "pigpen",
+     "items": [
+      {
+       "g": "hash",
+       "p": 7,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 4,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 3,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 6,
+       "dot": true
+      },
+      {
+       "g": "hash",
+       "p": 6,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 4,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 7,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 5,
+       "dot": true
+      },
+      {
+       "g": "hash",
+       "p": 6,
+       "dot": false
+      }
+     ]
+    }
+   ],
+   "hash": "e05a410486a5c14e59d84fcb295c97fcd5f0e0b33edeb6e2a6fd40cf57b892e3",
+   "partials": {
+    "0b8eacc6cede870fbf9fbf77c21ec035320af6017f91aace19c3f268ba48f50f": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Picture the alphabet written into a couple of #-grids and X-grids. Which cell would each shape be?",
+    "Pigpen cipher: the shape of each cell, and whether it has a dot, picks the letter."
+   ],
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Boss Rush",
+   "flavor": "It never travels in a straight line, and neither does the truth.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "AXXHEDXW",
+      "LTJKWNLP",
+      "DIGFZIOW",
+      "RAVSLLNR",
+      "IQZUEIFP",
+      "WCTEPWDF",
+      "OPMEDNLX",
+      "JNETPIGE"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a5: Nb3 Nd2 Nb1 Nc3 Na4 Nb2 Nd3 Nf4 Ne2 Nc1."
+    }
+   ],
+   "hash": "14fbc2fcc5126f48accfa33794d531e76f157be989069c0cb57d6c4e2e2e5cd7",
+   "partials": {
+    "92bbff7f670cfb66fe19cce991bce5201342934e9a32afbe98720a68e204ca83": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Warp Zone",
+   "flavor": "Everyone has a place. Everyone pays for it in their own name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Juliet",
+      "Margaret",
+      "Ophelia",
+      "Ferdinand",
+      "Adeline",
+      "Stephanie",
+      "Alexis"
+     ],
+     "clues": [
+      "Adeline has an end seat.",
+      "Ophelia sits immediately to the right of Stephanie.",
+      "Exactly 4 people sit between Juliet and Stephanie.",
+      "Margaret and Ophelia sit side by side.",
+      "Alexis sits somewhere to the left of Adeline.",
+      "Exactly 2 people sit between Alexis and Stephanie."
+     ],
+     "logic": [
+      [
+       "end",
+       "ADELINE"
+      ],
+      [
+       "right_of",
+       "OPHELIA",
+       "STEPHANIE"
+      ],
+      [
+       "gap",
+       "JULIET",
+       "STEPHANIE",
+       4
+      ],
+      [
+       "beside",
+       "MARGARET",
+       "OPHELIA"
+      ],
+      [
+       "left_of",
+       "ALEXIS",
+       "ADELINE"
+      ],
+      [
+       "gap",
+       "ALEXIS",
+       "STEPHANIE",
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "b047976ad8d98d837278c4f1cf7e85438147857b2e2cf1f0a73b516cd560be9a",
+   "partials": {
+    "2a5487bb0d1027f55a6ea01197a070836f855ac2501204ac8e742777ca18cee7": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Frame Perfect",
+   "flavor": "Fill the gaps.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "_ACMAN",
+      "SPAC_SHIP",
+      "_EVEL",
+      "POWER_P",
+      "KONA_I",
+      "CA_INET",
+      "SCOR_",
+      "CHE_RY"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "9a5cd35abedbb0bad3abb23574c18f381ba1d74326d98767a4da8aebf8186796",
+   "partials": {
+    "7314054a81ff61e3b83092ca4cb4c0560c44d4787cc093b6932bf524c7f3801a": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Speedrun",
+   "flavor": "Every answer is small, and none is bigger than it needs to be.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Wheels on a unicycle",
+      "Lines in a villanelle",
+      "Things in a score",
+      "Sides of a pentagon",
+      "Holes on a full golf course",
+      "Players on a rugby union side",
+      "Squares in a noughts-and-crosses grid",
+      "Strings on a violin",
+      "Lines in a villanelle",
+      "Signs of the Western zodiac"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "ce25f397a7ff893a3cbe735a17b28ff8738ca22795769bf96a9a8bb66fc1f530",
+   "partials": {
+    "d5e8fa32deb9f0497eb8a1b6d7184ff481b00bc5c2a32f93b94425670f8f61a6": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?",
+    "They're all between 1 and 26: A = 1, B = 2…"
+   ],
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: Insert Coin",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 5,
+  "hash": "3517ed9aa8858928e2e8ed42fcbe33ab1b9caa1a5e3e4ba6bc63d5a9f2b69a38",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-23",
+ "number": 88,
+ "difficulty": "easy",
+ "final": "ORBIT",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Loss of Signal",
+   "answer": "SATELLITE",
+   "mechanism": "Resistor colour code (written)",
+   "transform": null,
+   "encoded": "SATELLITE",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Apogee",
+   "answer": "SATURN",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "SATURN",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Re-entry",
+   "answer": "CONSTELLATION",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "CONSTELLATION",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Countdown",
+   "answer": "SOLSTICE",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "SOLSTICE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Houston",
+   "answer": "BOOSTER",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "BOOSTER",
+   "mutated": null
+  }
+ ]
+}

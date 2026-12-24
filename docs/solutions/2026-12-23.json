@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-23",
+ "number": 88,
+ "difficulty": "hard",
+ "final": "QUASAR",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Slingshot",
+   "answer": "AIRLOCK",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "AIRLOQCK",
+   "mutated": "AIRLOQCK"
+  },
+  {
+   "id": 2,
+   "title": "Houston",
+   "answer": "VENUS",
+   "mechanism": "Playfair keyed by the title",
+   "transform": null,
+   "encoded": "VENUUS",
+   "mutated": "VENUUS"
+  },
+  {
+   "id": 3,
+   "title": "Apogee",
+   "answer": "THRUSTER",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "THRUSTAER",
+   "mutated": "THRUSTAER"
+  },
+  {
+   "id": 4,
+   "title": "Hohmann Transfer",
+   "answer": "LANDER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "LANSDER",
+   "mutated": "LANSDER"
+  },
+  {
+   "id": 5,
+   "title": "Re-entry",
+   "answer": "PLUTO",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "PLUTOA",
+   "mutated": "PLUTOA"
+  },
+  {
+   "id": 6,
+   "title": "Deep Space Network",
+   "answer": "URANUS",
+   "mechanism": "Nonogram",
+   "transform": "Reversal",
+   "encoded": "SRUNARU",
+   "mutated": "URANURS"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-23",
+ "number": 88,
+ "difficulty": "medium",
+ "final": "GRAVITY",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Deep Space Network",
+   "answer": "APOGEE",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "APGOGEE",
+   "mutated": "APGOGEE"
+  },
+  {
+   "id": 2,
+   "title": "Mission Elapsed Time",
+   "answer": "ANTENNA",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "ANTENNRA",
+   "mutated": "ANTENNRA"
+  },
+  {
+   "id": 3,
+   "title": "Re-entry",
+   "answer": "ASTRONAUT",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "ASTRONAUAT",
+   "mutated": "ASTRONAUAT"
+  },
+  {
+   "id": 4,
+   "title": "Loss of Signal",
+   "answer": "HELMET",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "HVELMET",
+   "mutated": "HVELMET"
+  },
+  {
+   "id": 5,
+   "title": "Slingshot",
+   "answer": "PERIGEE",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "PEIRIGEE",
+   "mutated": "PEIRIGEE"
+  },
+  {
+   "id": 6,
+   "title": "Station Keeping",
+   "answer": "MERCURY",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "MERCURTY",
+   "mutated": "MERCURTY"
+  },
+  {
+   "id": 7,
+   "title": "Countdown",
+   "answer": "JUPITER",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "JUPIYTER",
+   "mutated": "JUPIYTER"
+  }
+ ]
+}

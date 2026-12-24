@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-24",
+ "difficulty": "easy",
+ "salt": "2026-12-24/easy",
+ "number": 89,
+ "round": "Insert Coin",
+ "intro": "The arcade's back corner holds a cabinet unplugged since 1987, and its high-score table keeps rewriting itself: the initials change overnight, though nobody has touched the machine in decades. The regulars have long stopped asking who plays it; instead they leave their own marks in the margin, folded slips of paper tucked into the rack of pigeonholes nailed to the wall beside the door, each slot cut to fit one folded note and nothing else. The owner trims the holes whenever someone's handwriting grows too large, because a note that sticks out is a note that gets lost. Last Tuesday, six slips appeared in six different slots, each one bearing a name in the cramped, careful script of someone who has never written on arcade paper before. The door chime jangled all evening, and no one came in.",
+ "echo": "One up, two up: somebody has to hold the controls.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Continue?",
+   "flavor": "A board full of noise, and one horseman who knows exactly where to step.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "UHYPLZSU",
+      "VPQLCXKI",
+      "BZNUSHEB",
+      "WPZHTDZX",
+      "XSLOEXND",
+      "YJICLSCH",
+      "EHBSAJUN",
+      "QFCNBSPY"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from e5: Nf3 Ng1 Ne2 Nc1 Na2 Nb4 Nd5 Nc3 Nb5."
+    }
+   ],
+   "hash": "d131e2d628bb51838877f8ae499fd03d3fdd811c6ef822f2e4d4d7c54b70a19d",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Knight's path",
+   "length": 9
+  },
+  {
+   "id": 2,
+   "title": "Extra Life",
+   "flavor": "Every word in the arcade went through the blender, but each one came out whole.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "FI",
+      "UYO",
+      "NCA",
+      "REDA",
+      "HSIT",
+      "TECENENS",
+      "NETH",
+      "UYO",
+      "EHVA",
+      "ARALDYE",
+      "ONDFU",
+      "ETH",
+      "ESWARN",
+      "ICWHH",
+      "SI",
+      "NCSEOLO"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "9db13c72f7477d215b759d2baaa4982463d0859324be54e178c88496c000f6e5",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Kill Screen",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "ENT.K.GO.",
+      "Y.K.G..D.",
+      "D.GEOT..K",
+      "O..T..K..",
+      "NE.KIO.GD",
+      ".KI.D.O.Y",
+      "..E..D..O",
+      ".T.O...Y.",
+      ".D.Y.I..."
+     ],
+     "alphabet": "DEGIKNOTY",
+     "marks": [
+      [
+       7,
+       6
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       7,
+       5
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       5,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "42ca64ee2ef1d2cfd2595d8fd7fbf41e6ac4cc47912d5e7219e11080f1ae2818",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Letter sudoku",
+   "length": 10
+  },
+  {
+   "id": 4,
+   "title": "Save State",
+   "flavor": "Turn the wheel until the words come back.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YNUARJ ZNOY TUZK LGRR OTZU ZNK CXUTM NGTJY VRKGYK LUXMKZ ZNK CUXJ YVXOZK",
+     "wide": true,
+     "solver": "substitution",
+     "wheel": true
+    }
+   ],
+   "hash": "8a8609387e3442a032003c22bc06516f28ac3248e103203fc3a703ed48369617",
+   "partials": {},
+   "hints": [
+    "Every letter of the sentence was shifted along the alphabet by the same amount. Find the shift; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Caesar shift",
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Boss Rush",
+   "flavor": "The hands aren't telling the time. They're waving.",
+   "blocks": [
+    {
+     "type": "clocks",
+     "items": [
+      [
+       5,
+       2
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       6,
+       3
+      ],
+      [
+       6,
+       5
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "3406e8528c9c64b022fe7aa0a7c28034b3dfa056c477567b67bd0c62bb23b3b4",
+   "partials": {},
+   "hints": [
+    "Each clock's two hands are the two arms of a flag-semaphore signaller (hand length doesn't matter).",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Semaphore clocks",
+   "length": 8
+  },
+  {
+   "id": 6,
+   "title": "Speedrun",
+   "flavor": "The fence around the arcade zigzags between two rails. Walk it, don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NBDEP CEAYN TGTHS ASTER ZIJSO EODEE OOYXE TDNOE OETIF ROHPI ESUTN WRLVL",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "7d933d1cf828fc33a866da4003820fd2624a3ddd215228d13ea38c1a85a150c5",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: Insert Coin",
+  "flavor": "Everything in the arcade has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 7,
+      "shade": 5
+     },
+     {
+      "len": 9,
+      "shade": 2
+     },
+     {
+      "len": 10,
+      "shade": 5
+     },
+     {
+      "len": 5,
+      "shade": 3
+     },
+     {
+      "len": 8,
+      "shade": 4
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "76243da698b05e6a10834cce23c8ea756b209121916db760ea053bbd0335051b",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with P."
+  ]
+ },
+ "described": true
+}
