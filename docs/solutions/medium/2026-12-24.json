@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-24",
+ "number": 89,
+ "difficulty": "medium",
+ "final": "PIXEL",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Extra Life",
+   "answer": "HEDGEHOG",
+   "mechanism": "Pigpen cipher",
+   "transform": null,
+   "encoded": "HEDPGEHOG",
+   "mutated": "HEDPGEHOG"
+  },
+  {
+   "id": 2,
+   "title": "Boss Rush",
+   "answer": "CENTIPEDE",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "CENTIPEIDE",
+   "mutated": "CENTIPEIDE"
+  },
+  {
+   "id": 3,
+   "title": "Warp Zone",
+   "answer": "SPRITE",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "SPRXITE",
+   "mutated": "SPRXITE"
+  },
+  {
+   "id": 4,
+   "title": "Frame Perfect",
+   "answer": "PLUMBER",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "PELUMBER",
+   "mutated": "PELUMBER"
+  },
+  {
+   "id": 5,
+   "title": "Speedrun",
+   "answer": "ASTEROIDS",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "ASTEROIDSL",
+   "mutated": "ASTEROIDSL"
+  }
+ ]
+}

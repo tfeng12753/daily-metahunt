@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-24",
+ "number": 89,
+ "difficulty": "easy",
+ "final": "PLAYER",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Continue?",
+   "answer": "SPACESHIP",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "SPACESHIP",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Extra Life",
+   "answer": "CONSOLE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "CONSOLE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Kill Screen",
+   "answer": "DONKEYKONG",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "DONKEYKONG",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Save State",
+   "answer": "SPRITE",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "SPRITE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Boss Rush",
+   "answer": "MUSHROOM",
+   "mechanism": "Semaphore clocks",
+   "transform": null,
+   "encoded": "MUSHROOM",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Speedrun",
+   "answer": "LEVEL",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "LEVEL",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-25",
+ "difficulty": "medium",
+ "salt": "2026-12-25/medium",
+ "number": 90,
+ "round": "Series Z",
+ "intro": "The startup pivoted eleven times in one quarter, and the eleventh left a whiteboard nobody is allowed to erase. Beside it sits a filing drawer the engineers call the overflow, where every post-it that failed to fit cleanly on the board gets pinned with a thumbtack. The drawer is closed most days, but on Tuesdays it stays open, and you can see each note has been trimmed to exactly one letter too long, the spare character curling over the edge. The engineers tap their badges when they leave; the badge reader logs them, and the log always shows one more name than were actually in the room.",
+ "echo": "There are ten kinds of engineer: those who get the joke, and those who don't.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Runway",
+   "flavor": "Not a single letter on the page, and yet it says something.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "☁☂▽☆ ▲☀♫♪■☆ ♥☂☆ ⚑✈♦♫ ♠▽●●✚■ ♦♫ ♫◆♠☆♦☀⚑ ◆▽⚑ ◇☂ ☀☂⚑ ⚑■✚✚ ⚑✈■ ☂⚑✈■☆♫ ✈☂♪ ☁☂▽ ✿☂⚑ ♦⚑",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "c879305a4db99545a7cfcd7a142d2879683c8b8a64f87a04fc510735204e8675",
+   "partials": {
+    "2bdaf9966837d43fa9e4960359df4f00ffd43baa5fe3726b575242aaf1fcb398": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Force Push",
+   "flavor": "No duplicates anywhere.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      ".........",
+      ".AUN..PD.",
+      "...PE....",
+      "I.NE..S.A",
+      "..T....E.",
+      "..ED.P.T.",
+      "......IN.",
+      ".....AU.D",
+      "T..I....."
+     ],
+     "alphabet": "ADEINPSTU",
+     "marks": [
+      [
+       0,
+       5
+      ],
+      [
+       7,
+       3
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       8,
+       4
+      ],
+      [
+       2,
+       7
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       7,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "133497f69b8d58df6a92c319c80686f2022c0946dd7ec190ad6cbc633d51a054",
+   "partials": {
+    "e43a80d0e2e7aba95f1911bfb104fd390f73a3cc3f28e472b961a575d1d72f98": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Standup",
+   "flavor": "What the teletype said, before anyone could read it.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "6fda881a6d6d7df3d645adbad874cd18e13d6bb1e00cc7e7d9b9c67c469d4e94",
+   "partials": {
+    "9a19ed1b387161ffdee9e6fa1d9ebcc71ae1b17bc924d666e955f29435935c68": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Seven positions a row, each punched or not. What were seven bits once enough for?",
+    "Seven-bit ASCII: a hole is 1, the leftmost hole is the highest bit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Postmortem",
+   "flavor": "Each column remembers what it held, but not in what order.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "BEILOY",
+      "HLORTU",
+      "IOTU",
+      "RSTTW",
+      "DHH",
+      "AEEIOY",
+      "ANOS",
+      "NOQSU",
+      "OPTUW",
+      "EGHITU",
+      "EORTZ",
+      "RTTYZ",
+      "EFLS"
+     ],
+     "mask": [
+      "....#......#.",
+      "..#....#.....",
+      ".#..#.......#",
+      "...#..#...#..",
+      "..#...#......",
+      "#...#...#...#",
+      "..###########"
+     ]
+    }
+   ],
+   "hash": "fee78db4ca5cadabab227d02b0e5058c3acfa6528bdcb0114be92a07bb962716",
+   "partials": {
+    "1f77d7a6ccccee695e9b4d99232f53e6a00d6d500945dcdac5ac59596c5e9b41": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 5,
+   "title": "Hockey Stick",
+   "flavor": "The host was particular about the seating, and more particular still about what each chair was worth.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Kirsten",
+      "Zenobia",
+      "Ferdinand",
+      "Solomon",
+      "Chiara",
+      "Matilda",
+      "Magnus"
+     ],
+     "clues": [
+      "Zenobia sits immediately to the right of Magnus.",
+      "Zenobia sits somewhere between Ferdinand and Solomon.",
+      "Chiara sits somewhere between Kirsten and Solomon.",
+      "Chiara and Solomon sit side by side.",
+      "Matilda sits somewhere between Kirsten and Solomon.",
+      "Kirsten sits somewhere to the left of Ferdinand.",
+      "Exactly one person sits between Ferdinand and Kirsten."
+     ],
+     "logic": [
+      [
+       "right_of",
+       "ZENOBIA",
+       "MAGNUS"
+      ],
+      [
+       "between",
+       "FERDINAND",
+       "ZENOBIA",
+       "SOLOMON"
+      ],
+      [
+       "between",
+       "KIRSTEN",
+       "CHIARA",
+       "SOLOMON"
+      ],
+      [
+       "beside",
+       "CHIARA",
+       "SOLOMON"
+      ],
+      [
+       "between",
+       "KIRSTEN",
+       "MATILDA",
+       "SOLOMON"
+      ],
+      [
+       "left_of",
+       "KIRSTEN",
+       "FERDINAND"
+      ],
+      [
+       "gap",
+       "FERDINAND",
+       "KIRSTEN",
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "9bdf2faa1a9d305ef24598dfd7d4c42c280e2d187cc84bdea95fe0d0c7658616",
+   "partials": {
+    "fec2050d4ca56c1d956f4f718ec80eb8d1c399658e57ed04eac423896060fd43": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Hotfix",
+   "flavor": "The typist's hands were fine. Their aim was not.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TRGUSVYPT",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "9895f8fe763749d9f791ce1049ceeae85bb2825f9296e88f3f21e14fb923ddc2",
+   "partials": {
+    "cefbd3241878d9b56fb9172fe6601a879644efebebaef8afdd8495de57755550": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands.",
+    "QWERTY: every letter was typed one key to the side. Try shifting each one back, both directions."
+   ],
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: Series Z",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 6,
+  "hash": "6091a529f38b33c67e7bd1003f3d657b5d4b36add90741a65c5bf22bf4d80571",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

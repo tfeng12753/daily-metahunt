@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-25",
+ "difficulty": "easy",
+ "salt": "2026-12-25/easy",
+ "number": 90,
+ "round": "Series Z",
+ "intro": "After the eleventh pivot in one quarter, the engineers stopped explaining and started logging. The last change left cryptic commit messages in the repository and a whiteboard nobody is allowed to erase, and the office now treats both as archaeology. In the corner, a paper ledger has taken over from the stand-up: every line is exactly two numbers, written in the same stubby hand, and nobody writes anything beside them. The newer hires ask what the columns mean, and the seniors only tap the ledger and say the final step is arithmetic of reference, not code: one number picks out a puzzle, the other picks a place inside that puzzle's answer. A junior who tried to add the pairs was told to stop treating it like a sum and start treating it like an address.",
+ "echo": "At the heart of every machine, and every nut, there is a small hard core.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hockey Stick",
+   "flavor": "Six switches at a time, some pressed, some not.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "101000",
+      "100000",
+      "101110",
+      "110000",
+      "100000",
+      "101110"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "1232089d858f712bfa4248a1b9a1fd957fc123216e341bda6a878ef93e1d5c91",
+   "partials": {},
+   "hints": [
+    "Six-bit strings: the k-th character is 1 if Braille dot k is raised (dots 1-2-3 down the left, 4-5-6 down the right).",
+    "To check you're on track: the answer begins with K."
+   ],
+   "technique": "Braille as bit strings",
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Offsite",
+   "flavor": "Cross off everything you recognise. What nobody claims is what you came for.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the office (lengths 5, 6, 6, 6, 6, 6, 7, 7, 7), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "SYNRETNI",
+      "ECRLENPC",
+      "RNPLTIAY",
+      "IEOOORMT",
+      "ETTRVPDI",
+      "SAPYISAU",
+      "RLAAPUOQ",
+      "ITLPERRE"
+     ],
+     "plain": true,
+     "words": [
+      "EQUITY",
+      "INTERN",
+      "LAPTOP",
+      "LATENCY",
+      "PAYROLL",
+      "PIVOT",
+      "ROADMAP",
+      "SERIES",
+      "SPRINT"
+     ]
+    }
+   ],
+   "hash": "cc2a9f4da30f497fac5debb3be296d5fc4feeaa3310961d0af13a1e2c8828f35",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: EQUITY, INTERN, LAPTOP, LATENCY, PAYROLL, PIVOT, ROADMAP, SERIES, SPRINT.",
+    "To check you're on track: the answer begins with R."
+   ],
+   "technique": "Word search leftovers",
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Tech Debt",
+   "flavor": "The pipes have been knocking all night, and not at random.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "taps",
+     "groups": [
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       1,
+       4
+      ]
+     ]
+    }
+   ],
+   "hash": "fd3ff09dab4b77d25b4f8d5df1629740155df104724fe96f054f4e0bdd7fb5e0",
+   "partials": {},
+   "hints": [
+    "Tap code, as knocks: a burst for the row, a burst for the column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Tap code (audio)",
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Blameless",
+   "flavor": "Paint by numbers. The picture is worth exactly one word.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       5,
+       5,
+       4,
+       5,
+       4,
+       4
+      ],
+      [
+       2,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       4,
+       1,
+       4,
+       1,
+       1,
+       3
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       5,
+       1,
+       1,
+       1,
+       5,
+       4,
+       4
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       0,
+       30,
+       0
+      ],
+      [
+       4,
+       40,
+       0
+      ],
+      [
+       1,
+       40,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "2dec57607c86f3ea8fc8407009cfc8705689a6f86b02776b78664bf91113f396",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Nonogram",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: Series Z",
+  "flavor": "Tonight's seating chart. Every seat is one letter wide.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Row 1, seat 1",
+     "Row 4, seat 2",
+     "Row 2, seat 9",
+     "Row 1, seat 6",
+     "Row 2, seat 8",
+     "Row 3, seat 2"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "c65f5f2c5929e3c99927ef070a39cce9f56da544c3d07f138a96e89694bc295c",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with K."
+  ]
+ },
+ "described": true
+}
