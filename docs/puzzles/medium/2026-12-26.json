@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-26",
+ "difficulty": "medium",
+ "salt": "2026-12-26/medium",
+ "number": 91,
+ "round": "The Last Expedition",
+ "intro": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand, and each deliberately obscure, the paper stiff as frozen sailcloth in the tin's chill. At the far end of the mess tent, under a tarp that flaps like a heartbeat, sits the long table where the eight of us used to gather to read the day's finds aloud before the lamp oil grew thick. The warrant officer kept a pencil stub in his mouth the whole time, and when a message was read, he would nod, and the person who had found it would initial the corner of the tin lid, one careful letter beside the last, until the scalloped edge was crowded with names. Nobody spoke of the blanks left where more initials might have been; we all knew whose handwriting never appeared among them.",
+ "echo": "For three days nobody could see the next tent.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Polar Plateau",
+   "flavor": "The typist's hands were fine. Their aim was not.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "LSUSNL",
+     "big": true,
+     "shift": 1
+    }
+   ],
+   "hash": "061f118c08749b9320dbaae79f5210725715220e3b1cc2fa425276190ff1298e",
+   "partials": {
+    "ec8ef1dce4dff39c56b41137fd552e4ee0b47362e3815ee227b2710fc1f288d9": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands.",
+    "QWERTY: every letter was typed one key to the side. Try shifting each one back, both directions."
+   ],
+   "length": 5
+  },
+  {
+   "id": 2,
+   "title": "Pack Ice",
+   "flavor": "The operator never once took a breath.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "...-.---.--.......---.",
+       "len": 8,
+       "index": 6
+      },
+      {
+       "code": "-.-..-.-...-...---..-",
+       "len": 7,
+       "index": 2
+      },
+      {
+       "code": ".--..-.-...-..",
+       "len": 6,
+       "index": 4
+      },
+      {
+       "code": ".-.-..-....--.-.---......",
+       "len": 9,
+       "index": 2
+      },
+      {
+       "code": ".--...-..-...-...-.",
+       "len": 6,
+       "index": 1
+      },
+      {
+       "code": "-.-.-----.--..-......",
+       "len": 7,
+       "index": 2
+      },
+      {
+       "code": "...---.-.....-..-.-..",
+       "len": 8,
+       "index": 2
+      },
+      {
+       "code": ".-..--..----....",
+       "len": 7,
+       "index": 6
+      }
+     ],
+     "bank": [
+      "ALBATROSS",
+      "CARIBOU",
+      "COMPASS",
+      "FJORD",
+      "FLOE",
+      "IGLOO",
+      "PETREL",
+      "PUFFIN",
+      "RATIONS",
+      "SKUA",
+      "SNOWSHOE",
+      "SOLSTICE"
+     ]
+    }
+   ],
+   "hash": "9bc0dcba499b4245c04b7f7ece34e0db6069c7c65c9383fb457815d2dd8b7f77",
+   "partials": {
+    "7fb42bc0a9ad3506e052b0271989d18b7e4836b4d7a1bc9d989007d0dfa09a27": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?",
+    "Each line is a theme word in Morse with the letter gaps removed; find it, then take the letter at the position shown."
+   ],
+   "length": 7
+  },
+  {
+   "id": 3,
+   "title": "Dead Reckoning",
+   "flavor": "One table, one arrangement that offends nobody, and a toll that rises seat by seat.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Henrietta",
+      "Winifred",
+      "Francis",
+      "Ludwig",
+      "Gertrude",
+      "Maximilian",
+      "Solomon"
+     ],
+     "clues": [
+      "Maximilian sits immediately to the right of Winifred.",
+      "Solomon sits somewhere between Gertrude and Winifred.",
+      "Solomon is not in seat 4.",
+      "Gertrude sits somewhere between Francis and Henrietta.",
+      "Ludwig sits somewhere to the left of Gertrude.",
+      "Exactly one person sits between Gertrude and Henrietta.",
+      "Exactly one person sits between Ludwig and Solomon.",
+      "Solomon sits somewhere between Ludwig and Maximilian."
+     ],
+     "logic": [
+      [
+       "right_of",
+       "MAXIMILIAN",
+       "WINIFRED"
+      ],
+      [
+       "between",
+       "GERTRUDE",
+       "SOLOMON",
+       "WINIFRED"
+      ],
+      [
+       "not_at",
+       "SOLOMON",
+       4
+      ],
+      [
+       "between",
+       "FRANCIS",
+       "GERTRUDE",
+       "HENRIETTA"
+      ],
+      [
+       "left_of",
+       "LUDWIG",
+       "GERTRUDE"
+      ],
+      [
+       "gap",
+       "GERTRUDE",
+       "HENRIETTA",
+       1
+      ],
+      [
+       "gap",
+       "LUDWIG",
+       "SOLOMON",
+       1
+      ],
+      [
+       "between",
+       "LUDWIG",
+       "SOLOMON",
+       "MAXIMILIAN"
+      ]
+     ]
+    }
+   ],
+   "hash": "2438453c1c3fc046183abd621634002c929bc59245e28dc685bf839c9312614e",
+   "partials": {
+    "11616bca974deea033ed7b4b299f8927fee5e9b46676ffd75b4f044a64b56d22": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Winter Quarters",
+   "flavor": "The quiz only ever asks how many.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Sides of a triangle",
+      "Arms on an octopus",
+      "Holes on a full golf course",
+      "Whole miles in a marathon",
+      "Players on a rugby union side",
+      "Days in a fortnight",
+      "Red balls racked at the start of a snooker frame",
+      "Cards in one suit of a standard deck",
+      "Sides of a pentagon",
+      "Faces on an icosahedron",
+      "Sides of a pentagon",
+      "Holes on a full golf course"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "94ec835e2e8ed38d4c8e566a9c6d073432c488f761cf5596929b1ebf2e4aa419",
+   "partials": {
+    "edd0d1076907d570560f720f768b5891e4b4834176fdef045ea2594bfabc284e": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?",
+    "They're all between 1 and 26: A = 1, B = 2…"
+   ],
+   "length": 11
+  },
+  {
+   "id": 5,
+   "title": "Whiteout",
+   "flavor": "Every letter here is wearing someone else's coat.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "SAKAUW LECLYQLU ISWASL QA XLQ QMTR GIV RA QML CVTPL TR FDRQ ASL BAVU RJLPUXL",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "e0e1b845026fedc8e6c660f352ab6e749ed6aa699e16871c6a7f241163815462",
+   "partials": {
+    "5f9b9c163cf850d92b7b9bbf0411b6d6e5cc51e9e8e42e6ecfa4184c60235f04": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Midnight Sun",
+   "flavor": "The labels at base camp have faded.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "_ETREL",
+      "CR_VASSE",
+      "NARWH_L",
+      "CO_PASS",
+      "THER_OMETER",
+      "_CEBREAKER",
+      "_ARIBOU",
+      "PARK_",
+      "PE_GUIN"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "a5484946c080e126f1ba861c6d613f42ff6bd30e37150842183e90e1e15f0e8c",
+   "partials": {
+    "cfa351315f9ce5103d809a9b018999272fb1b04fad2b80ed5ca2dd259dffcb9f": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 8
+  },
+  {
+   "id": 7,
+   "title": "Farthest South",
+   "flavor": "Two forward, one across.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "YGDZXEEY",
+      "AGAZDCJG",
+      "AOZOXLGV",
+      "JKAROVIK",
+      "BEVOWSYW",
+      "SNYBFTPV",
+      "MZGQHDIO",
+      "LKXKMDQT"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from h3: Nf4 Nd5 Nf6 Ng8 Ne7 Nc8 Nd6 Nb7."
+    }
+   ],
+   "hash": "c947519c4b37d4ed02dfd09fadc580de2d090f94f157e627616c46a6203e425a",
+   "partials": {
+    "2e331291586b9a5a3220987df3b9e988213ea68d98d4c04b8f7c190b3f4f8f9d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 7
+  },
+  {
+   "id": 8,
+   "title": "Ship's Biscuit",
+   "flavor": "Each column remembers what it held, but not in what order.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "CHKOTT",
+      "ADEHN",
+      "AFGIPT",
+      "IOST",
+      "RRST",
+      "EIINP",
+      "AACMT",
+      "EGRS",
+      "EEV",
+      "AEST",
+      "EHNR",
+      "ACDIY",
+      "RSS",
+      "ELT"
+     ],
+     "mask": [
+      "....#....#...#",
+      "....#...#.....",
+      ".#...#.#....#.",
+      "...#....#...#.",
+      "...#......#..#",
+      "......########"
+     ]
+    }
+   ],
+   "hash": "f463bfa826da5b9e5dcb9d3a6107bc78e7a40a63960a43eeaa07cc0967656cdf",
+   "partials": {
+    "0124a9d4b090bf63c4b8d8aa94c940f99e23c565dc1495fbe93735331b1c97fd": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Last Expedition",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 8,
+  "hash": "8b76a72fd7c3db8bb3a9fc5851fd1a4d949265ac927fb24a5f13760c5ec46298",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

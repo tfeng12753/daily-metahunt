@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-25",
+ "number": 90,
+ "difficulty": "medium",
+ "final": "BINARY",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Runway",
+   "answer": "SPRINT",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "SBPRINT",
+   "mutated": "SBPRINT"
+  },
+  {
+   "id": 2,
+   "title": "Force Push",
+   "answer": "STANDUP",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "STANDUIP",
+   "mutated": "STANDUIP"
+  },
+  {
+   "id": 3,
+   "title": "Standup",
+   "answer": "PIPELINE",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "PIPELNINE",
+   "mutated": "PIPELNINE"
+  },
+  {
+   "id": 4,
+   "title": "Postmortem",
+   "answer": "EQUITY",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "EAQUITY",
+   "mutated": "EAQUITY"
+  },
+  {
+   "id": 5,
+   "title": "Hockey Stick",
+   "answer": "KANBAN",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "KARNBAN",
+   "mutated": "KARNBAN"
+  },
+  {
+   "id": 6,
+   "title": "Hotfix",
+   "answer": "REFACTOR",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "REFYACTOR",
+   "mutated": "REFYACTOR"
+  }
+ ]
+}

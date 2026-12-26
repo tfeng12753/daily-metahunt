@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-26",
+ "difficulty": "hard",
+ "salt": "2026-12-26",
+ "number": 91,
+ "round": "The Last Expedition",
+ "intro": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand, and each deliberately obscure.",
+ "echo": "Dig down a foot and the ground has been frozen since the mammoths.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Polar Plateau",
+   "flavor": "Count everything. Then count again, differently.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Red balls racked at the start of a snooker frame",
+      "Holes on a full golf course",
+      "Sides of a triangle",
+      "Wheels on a unicycle"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "65093ceecf6988f33e3aba02fc5462c3a4ed1d0336ce671b93050a8e280b77d9",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Long Night",
+   "flavor": "It never travels in a straight line, and neither does the truth.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "NDBHWAMH",
+      "ZPMGXBFF",
+      "TMLGNAXU",
+      "PEWRMQTR",
+      "MLKISEZY",
+      "FIJDAPKT",
+      "SHVLMXTM",
+      "BRVNUMLC"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from g1: Nh3 Nf4 Ne6 Ng5."
+    }
+   ],
+   "hash": "dd7b34a4565bd87eba29145bcffc530ca5530b8d9c851e10b1a56aacec3b1b44",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Whiteout",
+   "flavor": "Only the first two stripes on each were ever meant to be read.",
+   "blocks": [
+    {
+     "type": "resistors",
+     "items": [
+      [
+       "red",
+       "orange",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "brown",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "red",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "grey",
+       "black",
+       "gold"
+      ],
+      [
+       "red",
+       "brown",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "white",
+       "black",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "hash": "38251a9a422f3e7cfa0b76be75e3d18f0d1e9109d07866c501d3736eab99c6ee",
+   "partials": {},
+   "hints": [
+    "Engineers read stripes like these as numbers. What number does each part give, and what is a number up to 26?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Pack Ice",
+   "flavor": "Some visitors stayed briefly; others lingered. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "glyphs",
+     "groups": [
+      "🐧🐧❄",
+      "❄❄❄",
+      "🐧❄🐧🐧",
+      "🐧🐧🐧❄"
+     ],
+     "legend": [
+      "🐧",
+      "❄"
+     ]
+    }
+   ],
+   "hash": "8897138b526baee740eb8550cca46dea1d00acfaf02bf350e33b4e75c12e4c89",
+   "partials": {
+    "67b9c60d70fe53aad72c7a75ddeb770f021954a8fc863ab054b0b7a4771411c0": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Only two kinds of mark, in groups of one to four. Which old alphabet is built from exactly that? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Winter Quarters",
+   "flavor": "Bunting on the halyard, and not for a celebration.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "N",
+      "A",
+      "R",
+      "W",
+      "H",
+      "A",
+      "L"
+     ]
+    }
+   ],
+   "hash": "c50a749249f5f9479539aea2e0d2d4ab37f1ea94c9ae684a8552c11ccf3673d8",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Last Expedition",
+  "flavor": "The last lock takes every signature at once.",
+  "blocks": [
+   {
+    "type": "mono",
+    "text": "DXNRNTKKXG",
+    "big": true
+   }
+  ],
+  "length": 10,
+  "hash": "9419cac7be2eb02dc5fb50f6b1de0e5382c5fb34489cc213f0ed7b09c461344b",
+  "hints": [
+   "Blaise de Vigenère needed a key to open this. Has every answer signed its work?"
+  ]
+ }
+}

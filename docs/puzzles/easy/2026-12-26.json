@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-26",
+ "difficulty": "easy",
+ "salt": "2026-12-26/easy",
+ "number": 91,
+ "round": "The Last Expedition",
+ "intro": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand, and each deliberately obscure. At base camp, the archivist, Larkin, has spent the dark months sorting them: he arranges every note by the heading it carries, spines of paper turned just so, and reads them in that settled order, one after another, murmuring the first syllable of each aloud. He says an expedition is only ever remembered through its documents, and documents only speak plainly when they are in their proper sequence. The rest of the camp leaves him to it, though some swear that on still nights he can be heard counting off letters like a tide.",
+ "echo": "The navigator trusted only one star: the one that never moved.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Frost Smoke",
+   "flavor": "Look up each atomic number, keep the symbol, and run the symbols together.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      15,
+      92,
+      9,
+      9,
+      53,
+      7
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "781eb58064720df5d4f91ce3937cffa6a7655818133f1ce49721fea9ab8c88fb",
+   "partials": {},
+   "hints": [
+    "Each number is an atomic number. Write down each element's chemical symbol and read the symbols together as one word.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Element spelling",
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "Sastrugi",
+   "flavor": "Pulled from a burnt-out board. Only the first two stripes on each part were ever meant to be read.",
+   "blocks": [
+    {
+     "type": "resistors",
+     "items": [
+      [
+       "black",
+       "white",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "orange",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "red",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "grey",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "brown",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "brown",
+       "black",
+       "gold"
+      ],
+      [
+       "black",
+       "green",
+       "black",
+       "gold"
+      ],
+      [
+       "brown",
+       "grey",
+       "black",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "hash": "256d92ddbe6c5718e56952723b13ec56fbf7a77810bd0c937c4e9468a0079620",
+   "partials": {},
+   "hints": [
+    "Read the first two bands of each resistor as digits (black 0 … white 9) and use the number as a letter position.",
+    "To check you're on track: the answer begins with I."
+   ],
+   "technique": "Resistor colour bands",
+   "length": 10
+  },
+  {
+   "id": 3,
+   "title": "Winter Quarters",
+   "flavor": "A pub quiz where every answer is a count. Keep a tally, then keep counting.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Primary colours of light",
+      "Holes on a full golf course",
+      "Rings on the Olympic flag",
+      "Players on a football pitch at kick-off",
+      "Wheels on a unicycle",
+      "Lines in a villanelle",
+      "Lines in a villanelle",
+      "Sides of a pentagon"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "2f5bb0bd4861cd48e81c66b89141d7b4074c6f35bc4268a3abe55a3013c595e4",
+   "partials": {},
+   "hints": [
+    "Each line is a number from 1 to 26. Turn each number into a letter (A = 1, B = 2, …).",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Number trivia",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Midnight Sun",
+   "flavor": "One alphabet was traded for another, one for one, and nobody bothered to hide where the words begin and end.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "JQJMB ZIIG XCLY JLGN DOYX K NOLZHJ DIMG KLG YXJ DIMG BIC DKLY SMIU YXON EKZJ ON OZHII",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "8f668c0153b4c0b475612a41ce1ff0f86acb9065db623a444e5da14ab28ffd85",
+   "partials": {},
+   "hints": [
+    "Simple monoalphabetic substitution with word breaks kept. Solve the sentence; it tells you the answer.",
+    "To check you're on track: the answer begins with I."
+   ],
+   "technique": "Cryptogram (cluephrase)",
+   "length": 5
+  },
+  {
+   "id": 5,
+   "title": "Nunatak",
+   "flavor": "Confetti, sorted alphabetically by a very tidy intern. Put it back together.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "AKA",
+      "AYN",
+      "EDO",
+      "ETL",
+      "EXT",
+      "HEN",
+      "HEW",
+      "KAY",
+      "LDO",
+      "NDM",
+      "NEY",
+      "ONE",
+      "ORD",
+      "OUM",
+      "OVE",
+      "OWW",
+      "QUI",
+      "RIT",
+      "TOT",
+      "WEL",
+      "WNT",
+      "YON"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 3 3 5 4 3 4 5 3 4 7 2 2 3 4 3)"
+    }
+   ],
+   "hash": "859381cb5bc5c68755c3fb6dbd458847642a814a58d4db6f4bdf5d360d280fa9",
+   "partials": {},
+   "hints": [
+    "The sentence was cut into three-letter fragments (spaces removed) and alphabetised. Reassemble it using the word lengths; it tells you the answer.",
+    "To check you're on track: the answer begins with K."
+   ],
+   "technique": "Shredded sentence",
+   "length": 5
+  },
+  {
+   "id": 6,
+   "title": "The Long Night",
+   "flavor": "Moths got into the inventory: one letter eaten out of every entry.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "_ETREL",
+      "SOLSTIC_",
+      "_ARWHAL",
+      "SLED_E",
+      "M_KLUK",
+      "CA_RN",
+      "HARPOO_"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "9932bef756736e12d3a43c3b84ea9b397aa0161649bf87d431fc1696461b1d30",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Missing letters",
+   "length": 7
+  },
+  {
+   "id": 7,
+   "title": "Katabatic",
+   "flavor": "Every row at base camp holds one of everything. So does every column, and every box. Then read the numbered squares.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      ".CASPO",
+      "S..AM.",
+      "....AS",
+      ".O..CM",
+      "..M.S.",
+      "..CMO."
+     ],
+     "alphabet": "ACMOPS",
+     "marks": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       5,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "acb1b0222951185fa998a92e3b004957cdf7d8f4f28c58e9411ed020903aae4e",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Letter sudoku",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Last Expedition",
+  "flavor": "File everything the way an archivist would, by its heading. Then walk down the drawer.",
+  "blocks": [],
+  "length": 7,
+  "hash": "1c2f1df1dbefd5bad6deb35d0a7c66fe66bebcf516b5e00dd978795a8bd21177",
+  "hints": [
+   "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+   "To check you're on track: the final answer begins with P."
+  ]
+ },
+ "described": true
+}

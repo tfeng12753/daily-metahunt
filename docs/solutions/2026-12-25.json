@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-25",
+ "number": 90,
+ "difficulty": "hard",
+ "final": "DEADLOCK",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Monday Deploy",
+   "answer": "LAMBDA",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "LAMBDA",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "All Hands",
+   "answer": "KANBAN",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "KANBAN",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Blameless",
+   "answer": "REFACTOR",
+   "mechanism": "Hex colour ASCII",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "IVUZXGLI",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Runway",
+   "answer": "DEBUGGER",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "DEBUGGER",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Burn Rate",
+   "answer": "ONBOARDING",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "ONBOARDING",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Postmortem",
+   "answer": "LAPTOP",
+   "mechanism": "Resistor colour code (written)",
+   "transform": null,
+   "encoded": "LAPTOP",
+   "mutated": null
+  }
+ ]
+}

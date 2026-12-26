@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-25",
+ "number": 90,
+ "difficulty": "easy",
+ "final": "KERNEL",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hockey Stick",
+   "answer": "KANBAN",
+   "mechanism": "Braille as bit strings",
+   "transform": null,
+   "encoded": "KANBAN",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Offsite",
+   "answer": "RECRUITER",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "RECRUITER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Tech Debt",
+   "answer": "CLOUD",
+   "mechanism": "Tap code (audio)",
+   "transform": null,
+   "encoded": "CLOUD",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Blameless",
+   "answer": "METRICS",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "METRICS",
+   "mutated": null
+  }
+ ]
+}
