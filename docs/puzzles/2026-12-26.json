@@ -4,7 +4,7 @@
  "salt": "2026-12-26",
  "number": 91,
  "round": "The Last Expedition",
- "intro": "The ship was crushed by pack ice in the first winter. What survives of the expedition is a biscuit tin full of messages, each written in a different hand, and each deliberately obscure.",
+ "intro": "The ship was crushed by pack ice in the first winter, and what survives of the expedition is a biscuit tin full of messages, each written in a different hand and each deliberately obscure. The tin is welded shut by rust except for a lid that the carpenter pries open once a week, and the messages inside are folded small and hard as stones. Every one of them is sealed with a different wax, some green and some black, and every seal carries a single device pressed into it, a star or an anchor or a bird, so that the tin reads like a collection of coats of arms. The wireless operator, whose fingers are scarred from the antenna wires, has taken to tracing these devices with his thumbnail, one after another, until the flesh of his fingertip is raw. He says nothing while he does it, and the others have learned to let him alone.",
  "echo": "Dig down a foot and the ground has been frozen since the mammoths.",
  "puzzles": [
   {
@@ -179,5 +179,6 @@
   "hints": [
    "Blaise de Vigenère needed a key to open this. Has every answer signed its work?"
   ]
- }
+ },
+ "described": true
 }
