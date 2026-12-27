@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-27",
+ "difficulty": "medium",
+ "salt": "2026-12-27/medium",
+ "number": 92,
+ "round": "221B, Upstairs",
+ "intro": "The detective is gone, and the room above the shop holds only what he left: a violin with one string retuned, and six notes in his hand, each addressed to whoever reads carefully enough. The Irregulars have laid them out on the settle where he used to keep his type case, the wooden box with compartments of every breadth, each one cut to hold a single letterform and nothing else. The notes are of uneven length, and each has drifted to a compartment that seems to have been cut for just it, as though the case had been waiting all these years to be filled. The violin string hums when the window is open, and Mrs Hudson keeps saying she heard him humming at the door last night, but no one is listening to her any more.",
+ "echo": "When you have eliminated the impossible, whatever remains is the answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Speckled Band",
+   "flavor": "A sentence that came loose from its lines.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "AFHILNW",
+      "ACDEEFO",
+      "DERUV",
+      "EGNTY",
+      "DEHOTW",
+      "AHHIRU",
+      "EILST",
+      "CCHNR",
+      "AEEHS",
+      "AENY",
+      "ADINO",
+      "NRSTUY",
+      "EES"
+     ],
+     "mask": [
+      "..#...#...#..",
+      "..#....#.....",
+      "...#....#...#",
+      "....#.......#",
+      ".....#...#...",
+      "...#.....#..#",
+      "......#######"
+     ]
+    }
+   ],
+   "hash": "988745850abb3658b436ae5cc55ff45d82ccdb44efdf5a0cbd7ed78dd879a64c",
+   "partials": {},
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "The Empty House",
+   "flavor": "Dressed overall, and saying far more than hello. Alpha and Omega traded places before this was written down.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "H",
+      "X",
+      "L",
+      "G",
+      "O",
+      "Z",
+      "M",
+      "W",
+      "B",
+      "Z",
+      "I",
+      "W"
+     ]
+    }
+   ],
+   "hash": "cd90ce9d534850c16b470a34f6b877d3779b0a1e89b50ffeabf70a143fef67a8",
+   "partials": {
+    "2ff344b354cc33796d20aa174c545e0d466da4112a84a0c7be86324066fa0678": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them? And if what you get still isn't a word, reread the flavour text.",
+    "International maritime signal flags: one letter each, left to right. Then one more layer: Turn the alphabet end to end: A for Z, B for Y."
+   ],
+   "length": 12
+  },
+  {
+   "id": 3,
+   "title": "A Study In Scarlet",
+   "flavor": "The labels at Baker Street have faded.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "HANSO_",
+      "M_NOR",
+      "TELE_RAM",
+      "FOOTPRI_T",
+      "VIOL_N",
+      "SNUF_BOX",
+      "D_ARY",
+      "INSP_CTOR",
+      "PO_TRAIT"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "d138a5bc1546a46a87e82115db90ca828107c323506b8f86adcc94400ef57ca9",
+   "partials": {},
+   "hints": [
+    "Every gap takes exactly one letter. Is there a pattern in what you filled in?",
+    "Read the letters you supplied, in order."
+   ],
+   "length": 9
+  },
+  {
+   "id": 4,
+   "title": "The Dog In The Night",
+   "flavor": "Not a single letter on the page, and yet it says something.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "☀✈◆✈✿★ ✚☁▼✚♪☂✚✿ △☀★✈☀✚ ☂✈ ■✚☂ ☂☾●□ ♦△○ □✈ ☂☾✚ ▼○●◇✚ ●□ ▲♠□☂ ✈☀✚ ♥✈○✿ ■△○✿✚☀✚○",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "fb6d0c63bf6741531019677a673cb1bc6a2c0feeda20619acb3edabbe0af4347",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "The Final Problem",
+   "flavor": "Turn the wheel until it talks.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "QYFF XIHY SIO GUS HIQ QLCNY XIQH NBY QILX IJCOG UHX GIPY KOCYNFS IH NI NBY HYRN IHY",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "0aba4fe51710e37ab6d098642bcac2d7a85b7656f5c8fc03366b64120bcd1f17",
+   "partials": {},
+   "hints": [
+    "Try moving every letter the same distance. How far turns the short words into English?",
+    "A Caesar shift: find the one shift that fixes a short word, then apply it everywhere."
+   ],
+   "length": 5
+  },
+  {
+   "id": 6,
+   "title": "Silver Blaze",
+   "flavor": "Every answer is small, and none is bigger than it needs to be.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Faces on a cube",
+      "Players fielding for a baseball team",
+      "Days in a fortnight",
+      "Continents on a standard world map",
+      "Sides of a pentagon",
+      "Holes on a full golf course",
+      "Ounces in a pound",
+      "Holes on a full golf course",
+      "Players fielding for a baseball team",
+      "Days in a fortnight",
+      "Things in a score"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "096bc8a4759e7ab278774ad9938bf2d178dc4ff42357731c69b47d7c5c795709",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?",
+    "They're all between 1 and 26: A = 1, B = 2…"
+   ],
+   "length": 11
+  }
+ ],
+ "meta": {
+  "title": "Meta: 221B, Upstairs",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 2
+     },
+     {
+      "len": 11,
+      "shade": 4
+     },
+     {
+      "len": 8,
+      "shade": 3
+     },
+     {
+      "len": 5,
+      "shade": 3
+     },
+     {
+      "len": 12,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 7
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "4f8465b53a09122ec96032bd9ac39b994cf799767ca577e75e0dce0a0cbde251",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}

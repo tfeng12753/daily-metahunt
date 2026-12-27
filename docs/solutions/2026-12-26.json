@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-26",
+ "number": 91,
+ "difficulty": "hard",
+ "final": "PERMAFROST",
+ "metaType": "initials",
+ "explain": "The ciphertext is Vigenère-encrypted with the first letters of the feeder answers (in puzzle order) as the key.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Polar Plateau",
+   "answer": "ORCA",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "ORCA",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "The Long Night",
+   "answer": "TENT",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "TENT",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Whiteout",
+   "answer": "WALRUS",
+   "mechanism": "Resistor colour bands",
+   "transform": null,
+   "encoded": "WALRUS",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Pack Ice",
+   "answer": "FLOE",
+   "mechanism": "Morse code",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "UOLV",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Winter Quarters",
+   "answer": "NARWHAL",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "NARWHAL",
+   "mutated": null
+  }
+ ]
+}

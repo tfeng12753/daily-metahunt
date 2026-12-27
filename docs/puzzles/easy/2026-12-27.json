@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-27",
+ "difficulty": "easy",
+ "salt": "2026-12-27/easy",
+ "number": 92,
+ "round": "221B, Upstairs",
+ "intro": "The detective has vanished from Baker Street, leaving only a violin with one string retuned and a stack of notes addressed to whoever is clever enough to read them. The Irregulars have gathered in the upstairs rooms, and the first thing they find is a ledger open on the desk. Every entry in it is two numbers, written in the neat hand of the man who kept the house accounts. The Irregulars know that ledger well: the first number names one of the notes, the second tells you where inside that note's answer to look. They run their fingers down the columns, waiting for the last line to make sense.",
+ "echo": "The word once meant the track an animal leaves; now it means whoever follows it.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Dancing Men",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "♪△✿⚑ ☆◆☀♦□⚑ ▽△⚑ ♣●▲☀ ☾✿◇◇♥□ ▲☀ ☂☆⚑⚑▲☆♠□ ✈✿♣ ▼△ ◆△♣ ♣□♥♥ ♣●□ △♣●□⚑☀ ●△♦ ♪△✿ ♠△♣ ▲♣",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "6968b72c2c39c3f3ec814a1a811a995d108a6abf7c849eda0cf69e0cc63b96eb",
+   "partials": {},
+   "hints": [
+    "Each symbol stands for one letter (a simple substitution); word breaks are kept. Solve the sentence; it tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Symbol cryptogram",
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Three Pipe Problem",
+   "flavor": "Two forward, one across. Remember where you land.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "OVJDGQJY",
+      "NSUXDXIP",
+      "HIGIVDFA",
+      "WLBOLSFZ",
+      "QECTXUNO",
+      "ERVOOBYU",
+      "UZIAHIAO",
+      "AWPSCUQF"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a2: Nc1 Nd3 Nf2 Nd1 Ne3 Ng4."
+    }
+   ],
+   "hash": "a6ba0b354ebd394a043190bc40f32a994ef1fffb1915aa8327b7761f77ae8844",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Knight's path",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "A Study In Scarlet",
+   "flavor": "The typesetter dropped the tray. Every letter landed in the right column, at least.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "HKOOTT",
+      "AEHNP",
+      "FGIIPT",
+      "OSTU",
+      "MRST",
+      "EIIP",
+      "AACMT",
+      "EGRS",
+      "EEV",
+      "AEST",
+      "EHNR",
+      "ACDIY",
+      "RSS",
+      "ELT"
+     ],
+     "mask": [
+      "....#....#...#",
+      "....#...#.....",
+      ".#...#.#....#.",
+      "...#....#...#.",
+      "...#......#..#",
+      ".....#########"
+     ]
+    }
+   ],
+   "hash": "c7ffc1dc027d8b5ebc62c57ff70db3f86fadbbad456e72913aebc1ab96df87f1",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with O."
+   ],
+   "technique": "Drop quote",
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "The Dog In The Night",
+   "flavor": "An inventory of Baker Street, tangled up. Whatever is left over when every item is accounted for is yours.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 7 words to do with Baker Street (lengths 5, 5, 5, 6, 6, 6, 7), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "YCHYNEM",
+      "RRLROVI",
+      "AOEASII",
+      "RNDIDOR",
+      "BAGDULE",
+      "IMESHIN",
+      "LTRRYNE"
+     ],
+     "plain": true,
+     "words": [
+      "DIARY",
+      "HUDSON",
+      "IRENE",
+      "LEDGER",
+      "LIBRARY",
+      "MANOR",
+      "VIOLIN"
+     ]
+    }
+   ],
+   "hash": "38ffea2a2ef857576290993eaea718758b5dd788cd2a6d0d7b1a3e015aa5e8bf",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: DIARY, HUDSON, IRENE, LEDGER, LIBRARY, MANOR, VIOLIN.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Word search leftovers",
+   "length": 9
+  },
+  {
+   "id": 5,
+   "title": "The Reichenbach Fall",
+   "flavor": "Every row at Baker Street holds one of everything. So does every column, and every box. Then read the numbered squares.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "D.T..N.L.",
+      "...T.LE..",
+      "AL.ES..TN",
+      ".SLR..DNU",
+      "NRADU.L.E",
+      ".D.....AR",
+      "RAD.TE...",
+      ".....U...",
+      "L..AN.SE."
+     ],
+     "alphabet": "ADELNRSTU",
+     "marks": [
+      [
+       7,
+       3
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       8,
+       5
+      ],
+      [
+       7,
+       6
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       7,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "ee178cfc077a9462de7b7335bfcac6919ab3e0ad02ba4c26beef4e822cbd40f2",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with L."
+   ],
+   "technique": "Letter sudoku",
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: 221B, Upstairs",
+  "flavor": "Someone underlined a few verses. This page has its own chapters.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 2 v. 4",
+     "Ch. 5 v. 1",
+     "Ch. 1 v. 8",
+     "Ch. 3 v. 4",
+     "Ch. 5 v. 4",
+     "Ch. 4 v. 2"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "ebca233b3983bdaf7d280ac47eb3bba6ffe0d4d06f68fcf96084a9c9e1fe882e",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with S."
+  ]
+ },
+ "described": true
+}

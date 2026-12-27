@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-26",
+ "number": 91,
+ "difficulty": "medium",
+ "final": "BLIZZARD",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Polar Plateau",
+   "answer": "KAYAK",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "KAYABK",
+   "mutated": "KAYABK"
+  },
+  {
+   "id": 2,
+   "title": "Pack Ice",
+   "answer": "HARPOON",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "HARLPOON",
+   "mutated": "HARLPOON"
+  },
+  {
+   "id": 3,
+   "title": "Dead Reckoning",
+   "answer": "WALRUS",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "WALRIUS",
+   "mutated": "WALRIUS"
+  },
+  {
+   "id": 4,
+   "title": "Winter Quarters",
+   "answer": "CHRONOMETER",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "CHRZONOMETER",
+   "mutated": "CHRZONOMETER"
+  },
+  {
+   "id": 5,
+   "title": "Whiteout",
+   "answer": "SLEDGE",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "SLEZDGE",
+   "mutated": "SLEZDGE"
+  },
+  {
+   "id": 6,
+   "title": "Midnight Sun",
+   "answer": "PEMMICAN",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "PEAMMICAN",
+   "mutated": "PEAMMICAN"
+  },
+  {
+   "id": 7,
+   "title": "Farthest South",
+   "answer": "SLEDDOG",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "SRLEDDOG",
+   "mutated": "SRLEDDOG"
+  },
+  {
+   "id": 8,
+   "title": "Ship's Biscuit",
+   "answer": "CAIRN",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "CDAIRN",
+   "mutated": "CDAIRN"
+  }
+ ]
+}
