@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-28",
+ "difficulty": "medium",
+ "salt": "2026-12-28/medium",
+ "number": 93,
+ "round": "The Great Work",
+ "intro": "The alchemist's notebook was written so that only a fellow adept could read it, the ink biting into calfskin with a smell of vitriol and gum arabic. Every page is a different recipe, and every recipe is a lie with one true ingredient, which the adepts call the open hand. The laboratory keeps its own order: the five benches are numbered on the oak rungs, and against each number the copyist has chalked a short row of strokes, as if the tally were a seat set for someone whose name has not yet come round. New recruits are told to mind the benches when the day-book calls them, and to leave the chalk marks alone until the House has spoken. The Keeper of the Register never adds a third mark, and never says what the tally is for.",
+ "echo": "The goddess of the universal remedy was a daughter of Asclepius.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Red King",
+   "flavor": "Some buttons are more worn than others.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "6",
+      "666",
+      "666",
+      "66"
+     ],
+     "inline": true,
+     "variant": "keys"
+    }
+   ],
+   "hash": "9505cb33ef773ace9e4a1c2bb80bb6206a88cf0aca38f3b3762c85b3a6eef03f",
+   "partials": {},
+   "hints": [
+    "Two frequencies at once is the sound of a phone key being pressed. What letters did those keys carry?",
+    "Old phone keypads: find each key, then press it the number of times shown to move along its letters."
+   ],
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "Prima Materia",
+   "flavor": "The labels matter more than the colours.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#504553",
+      "#544C45"
+     ]
+    }
+   ],
+   "hash": "aa1c666ffc25895ac36fa8331f97fce69f885bb40db58c284366eb0c5b8f53f9",
+   "partials": {},
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number?",
+    "Each pair of hex digits is an ASCII code: three characters per colour."
+   ],
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Calcination",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ASK",
+      "ATS",
+      "AVE",
+      "DTH",
+      "EAN",
+      "ECR",
+      "EPT",
+      "ETI",
+      "FOR",
+      "GEH",
+      "ITS",
+      "ONG",
+      "RET",
+      "RON",
+      "RYL",
+      "SCA",
+      "SEC",
+      "SPA",
+      "THI",
+      "TIM",
+      "ULD"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 4 3 6 3 1 4 4 4 3 4 6 2 8)"
+    }
+   ],
+   "hash": "efbfece87c177babc3f454528312aeb1277fb0890bbffbf9b786a4b5226fc351",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Ouroboros",
+   "flavor": "No duplicates anywhere.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      ".M..XL...",
+      "C.OH.....",
+      "......L..",
+      ".HU......",
+      "X..S..U..",
+      ".S....CX.",
+      "....C....",
+      "..M....OH",
+      "N....O..L"
+     ],
+     "alphabet": "CHLMNOSUX",
+     "marks": [
+      [
+       8,
+       2
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       7,
+       4
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       8,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       5
+      ]
+     ]
+    }
+   ],
+   "hash": "435ab8160ec803cdaff7d0748ea1097fbfea879b34cf968e507ea6548535c5aa",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 10
+  },
+  {
+   "id": 5,
+   "title": "Solve Et Coagula",
+   "flavor": "The operator never once took a breath. Whoever transcribed it held the alphabet up to a mirror.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "..-..-...-...-.-",
+       "len": 5,
+       "index": 5
+      },
+      {
+       "code": "-.......-...-...-..",
+       "len": 7,
+       "index": 3
+      },
+      {
+       "code": "....-.-..-",
+       "len": 4,
+       "index": 3
+      },
+      {
+       "code": "......-.....-..-.",
+       "len": 6,
+       "index": 4
+      },
+      {
+       "code": "-----.-.-.-.-.",
+       "len": 6,
+       "index": 1
+      },
+      {
+       "code": "---..-.-.----...---.-.---...",
+       "len": 9,
+       "index": 3
+      },
+      {
+       "code": ".-.-.....-...-.-.",
+       "len": 7,
+       "index": 7
+      }
+     ],
+     "bank": [
+      "ARSENIC",
+      "BELLOWS",
+      "COPPER",
+      "DISTILL",
+      "FLASK",
+      "MORTAR",
+      "OUROBOROS",
+      "SALT",
+      "SILVER",
+      "TINCTURE",
+      "VITRIOL"
+     ]
+    }
+   ],
+   "hash": "4741afe915b1e09073179daa4a4b6b51329546b294c68b5e4e7c91eb839c1f7e",
+   "partials": {
+    "ab3097724ab6aaa56ce26f945936b04e4f18f894b8afc9abac027a6df1def3bf": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line? And if what you get still isn't a word, reread the flavour text.",
+    "Each line is a theme word in Morse with the letter gaps removed; find it, then take the letter at the position shown. Then one more layer: Turn the alphabet end to end: A for Z, B for Y."
+   ],
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Great Work",
+  "flavor": "The watch-keeper wrote down nothing but the day and the bell.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Day 5, 1 bells",
+     "Day 3, 2 bells",
+     "Day 1, 4 bells",
+     "Day 3, 2 bells",
+     "Day 4, 6 bells",
+     "Day 2, 2 bells",
+     "Day 3, 2 bells"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "d21b181b7d4b01bd2d0b7a4d0bcc04384aaa4a1eb140b31d51bdedc764c0c0de",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}

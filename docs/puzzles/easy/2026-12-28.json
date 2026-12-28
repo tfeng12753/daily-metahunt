@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-28",
+ "difficulty": "easy",
+ "salt": "2026-12-28/easy",
+ "number": 93,
+ "round": "The Great Work",
+ "intro": "The alchemist's notebook was written so that only a fellow adept could read it. Every page is a different recipe, and every recipe is a lie with one true ingredient. The head adept keeps a small ledger beside the mortar, and each night she copies into it two numbers from the day's work: the number of the recipe she attempted, and the place on the page where its true ingredient hid. The other adepts tease her for this habit, but she only smiles and wipes the slate clean, ready for the morrow's transcription.",
+ "echo": "One sip and you would live forever, or so the label says.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "As Above So Below",
+   "flavor": "Turn the wheel until the words come back.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "XLMW TEKI LEW OITX MXW WIGVIX JSV E ZIVC PSRK XMQI ERH XLEX WIGVIX MW TLSIRMB",
+     "wide": true,
+     "solver": "substitution",
+     "wheel": true
+    }
+   ],
+   "hash": "73110f589727b93f2e88bfa60d532b324a6dd96bab230716832a2f4fd71768de",
+   "partials": {},
+   "hints": [
+    "Every letter of the sentence was shifted along the alphabet by the same amount. Find the shift; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Caesar shift",
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Prima Materia",
+   "flavor": "Recovered from the shredder in the laboratory. Somebody at least had the decency to note how long each word was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ALL",
+      "COP",
+      "DSP",
+      "ETT",
+      "EWR",
+      "HAN",
+      "HEW",
+      "INT",
+      "LEA",
+      "ONG",
+      "ORD",
+      "ORG",
+      "OTH",
+      "PER",
+      "SEF",
+      "SHO",
+      "SNO",
+      "TEF",
+      "THI",
+      "ULD"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (6 4 4 4 4 3 5 5 6 6 3 4 6)"
+    }
+   ],
+   "hash": "83eca98d4e60a6b8eedc710db8096c7e64e605adac9c0845e3366703764566ce",
+   "partials": {},
+   "hints": [
+    "The sentence was cut into three-letter fragments (spaces removed) and alphabetised. Reassemble it using the word lengths; it tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Shredded sentence",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Rubedo",
+   "flavor": "Rubbings from a handrail.",
+   "blocks": [
+    {
+     "type": "braille",
+     "items": [
+      "111110",
+      "101001",
+      "010100",
+      "100100",
+      "101000",
+      "011100",
+      "010100",
+      "111000",
+      "111001",
+      "100010",
+      "111010"
+     ]
+    }
+   ],
+   "hash": "76274181a013d684eb1933082064e6c8ad1898654db81588910e7373d70fafcb",
+   "partials": {},
+   "hints": [
+    "Braille cells, drawn as raised and flat dots.",
+    "To check you're on track: the answer begins with Q."
+   ],
+   "technique": "Braille (drawn)",
+   "length": 11
+  },
+  {
+   "id": 4,
+   "title": "Aqua Regia",
+   "flavor": "Scrambled inventory. Each entry picked up one hitchhiker on the way through the machine.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "BAMUAESTLI",
+      "TBUMRHIS",
+      "MBSEER",
+      "TEISIDLL",
+      "REPSNNET",
+      "MCNLOUUUHIS",
+      "UOCDCANLR"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "a7196cee08a291168d519f7e41cb11f1350daeb2f16e53d94d261f98f9f00c13",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Great Work",
+  "flavor": "Someone underlined a few verses. This page has its own chapters.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Ch. 2 v. 5",
+     "Ch. 3 v. 8",
+     "Ch. 4 v. 6",
+     "Ch. 1 v. 7",
+     "Ch. 3 v. 7",
+     "Ch. 2 v. 6"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 6,
+  "hash": "a76e0aef36cab22025841dd787f822915674f7284ffca27afb39fd6b3d8a227b",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with E."
+  ]
+ },
+ "described": true
+}

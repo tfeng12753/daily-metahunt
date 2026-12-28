@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-28",
+ "difficulty": "hard",
+ "salt": "2026-12-28",
+ "number": 93,
+ "round": "The Great Work",
+ "intro": "The alchemist's notebook was written so that only a fellow adept could read it. Every page is a different recipe, and every recipe is a lie with one true ingredient. The adepts keep their benches as the old adepts kept them, each alembic set beside a spare, each retort turned a hair too far, and no shelf in the laboratory holds what it claims to hold; a visitor who borrows a stopper learns within the hour which vessel it truly belongs to. The notebook rests in the centre of the long table, its pages dog-eared in a particular way, and the light falling across it makes the ink seem to lean one way, as if the book itself were leaning on something it ought not to.",
+ "echo": "The adepts' universal solvent takes its name from the first and last letters of three alphabets.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "As Above So Below",
+   "flavor": "Knock, knock. Pause. Knock knock knock. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•••••",
+       "••••"
+      ],
+      [
+       "•••••",
+       "•"
+      ],
+      [
+       "•••••",
+       "•••••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•"
+      ],
+      [
+       "•",
+       "••••"
+      ],
+      [
+       "••",
+       "•••"
+      ]
+     ]
+    }
+   ],
+   "hash": "76d6521248c50763c66b03e9e4becdbb08dfacfd7d788eddf617e11fb7dcfa56",
+   "partials": {
+    "30426dcad4059f56d70d670c68dbd6ceca5b6be80728e7f5e1572404434ce426": "You've decoded it, but it's not finished. One more layer.",
+    "b3e25cfda92cbad1f19829acb5a1b950235b7eb844f0beab22b81212201adc40": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Albedo",
+   "flavor": "No duplicates anywhere.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 6,
+     "rows": [
+      "S.....",
+      ".ZNS..",
+      ".R.CS.",
+      "..C...",
+      "R...E.",
+      "....Z."
+     ],
+     "alphabet": "CENRSZ",
+     "marks": [
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "684f11d1e2bf595f7ccac03afb61e2339173a48f206daea4a3bc7ad43b0eae5c",
+   "partials": {
+    "35f696b83f37e379b23f220d72c0fa061a6da4d5618e574cfe67d0e03663cd63": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Aqua Regia",
+   "flavor": "Every word ran into itself. The little numbers know where to look.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "..-..-...-...-.-",
+       "len": 5,
+       "index": 1
+      },
+      {
+       "code": "---..-.-.----...---.-.---...",
+       "len": 9,
+       "index": 2
+      },
+      {
+       "code": ".-.-.....-...-.-.",
+       "len": 7,
+       "index": 2
+      },
+      {
+       "code": "-.-...-.-..--....-.-.",
+       "len": 8,
+       "index": 3
+      },
+      {
+       "code": ".-...........",
+       "len": 5,
+       "index": 1
+      },
+      {
+       "code": "...-..-.-...---.-..",
+       "len": 7,
+       "index": 6
+      },
+      {
+       "code": "--..-.-.-...-.-.-.--",
+       "len": 7,
+       "index": 4
+      },
+      {
+       "code": ".--.....-.-...",
+       "len": 6,
+       "index": 2
+      }
+     ]
+    }
+   ],
+   "hash": "208294301fc8506b1921b9c82b20caede72d7ed3c28074f7806b80d5a2b6aadc",
+   "partials": {
+    "c17da4828107455de17c3304608103aa6f04587a81a377b468fa7705f6392b0d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Two symbols, no spaces, and a letter count. Which old code is it, and which word from this round fits each line?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Prima Materia",
+   "flavor": "Shredded, then sorted by a very tidy intern.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ADY",
+      "ANR",
+      "EAD",
+      "ERW",
+      "FOU",
+      "HEA",
+      "HIC",
+      "HIS",
+      "IFY",
+      "LFU",
+      "LRE",
+      "NCE",
+      "NDT",
+      "NSW",
+      "NTE",
+      "NYO",
+      "OUC",
+      "R",
+      "SSE",
+      "STU",
+      "THE",
+      "THI",
+      "UHA",
+      "VEA"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (2 3 3 4 4 8 4 3 4 7 5 3 6 5 2 7)"
+    }
+   ],
+   "hash": "5f5ee4ad21e5db253b82bfe1e6c31a7a77849d81a7831abb9c5cb2de23746aaf",
+   "partials": {
+    "9e72d3d17709964a50cf9192ac5fdd337e30c7cc19806b8ed0bbb416a803f6a4": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Solve Et Coagula",
+   "flavor": "Every letter here is wearing someone else's coat.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "SYDU UYI EJOKFIK EDKKFIT SDB LJU ZJQT JK BIEKIUB POU D BFLZQI SJKT DUYYDLJK",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "eb9d256c7dd9300e596a18e92ecaaf6ab7161d7296853584e5b7067f01fb1cf6",
+   "partials": {
+    "48ca5548051dc02aabc34e4541bbc96ef876903da4e8f4c4f47212c4ff04aa1b": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Great Work",
+  "flavor": "Everything arrived a little heavier than it left.",
+  "blocks": [],
+  "length": 5,
+  "hash": "3b96abc465c41a176d796d747a5771de121f89ec1f88d5ac28da248228958fe2",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?"
+  ]
+ },
+ "described": true
+}

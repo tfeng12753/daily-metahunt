@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-27",
+ "number": 92,
+ "difficulty": "medium",
+ "final": "DEDUCE",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Speckled Band",
+   "answer": "LEDGER",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "LEDGER",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "The Empty House",
+   "answer": "SCOTLANDYARD",
+   "mechanism": "Maritime signal flags",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "HXLGOZMWBZIW",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "A Study In Scarlet",
+   "answer": "MAGNIFIER",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "MAGNIFIER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "The Dog In The Night",
+   "answer": "GARDENER",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "GARDENER",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "The Final Problem",
+   "answer": "OPIUM",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "OPIUM",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Silver Blaze",
+   "answer": "FINGERPRINT",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "FINGERPRINT",
+   "mutated": null
+  }
+ ]
+}

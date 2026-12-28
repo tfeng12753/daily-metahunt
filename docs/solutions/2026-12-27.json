@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-27",
+ "number": 92,
+ "difficulty": "hard",
+ "final": "CONFESSION",
+ "metaType": "initials",
+ "explain": "The ciphertext is Vigenère-encrypted with the first letters of the feeder answers (in puzzle order) as the key.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Empty House",
+   "answer": "GARDENER",
+   "mechanism": "DTMF multi-tap",
+   "transform": null,
+   "encoded": "GARDENER",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "The Reichenbach Fall",
+   "answer": "LIBRARY",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "LIBRARY",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "The Dog In The Night",
+   "answer": "FOOTPRINT",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "FOOTPRINT",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Dancing Men",
+   "answer": "SCOTLANDYARD",
+   "mechanism": "Tap code (audio)",
+   "transform": "Reversal",
+   "encoded": "DRAYDNALTOCS",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "A Study In Scarlet",
+   "answer": "FOG",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "FOG",
+   "mutated": null
+  }
+ ]
+}
