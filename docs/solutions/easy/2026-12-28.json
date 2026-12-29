@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-28",
+ "number": 93,
+ "difficulty": "easy",
+ "final": "ELIXIR",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "As Above So Below",
+   "answer": "PHOENIX",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "PHOENIX",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Prima Materia",
+   "answer": "COPPER",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "COPPER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Rubedo",
+   "answer": "QUICKSILVER",
+   "mechanism": "Braille (drawn)",
+   "transform": null,
+   "encoded": "QUICKSILVER",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Aqua Regia",
+   "answer": "ARSENIC",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "ARSENIC",
+   "mutated": null
+  }
+ ]
+}

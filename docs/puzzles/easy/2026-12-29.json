@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-29",
+ "difficulty": "easy",
+ "salt": "2026-12-29/easy",
+ "number": 94,
+ "round": "Isobars",
+ "intro": "The weather station on the summit has been automated for forty years. This morning its printer woke up and produced something that is definitely not a forecast. The forecasters' library, a low shelf of battered ledgers, sits in the antechamber, each volume filed by the first word on its spine, the way the old charts were kept before the machines learned to sort. They have always kept the books in that order, reading the headings off the edge rather than pulling them whole. Tonight's pages, fresh from the printer, will need that same slant: they are seven, and each carries a title, and each title names the next in line.",
+ "echo": "Prospero raised one to bring his enemies ashore.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Eye Of The Storm",
+   "flavor": "Turn the wheel until the words come back.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "QHQDK SAAP TGZF QZPE IUFT M EUZSXQ IADP MZP FTQ IADP KAG IMZF RDAY FTUE BMSQ UE TGYUPUFK",
+     "wide": true,
+     "solver": "substitution",
+     "wheel": true
+    }
+   ],
+   "hash": "a1e94b75555c31824f04521466aecffbc6e1e69b1f7f3b022664941d89b64d35",
+   "partials": {},
+   "hints": [
+    "Every letter of the sentence was shifted along the alphabet by the same amount. Find the shift; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Caesar shift",
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Squall Line",
+   "flavor": "Fill the gaps. What you fill them with is the point.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ISO_AR",
+      "SNOWFL_KE",
+      "_ADAR",
+      "RAINB_W",
+      "JETSTREA_",
+      "AN_MOMETER",
+      "FROS_",
+      "WEATH_RVANE",
+      "P_ESSURE"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "85e9a7c345c9bb81eec2fda653cc24c8b63e00e4883c8d023ad9a12f1c2999b2",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Missing letters",
+   "length": 9
+  },
+  {
+   "id": 3,
+   "title": "Shipping Forecast",
+   "flavor": "Short, long, short: no spaces. Match each run to a word from the list, then count along it.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "..-.---.-..-.-..-...-",
+       "len": 8,
+       "index": 5
+      },
+      {
+       "code": ".-....--.....--...-.--.",
+       "len": 9,
+       "index": 7
+      },
+      {
+       "code": "-....-....--..--...-.-.-..",
+       "len": 8,
+       "index": 7
+      },
+      {
+       "code": ".--..-..........-.-..",
+       "len": 8,
+       "index": 7
+      },
+      {
+       "code": "...-.-..--..-...",
+       "len": 7,
+       "index": 6
+      },
+      {
+       "code": "...--.-..-.-.-...-..",
+       "len": 6,
+       "index": 1
+      }
+     ],
+     "bank": [
+      "BLIZZARD",
+      "FORECAST",
+      "LIGHTNING",
+      "MIST",
+      "NIMBUS",
+      "PRESSURE",
+      "RADAR",
+      "SLEET",
+      "SQUALL",
+      "STRATUS"
+     ]
+    }
+   ],
+   "hash": "e5168137b97a9a431648cfef6dd212ce619b068e2ca9c8411ed6aa8b69a257a0",
+   "partials": {},
+   "hints": [
+    "Each line is a word from this round's theme in Morse code with the gaps between letters lost. Work out which word fits the dots, dashes and letter count, then take the letter at the position shown.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Gapless Morse",
+   "length": 6
+  },
+  {
+   "id": 4,
+   "title": "Dew Point",
+   "flavor": "Find them all. The letters nobody used are the only ones that were talking to you.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 8 words to do with the weather station (lengths 4, 4, 4, 5, 5, 6, 6, 7), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "HGALEID",
+      "FETMASR",
+      "RTEIHOO",
+      "OWESABU",
+      "NALTIAG",
+      "TVSELRH",
+      "SUBMINT"
+     ],
+     "plain": true,
+     "words": [
+      "DROUGHT",
+      "FRONT",
+      "GALE",
+      "HAIL",
+      "ISOBAR",
+      "MIST",
+      "NIMBUS",
+      "SLEET"
+     ]
+    }
+   ],
+   "hash": "12bd12a8be77d34b2a5fd2866e457b99ca4a23fca796384f2837314b6a73ae21",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: DROUGHT, FRONT, GALE, HAIL, ISOBAR, MIST, NIMBUS, SLEET.",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Word search leftovers",
+   "length": 8
+  },
+  {
+   "id": 5,
+   "title": "Low Pressure",
+   "flavor": "Only one page of the book survived. Luckily, it was the only page anyone needed.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The weather station on the summit has been automated for forty years. This morning its printer woke up and produced something that is definitely not a forecast.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "20.8",
+      "27.4",
+      "2.1",
+      "20.1",
+      "9.4",
+      "16.3",
+      "24.5",
+      "9.3"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "8df942bde93d8c3c4631a5c52423505693b1a9abecd0dfa4e21f52a71e5ba8f3",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Book cipher",
+   "length": 8
+  },
+  {
+   "id": 6,
+   "title": "Anvil Cloud",
+   "flavor": "Arms out, arms up, arms down: a dance with no music.",
+   "blocks": [
+    {
+     "type": "semaphore",
+     "items": [
+      [
+       7,
+       0
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       5,
+       2
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       6,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "2725245275f0c2fd8773895ee62f1cf8d309afa686add88b7b01d16800f96ca2",
+   "partials": {},
+   "hints": [
+    "Flag semaphore: read each figure's arm positions.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Semaphore (figures)",
+   "length": 11
+  },
+  {
+   "id": 7,
+   "title": "Red Sky At Night",
+   "flavor": "Every row at the weather station holds one of everything. So does every column, and every box. Then read the numbered squares.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "BR.LEA...",
+      "D......E.",
+      ".E...DB.A",
+      "E..DRBV.U",
+      "U....E...",
+      "MD..LU.BE",
+      "R.EADM.L.",
+      "....BR.AV",
+      ".UB..LR.M"
+     ],
+     "alphabet": "ABDELMRUV",
+     "marks": [
+      [
+       6,
+       6
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       1
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       7,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       4
+      ]
+     ]
+    }
+   ],
+   "hash": "e95cebb61e9a7ccc6a4112d6920aa21090cb7e00b4cdca17114a75fc56b7f41b",
+   "partials": {},
+   "hints": [
+    "Sudoku using the letters shown instead of digits (each row, column and box uses each letter once). Read the numbered squares in order.",
+    "To check you're on track: the answer begins with U."
+   ],
+   "technique": "Letter sudoku",
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: Isobars",
+  "flavor": "Shelved by title, and read on the slant.",
+  "blocks": [],
+  "length": 7,
+  "hash": "9dbbaea5cc41aaae3e0bef9bdcb90c8d315e3c93bf16aec5d1f529ff91e21949",
+  "hints": [
+   "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+   "To check you're on track: the final answer begins with T."
+  ]
+ },
+ "described": true
+}

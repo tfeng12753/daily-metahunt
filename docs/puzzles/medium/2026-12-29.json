@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-29",
+ "difficulty": "medium",
+ "salt": "2026-12-29/medium",
+ "number": 94,
+ "round": "Isobars",
+ "intro": "The weather station on the summit has been automated for forty years, and the forecasters only come up to check the seals and collect the paper. This morning the printer woke up and produced something that is definitely not a forecast: a page of figures, not the usual pressure curve. In the corner office the old ledger stands open, its ink still wet, and every line in it is just two numbers with a dash between them. The senior forecaster ran a finger along the entries, then looked at the printout and said the station was keeping accounts again. Outside the anemometer ticked around its rim, and the tea in the tin went cold.",
+ "echo": "The winds turn anticlockwise here, and clockwise on the other side of the world.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Veering",
+   "flavor": "The radio operator had everything back to front, but only from A to Z.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Tango",
+      "Zulu",
+      "Oscar",
+      "Victor"
+     ]
+    }
+   ],
+   "hash": "2b9a647ff21c124733967bda7647f55bf8cb195372dedc899e04198fc806d049",
+   "partials": {},
+   "hints": [
+    "Each word stands for a letter, the way radio operators spell. Do those letters read? If not, try the alphabet backwards.",
+    "Take the NATO call signs' initials, then swap each letter for its mirror: A for Z, B for Y."
+   ],
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "Squall Line",
+   "flavor": "Pairs of numbers pencilled in the margin. A baker's dozen steps separate this from the truth, in either direction.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The weather station on the summit has been automated for forty years. This morning its printer woke up and produced something that is definitely not a forecast.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "15.3",
+      "21.4",
+      "8.1",
+      "2.3",
+      "21.9"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "ba1d794ffdfa6fc3de279fc4e92b43faaf25a0a8f84df043291454c97e63a689",
+   "partials": {
+    "685c89eed89d58442d71da85e616ee07c18f40efdd26a191276b39fa570954de": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count? And if what you get still isn't a word, reread the flavour text.",
+    "The first number finds a word on the page; the second finds a letter in it. Then one more layer: Shift every letter 13 places (A↔N)."
+   ],
+   "length": 5
+  },
+  {
+   "id": 3,
+   "title": "Dew Point",
+   "flavor": "An accountant who changes currency every line, but never the amount.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "12₆",
+      "33₆",
+      "14₉",
+      "12₇",
+      "4₈",
+      "10₉",
+      "40₅",
+      "121₄"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "c327b59cf65812909d1361f6c6013fe39cec354dc8cc55b288dd899dcfb88487",
+   "partials": {},
+   "hints": [
+    "The subscript is a base. Once everything is in ordinary decimal, what range are the numbers in?",
+    "Convert each one to base ten; each is a letter position (A = 1)."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Eye Of The Storm",
+   "flavor": "Everyone has a place. Everyone pays for it in their own name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Charles",
+      "Claudia",
+      "Camilla",
+      "Erasmus",
+      "Charlotte",
+      "Samuel",
+      "Luciana"
+     ],
+     "clues": [
+      "Camilla sits somewhere between Claudia and Erasmus.",
+      "Exactly 3 people sit between Erasmus and Luciana.",
+      "Erasmus sits somewhere between Charles and Samuel.",
+      "Charlotte sits somewhere to the left of Claudia.",
+      "Samuel sits somewhere between Charles and Charlotte.",
+      "Claudia sits somewhere between Erasmus and Samuel."
+     ],
+     "logic": [
+      [
+       "between",
+       "CLAUDIA",
+       "CAMILLA",
+       "ERASMUS"
+      ],
+      [
+       "gap",
+       "ERASMUS",
+       "LUCIANA",
+       3
+      ],
+      [
+       "between",
+       "CHARLES",
+       "ERASMUS",
+       "SAMUEL"
+      ],
+      [
+       "left_of",
+       "CHARLOTTE",
+       "CLAUDIA"
+      ],
+      [
+       "between",
+       "CHARLES",
+       "SAMUEL",
+       "CHARLOTTE"
+      ],
+      [
+       "between",
+       "ERASMUS",
+       "CLAUDIA",
+       "SAMUEL"
+      ]
+     ]
+    }
+   ],
+   "hash": "4bad719ebcd57f0991de160a11a42f1667bea34a9c50a9e9773f2223e6f7e7db",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Wind Chill",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "THPYR EDDHT IOETP OENWA WNEET NERRE FTIEE AURLS GHAOD EHLND SHATT BETT",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "a9769802113e5a1f254e323424042d7516334a97cb659563c3ae952b85703a79",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: Isobars",
+  "flavor": "Tonight's seating chart.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Row 4, seat 1",
+     "Row 3, seat 8",
+     "Row 4, seat 1",
+     "Row 1, seat 3",
+     "Row 2, seat 3",
+     "Row 5, seat 4",
+     "Row 5, seat 6"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "f83c414f70bba607b39985d8aa4c1d60b6d09f8a6ae27f711ab362ecb4079bf5",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?",
+   "The first number picks a puzzle; the second picks a letter inside its answer."
+  ]
+ },
+ "described": true
+}

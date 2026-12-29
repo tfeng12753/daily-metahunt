@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-29",
+ "difficulty": "hard",
+ "salt": "2026-12-29",
+ "number": 94,
+ "round": "Isobars",
+ "intro": "The summit station has been automatic for forty years, but this morning the printer woke with a rattle and issued a sheet that is certainly not a forecast. The duty forecaster still keeps the old hours, rising at the same grey bell that used to call the human watch on the lower slopes. In the logroom he writes only the day and the bell, never the prose of the weather itself, though the new sheet screams for a verdict. The others fold it into a paper boat and leave it on the sills, where the wind turns it like a page. The mountain is holding its breath until someone reads the silence properly.",
+ "echo": "Dorothy's house left Kansas in one.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Shipping Forecast",
+   "flavor": "Around the edges first; the point comes last.",
+   "blocks": [
+    {
+     "type": "lettergrid",
+     "rows": [
+      "WODETIRWWO",
+      "NUQEVOMDNN",
+      "TITXENEHAY",
+      "HEONE··TRA",
+      "ETLYONTOEM",
+      "WORDTHUNDU",
+      "WELLDONEYO"
+     ]
+    }
+   ],
+   "hash": "b6ee7183182dd1370065995b01ffced297ba524f169c4e75c2a79050ed9ecfa4",
+   "partials": {},
+   "hints": [
+    "All the letters of a sentence are here, but not in rows. Try walking the grid the way a snail would."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Inversion",
+   "flavor": "One horseman, and a field full of noise. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "BKYIELMW",
+      "HJRMEKUS",
+      "TWTWKAGE",
+      "LRAIZJFK",
+      "ZSXEUZDU",
+      "LPQRTTFD",
+      "COJOUXRQ",
+      "FQIWWQVO"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from h6: Ng8 Nf6 Ne8 Nc7 Na6 Nb4 Nc6 Nd4 Nf5."
+    }
+   ],
+   "hash": "926c1b81faf1fa767eac7f6d4f1821ee9a389c67fe0bdad92474976e1a31892f",
+   "partials": {
+    "29b6390ee07fba5a56d6b9b54fe944607f4b53edb33c0bc73af8a37e203e5f61": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Eye Of The Storm",
+   "flavor": "The spaces, at least, are honest.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "RKPP BLWK JLM INJ WLR RFCOK BLRW OGK RLFB HVMNPP NWB ILDK VMCKOPJ LW OL OGK WKSO LWK",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "2d28cd1efffb4927935fc3adfd66146b638892abe4d4f1a1b69c67e5f1de2b69",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Low Pressure",
+   "flavor": "The spy always carried a novel. This page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The weather station on the summit has been automated for forty years. This morning its printer woke up and produced something that is definitely not a forecast.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "20.4",
+      "11.3",
+      "21.2",
+      "18.1",
+      "21.9",
+      "13.2",
+      "15.2"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "db4aa898433387d0382f08515f6a4e34f4c92ddc3d826bc4d24f300e6325c07e",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Wind Chill",
+   "flavor": "Count everything. Then count again, differently.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Moons orbiting Earth",
+      "Lines in a sonnet",
+      "Sides of a pentagon",
+      "Original British colonies that became the United States",
+      "Players on a rugby union side",
+      "Cards in one suit of a standard deck",
+      "Rings on the Olympic flag",
+      "Faces on an icosahedron",
+      "Rings on the Olympic flag",
+      "Holes on a full golf course"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "88e1702ac8bb882e03c611c8c871657645eec98935a38349ead99bfe55ea5b66",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Isobars",
+  "flavor": "The porter only ever noted where each passenger boarded.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 2, car 3",
+     "Platform 5, car 5",
+     "Platform 2, car 6",
+     "Platform 1, car 4",
+     "Platform 3, car 4",
+     "Platform 1, car 5",
+     "Platform 4, car 3"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "40a8e8cd49b9438bc377fbe18f2834d27d54e4edb850c136af598683f7c11498",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

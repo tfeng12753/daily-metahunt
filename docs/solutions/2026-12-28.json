@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-28",
+ "number": 93,
+ "difficulty": "hard",
+ "final": "AZOTH",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "As Above So Below",
+   "answer": "BELLOWS",
+   "mechanism": "Tap code",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "YVZOOLDH",
+   "mutated": "BEALLOWS"
+  },
+  {
+   "id": 2,
+   "title": "Albedo",
+   "answer": "ESSENCE",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "ESSEZNCE",
+   "mutated": "ESSEZNCE"
+  },
+  {
+   "id": 3,
+   "title": "Aqua Regia",
+   "answer": "FURNACE",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "FURNAOCE",
+   "mutated": "FURNAOCE"
+  },
+  {
+   "id": 4,
+   "title": "Prima Materia",
+   "answer": "SULFUR",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "STULFUR",
+   "mutated": "STULFUR"
+  },
+  {
+   "id": 5,
+   "title": "Solve Et Coagula",
+   "answer": "ATHANOR",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "ATHHANOR",
+   "mutated": "ATHHANOR"
+  }
+ ]
+}

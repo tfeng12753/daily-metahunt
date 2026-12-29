@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-28",
+ "number": 93,
+ "difficulty": "medium",
+ "final": "PANACEA",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "The Red King",
+   "answer": "MOON",
+   "mechanism": "Phone multi-tap",
+   "transform": null,
+   "encoded": "MOON",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Prima Materia",
+   "answer": "PESTLE",
+   "mechanism": "Hex colour ASCII",
+   "transform": null,
+   "encoded": "PESTLE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Calcination",
+   "answer": "CAULDRON",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "CAULDRON",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Ouroboros",
+   "answer": "HOMUNCULUS",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "HOMUNCULUS",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Solve Et Coagula",
+   "answer": "PHOENIX",
+   "mechanism": "Gapless Morse",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "KSLVMRC",
+   "mutated": null
+  }
+ ]
+}
