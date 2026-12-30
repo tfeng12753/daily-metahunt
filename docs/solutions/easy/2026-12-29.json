@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-29",
+ "number": 94,
+ "difficulty": "easy",
+ "final": "TEMPEST",
+ "metaType": "title_diagonal",
+ "explain": "Order the puzzles alphabetically by title; take the k-th letter of the k-th answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Eye Of The Storm",
+   "answer": "HUMIDITY",
+   "mechanism": "Caesar shift",
+   "transform": null,
+   "encoded": "HUMIDITY",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Squall Line",
+   "answer": "BAROMETER",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "BAROMETER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Shipping Forecast",
+   "answer": "CIRRUS",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "CIRRUS",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Dew Point",
+   "answer": "HEATWAVE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "HEATWAVE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Low Pressure",
+   "answer": "DEWPOINT",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "DEWPOINT",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Anvil Cloud",
+   "answer": "THERMOMETER",
+   "mechanism": "Semaphore (figures)",
+   "transform": null,
+   "encoded": "THERMOMETER",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Red Sky At Night",
+   "answer": "UMBRELLA",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "UMBRELLA",
+   "mutated": null
+  }
+ ]
+}

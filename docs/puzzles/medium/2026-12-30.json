@@ -1,0 +1,528 @@
+{
+ "date": "2026-12-30",
+ "difficulty": "medium",
+ "salt": "2026-12-30/medium",
+ "number": 95,
+ "round": "Cold Storage, Freezer B",
+ "intro": "Someone left the minus-eighty door open till morning, and the compressor never stopped humming its complaint. By nine, the rack nearest the light was a slushy ruin; the rack by the door, oddly, was alive, and the tubes in it had started talking in flat, factual voices. Postdoc Dr Okoye has begun filing each talking tube's printed transcript into the wooden pigeonholes above her bench, the ones with the slots cut deeper and shallower and narrower and wider until each transcript disappears exactly into its own hole. She does not say why she chose the holes she chose, only that every transcript finally lies still. The ruined tubes, she says, can be thawed and poured away; the talking ones cannot be poured away. The lab smells of warm glycerol and frostmelt, and nobody has asked about the open door twice.",
+ "echo": "What the code says is one thing; what walks out of the incubator is another.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Backup Copy",
+   "flavor": "The clerk ran out of alphabet and kept going anyway.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "●✿☀▲ ▲✿☁ ☾♥■✈○☁✈ ☾☀✈✈○☁♠ ●☀□ ✚♥▲ ◆♥★♠ ♥✈ □☁☾✈☁▲□ ▽■▲ ☀ □○✚◆★☁ ●♥✈♠ ☆○▲♥□○□",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "284e364e549510714f529c7cecce91887083c7efd9b49665a5e407a4e2f97c45",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?",
+    "Each symbol always stands for the same letter. The finished sentence tells you what to submit."
+   ],
+   "length": 7
+  },
+  {
+   "id": 2,
+   "title": "Crossover Event",
+   "flavor": "Dressed overall, and saying far more than hello.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "M",
+      "I",
+      "T",
+      "O",
+      "C",
+      "H",
+      "O",
+      "N",
+      "D",
+      "R",
+      "I",
+      "A"
+     ]
+    }
+   ],
+   "hash": "e976e32054bc4206cea44a647d931d6297733b23d2394b9798b9cf98de2d43e5",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?",
+    "International maritime signal flags: one letter each, left to right."
+   ],
+   "length": 12
+  },
+  {
+   "id": 3,
+   "title": "Point Mutation",
+   "flavor": "A familiar grid, an unfamiliar alphabet.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "L.V......",
+      "E.....S..",
+      ".K...C.I.",
+      "I...E..VA",
+      ".V.......",
+      "....K.CH.",
+      "S...AI.CV",
+      "....CKL..",
+      "..L.S.A.."
+     ],
+     "alphabet": "ACEHIKLSV",
+     "marks": [
+      [
+       6,
+       1
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       5,
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "ab49fcfac963b3cc964e56f85291fd69f82a8e3c745f864239234bcb05db016c",
+   "partials": {},
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others?",
+    "Solve it like a sudoku, then read the numbered squares in order."
+   ],
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Knockout",
+   "flavor": "Walk the fence; don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YUASE FRHSU ZESOY EAEUD NTELH OHRHW OGTTO RNWRO TIPZL IPLMR SBTOO TLTET ESOYU OI",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "e1fa76200ca98dcc2b1e1f027ea5e64637076857125e08798378c96f3a0bae2b",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 10
+  },
+  {
+   "id": 5,
+   "title": "Primer Dimer",
+   "flavor": "The host was particular about the seating, and more particular still about what each chair was worth.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Hector",
+      "Vivienne",
+      "Seraphina",
+      "Geoffrey",
+      "Xanthe",
+      "Victoria"
+     ],
+     "clues": [
+      "Seraphina has seat 2.",
+      "Victoria sits somewhere between Hector and Seraphina.",
+      "Exactly 2 people sit between Vivienne and Xanthe.",
+      "Exactly 3 people sit between Hector and Vivienne."
+     ],
+     "logic": [
+      [
+       "at",
+       "SERAPHINA",
+       2
+      ],
+      [
+       "between",
+       "HECTOR",
+       "VICTORIA",
+       "SERAPHINA"
+      ],
+      [
+       "gap",
+       "VIVIENNE",
+       "XANTHE",
+       2
+      ],
+      [
+       "gap",
+       "HECTOR",
+       "VIVIENNE",
+       3
+      ]
+     ]
+    }
+   ],
+   "hash": "c433f37a71108c1e3427d42381f7275b30868337554c691cb2e0faf853e2012b",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 6
+  },
+  {
+   "id": 6,
+   "title": "Open Reading",
+   "flavor": "The quiz only ever asks how many.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Holes on a full golf course",
+      "Sides of a pentagon",
+      "Pawns on a chessboard at the start of a game",
+      "Signs of the Western zodiac",
+      "Squares in a noughts-and-crosses grid",
+      "Primary colours of light",
+      "Moons orbiting Earth",
+      "Things in a score",
+      "Squares in a noughts-and-crosses grid",
+      "Red balls racked at the start of a snooker frame",
+      "Lines in a sonnet"
+     ],
+     "ordered": true,
+     "tray": "letter"
+    }
+   ],
+   "hash": "552d659a4516335a238341615380132ecc98841caffcf1c4f9b6d615e422f2c8",
+   "partials": {},
+   "hints": [
+    "Every line has a number for an answer. Could those numbers be counting through something else?",
+    "They're all between 1 and 26: A = 1, B = 2…"
+   ],
+   "length": 11
+  },
+  {
+   "id": 7,
+   "title": "Stop Codon",
+   "flavor": "Confetti, alphabetised.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ASK",
+      "ATS",
+      "AVE",
+      "DIS",
+      "DTH",
+      "EAN",
+      "ECR",
+      "EPT",
+      "ETI",
+      "FOR",
+      "GEH",
+      "H",
+      "ITS",
+      "ONG",
+      "RET",
+      "RYL",
+      "SEC",
+      "SPA",
+      "SPE",
+      "THI",
+      "TIM",
+      "TRI"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 4 3 6 3 1 4 4 4 3 4 6 2 9)"
+    }
+   ],
+   "hash": "c5efb215747a9b2068eb97d3eebce796e9d9d60f57039e1d6c42e546ee641222",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?",
+    "Chain the strips into one string and split it by the word lengths; the sentence tells you what to submit."
+   ],
+   "length": 9
+  },
+  {
+   "id": 8,
+   "title": "Gel Electrophoresis",
+   "flavor": "One horseman, and a field full of noise.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "LEVZXNTI",
+      "ISWVNVOZ",
+      "GTZOFHPE",
+      "HTJPXHQQ",
+      "TGPIGJRF",
+      "GATTWRVD",
+      "XHTEXINO",
+      "RQNRGKDE"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from e1: Nc2 Na1 Nb3 Nd4 Nb5."
+    }
+   ],
+   "hash": "6b8eedcd7249f6e2820e98751772dcf5af044bf35bc48cc3bfd0f2e4f3fe1b25",
+   "partials": {},
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there?",
+    "Start on the given square, play each move, and read the letter on every square it lands on."
+   ],
+   "length": 5
+  },
+  {
+   "id": 9,
+   "title": "Transcription Factor",
+   "flavor": "The picture is worth exactly one word. Unlucky for some: the letters were all nudged by the same unlucky amount.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       1,
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       3,
+       4,
+       5
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       4,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ]
+     ],
+     "givens": [
+      [
+       0,
+       10,
+       1
+      ],
+      [
+       0,
+       21,
+       1
+      ],
+      [
+       3,
+       10,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "342c45d6b1f0cfa09e258a0e760a5071f3a9baf21907993ffcfbd9303599e683",
+   "partials": {
+    "5033ad30b23082b904d4b22758538a1958f3ab06c170d883df3ab7411e7d20bf": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing? And if what you get still isn't a word, reread the flavour text.",
+    "Paint by numbers. The picture is written, not drawn. Then one more layer: Shift every letter 13 places (A↔N)."
+   ],
+   "length": 4
+  }
+ ],
+ "meta": {
+  "title": "Meta: Cold Storage, Freezer B",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 9,
+      "shade": 0
+     },
+     {
+      "len": 8,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 1
+     },
+     {
+      "len": 12,
+      "shade": 7
+     },
+     {
+      "len": 7,
+      "shade": 3
+     },
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 10,
+      "shade": 3
+     },
+     {
+      "len": 11,
+      "shade": 2
+     },
+     {
+      "len": 4,
+      "shade": 0
+     }
+    ]
+   }
+  ],
+  "length": 9,
+  "hash": "20f372600389b02d5640528e68a06a196ed9f1ca8ca82b3ec7ef03cbf4b178d4",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}

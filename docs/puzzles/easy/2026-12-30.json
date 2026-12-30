@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-30",
+ "difficulty": "easy",
+ "salt": "2026-12-30/easy",
+ "number": 95,
+ "round": "Cold Storage, Freezer B",
+ "intro": "Someone left the minus-eighty open overnight. Half the samples are ruined; the other half have started talking, murmuring in the low, wet voices of things that never meant to be heard. The postdocs move among the racks with practised calm, but the frost along the shelf edges tells a different story: every slot, cut to the exact length of the vial it holds, now sits empty or full in a pattern nobody planned.",
+ "echo": "Every one of us differs from our parents in about sixty places. Some of us rather more.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Central Dogma",
+   "flavor": "Someone wrote this out in a zigzag across four lines of the ledger, then copied each line out in turn.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TTTRY FEEDT DHSTG HEATP EOHLW NAWIO NREAH NEPTR EBRTI ETEAM COILI OODEN DSHA",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "8ef5a3315b24106806b66d74922abf038badc0f2e2b17c452ba698ce7b05a9ce",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with M."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 12
+  },
+  {
+   "id": 2,
+   "title": "Silent Substitution",
+   "flavor": "Run up the halyard at dawn and left there: a string of bunting that isn't meant for decoration.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "G",
+      "A",
+      "M",
+      "E",
+      "T",
+      "E"
+     ]
+    }
+   ],
+   "hash": "acf465a389b5a7ff67419c9fa04ff1eda26191cdaff8d7b433d15701f267a277",
+   "partials": {},
+   "hints": [
+    "International maritime signal flags, one letter each.",
+    "To check you're on track: the answer begins with G."
+   ],
+   "technique": "Maritime signal flags",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Gel Electrophoresis",
+   "flavor": "Cross off everything you recognise. What nobody claims is what you came for.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the sequencing lab (lengths 5, 5, 5, 6, 6, 6, 6, 8, 8), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "CSEMYZNE",
+      "EUNTRAIT",
+      "TROYRBME",
+      "LICARURO",
+      "MVINTRON",
+      "CYTOSINE",
+      "ECLONERE",
+      "ESACILEH"
+     ],
+     "plain": true,
+     "words": [
+      "CLONE",
+      "CYTOSINE",
+      "EMBRYO",
+      "ENZYME",
+      "HELICASE",
+      "INTRON",
+      "TRAIT",
+      "URACIL",
+      "VIRUS"
+     ]
+    }
+   ],
+   "hash": "ab9a5163d7cde8a5741e02db7bb42055a6c5bfc1241640d4b62aba41cf708ee2",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: CLONE, CYTOSINE, EMBRYO, ENZYME, HELICASE, INTRON, TRAIT, URACIL, VIRUS.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Word search leftovers",
+   "length": 10
+  },
+  {
+   "id": 4,
+   "title": "Stop Codon",
+   "flavor": "A strip of paper tape, seven holes wide, fed through the teletype in the sequencing lab.",
+   "blocks": [
+    {
+     "type": "tape",
+     "rows": [
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0,
+       0,
+       1,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       1,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "7d63852d1f97f075d38c88b7a0e0a78bac5d086e313c505540bf96800c9431d6",
+   "partials": {},
+   "hints": [
+    "Each row of the paper tape is a 7-bit ASCII character (hole = 1, most significant bit on the left).",
+    "To check you're on track: the answer begins with N."
+   ],
+   "technique": "Punched tape",
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Reading Frame",
+   "flavor": "Heard through the wall of the next cell: bursts of knocks, always in pairs, and a grid of twenty-five that someone kept in their head.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•",
+       "•••"
+      ],
+      [
+       "•••••",
+       "••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•••••"
+      ],
+      [
+       "•••",
+       "•"
+      ],
+      [
+       "•",
+       "•"
+      ],
+      [
+       "••••",
+       "•••"
+      ],
+      [
+       "•••",
+       "••"
+      ]
+     ]
+    }
+   ],
+   "hash": "6206daf9a8932216357de0e03e5c38434d8d8ca1d9cf0038c11c4355f0434462",
+   "partials": {},
+   "hints": [
+    "Tap code: first burst = row, second = column, in a 5×5 grid without K.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Tap code",
+   "length": 9
+  },
+  {
+   "id": 6,
+   "title": "Wild Type",
+   "flavor": "Numbers in pairs, pencilled in the margin: a page reference is a very old kind of key.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "Someone left the minus-eighty open overnight. Half the samples are ruined; the other half have started talking.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "5.2",
+      "13.5",
+      "6.1",
+      "9.3",
+      "6.1",
+      "17.1",
+      "5.3",
+      "16.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "fb8defbbbf01aa394fbf0993f79c37e7dd2771659fe2a5c91760a1983be959ca",
+   "partials": {},
+   "hints": [
+    "Each pair is word.letter into the recovered page (words split on spaces; punctuation ignored).",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Book cipher",
+   "length": 8
+  }
+ ],
+ "meta": {
+  "title": "Meta: Cold Storage, Freezer B",
+  "flavor": "Pigeonholes, each cut to fit one thing, and some of them marked.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 10,
+      "shade": 6
+     },
+     {
+      "len": 7,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 5
+     },
+     {
+      "len": 9,
+      "shade": 6
+     },
+     {
+      "len": 12,
+      "shade": 7
+     },
+     {
+      "len": 6,
+      "shade": 4
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "ce734dac39192561bbcd76db28121955079fb154c2d7a449bdde838d3e406a27",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with M."
+  ]
+ },
+ "described": true
+}

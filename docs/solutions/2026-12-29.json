@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-29",
+ "number": 94,
+ "difficulty": "hard",
+ "final": "TORNADO",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Shipping Forecast",
+   "answer": "THUNDER",
+   "mechanism": "Spiral route",
+   "transform": null,
+   "encoded": "THUNDER",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Inversion",
+   "answer": "JETSTREAM",
+   "mechanism": "Knight's path",
+   "transform": "Reversal",
+   "encoded": "MAERTSTEJ",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Eye Of The Storm",
+   "answer": "SQUALL",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "SQUALL",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Low Pressure",
+   "answer": "DROUGHT",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "DROUGHT",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Wind Chill",
+   "answer": "ANEMOMETER",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "ANEMOMETER",
+   "mutated": null
+  }
+ ]
+}

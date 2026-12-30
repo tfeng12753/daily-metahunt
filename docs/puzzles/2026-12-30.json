@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-30",
+ "difficulty": "hard",
+ "salt": "2026-12-30",
+ "number": 95,
+ "round": "Cold Storage, Freezer B",
+ "intro": "The minus-eighty stood open all night and the alarm never sounded; this morning the racks are fogged with thaw and half the samples are gone, the rest are awake. The postdocs move between the benches with the quiet of people who have memorised every drawer, every stain, every habit of the room. One of them has been fitting the surviving vials back into the racks all day, not by the labels but by the feel of the glass, each tube settling into the groove that was always meant for it, the way a hand knows a keyhole before the light is on. Nobody has spoken since lunch. Someone left the bench drawer open where the pipette tips are, and the tips have begun to hum.",
+ "echo": "Two railings, one staircase, and a photograph in 1952 that someone else took.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Reading Frame",
+   "flavor": "The typist's hands were fine. Their aim was not.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "WZIB",
+     "big": true,
+     "shift": -1
+    }
+   ],
+   "hash": "349ef566a32dc852b2320650c524375846f3ae45f94f94e693294c0c1900cdd0",
+   "partials": {},
+   "hints": [
+    "Every letter is close to the right one. Close on what? Look down at your hands."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Central Dogma",
+   "flavor": "Three letters to a strip, and a note of how long each word was.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "ASK",
+      "ATS",
+      "AVE",
+      "DTH",
+      "E",
+      "EAN",
+      "ECR",
+      "EPT",
+      "ETI",
+      "FOR",
+      "GAS",
+      "GEH",
+      "ITS",
+      "ONG",
+      "RET",
+      "RYL",
+      "SEC",
+      "SLI",
+      "SPA",
+      "THI",
+      "TIM"
+     ],
+     "inline": true,
+     "tiles": true
+    },
+    {
+     "type": "prose",
+     "text": "Word lengths: (4 4 3 4 3 6 3 1 4 4 4 3 4 6 2 6)"
+    }
+   ],
+   "hash": "6699d7dd4717b73dc2de0961c89f464b42ea2feec887da20b6ae514741dea556",
+   "partials": {},
+   "hints": [
+    "The strips are alphabetised, not in order. The word lengths say where the breaks fall. Which strip could start the sentence?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Backup Copy",
+   "flavor": "One table, one arrangement that offends nobody, and a toll that rises seat by seat.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 7,
+     "names": [
+      "Helena",
+      "Gustav",
+      "Winifred",
+      "Nicholas",
+      "Morgana",
+      "Zoltan",
+      "Margaret"
+     ],
+     "clues": [
+      "Gustav sits somewhere between Helena and Zoltan.",
+      "Exactly one person sits between Margaret and Nicholas.",
+      "Winifred sits somewhere between Helena and Margaret.",
+      "Margaret and Zoltan are not neighbours.",
+      "Exactly one person sits between Gustav and Helena.",
+      "Zoltan sits somewhere between Helena and Morgana.",
+      "Winifred sits somewhere to the left of Zoltan."
+     ],
+     "logic": [
+      [
+       "between",
+       "HELENA",
+       "GUSTAV",
+       "ZOLTAN"
+      ],
+      [
+       "gap",
+       "MARGARET",
+       "NICHOLAS",
+       1
+      ],
+      [
+       "between",
+       "HELENA",
+       "WINIFRED",
+       "MARGARET"
+      ],
+      [
+       "apart",
+       "MARGARET",
+       "ZOLTAN"
+      ],
+      [
+       "gap",
+       "GUSTAV",
+       "HELENA",
+       1
+      ],
+      [
+       "between",
+       "HELENA",
+       "ZOLTAN",
+       "MORGANA"
+      ],
+      [
+       "left_of",
+       "WINIFRED",
+       "ZOLTAN"
+      ]
+     ]
+    }
+   ],
+   "hash": "08976c566f0666db1a18af142584e783ddcccc81f49f6cbe6270b194fa871287",
+   "partials": {},
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Silent Substitution",
+   "flavor": "Noughts and crosses, with a few stray dots. The tape was spooled back onto the wrong reel.",
+   "blocks": [
+    {
+     "type": "pigpen",
+     "items": [
+      {
+       "g": "hash",
+       "p": 4,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 6,
+       "dot": true
+      },
+      {
+       "g": "hash",
+       "p": 5,
+       "dot": true
+      },
+      {
+       "g": "hash",
+       "p": 2,
+       "dot": false
+      },
+      {
+       "g": "x",
+       "p": 0,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 5,
+       "dot": true
+      },
+      {
+       "g": "hash",
+       "p": 8,
+       "dot": true
+      },
+      {
+       "g": "hash",
+       "p": 2,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 8,
+       "dot": false
+      },
+      {
+       "g": "hash",
+       "p": 3,
+       "dot": true
+      }
+     ]
+    }
+   ],
+   "hash": "ef84482018549d7890108e55b12d2a377ed7fed4270efa2d7af10b5e8b57781d",
+   "partials": {
+    "0518daf5e9836a605d7dea67141f541e3211ce4ab2e7da738105a04e13746f81": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Picture the alphabet written into a couple of #-grids and X-grids. Which cell would each shape be? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Open Reading",
+   "flavor": "The labels matter more than the colours. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#47564F",
+      "#4C4E56",
+      "#495620"
+     ]
+    }
+   ],
+   "hash": "f70435f1e16cac3b604acb5b298986b12ed271f48e54927e11876c7d7039949f",
+   "partials": {
+    "5016a6ac5dd1e63673601be5b41a127370ffa74ad11fa4f1742ede33d9828711": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number? And if what you get still isn't a word, reread the flavour text."
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Cold Storage, Freezer B",
+  "flavor": "Everything in the sequencing lab has a place.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 7,
+      "shade": 0
+     },
+     {
+      "len": 6,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 2
+     },
+     {
+      "len": 10,
+      "shade": 1
+     },
+     {
+      "len": 4,
+      "shade": 1
+     }
+    ]
+   }
+  ],
+  "length": 5,
+  "hash": "b9547773f9f71940c75fca031a1cea8efe469a5254e39a108e9675881cd073ef",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

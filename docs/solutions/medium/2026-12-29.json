@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-29",
+ "number": 94,
+ "difficulty": "medium",
+ "final": "CYCLONE",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Veering",
+   "answer": "GALE",
+   "mechanism": "Mirrored NATO",
+   "transform": null,
+   "encoded": "GALE",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Squall Line",
+   "answer": "FRONT",
+   "mechanism": "Book cipher",
+   "transform": "ROT13",
+   "encoded": "SEBAG",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Dew Point",
+   "answer": "HUMIDITY",
+   "mechanism": "Mixed number bases",
+   "transform": null,
+   "encoded": "HUMIDITY",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Eye Of The Storm",
+   "answer": "CUMULUS",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "CUMULUS",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Wind Chill",
+   "answer": "THUNDER",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "THUNDER",
+   "mutated": null
+  }
+ ]
+}
