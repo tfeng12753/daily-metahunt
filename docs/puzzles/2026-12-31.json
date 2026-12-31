@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-31",
+ "difficulty": "hard",
+ "salt": "2026-12-31",
+ "number": 96,
+ "round": "The Glasshouse",
+ "intro": "Every plant in the botanic garden's glasshouse bloomed on the same night, and the labels in the pots had all been rewritten in a hand no one in the place could place. The gardeners came in the grey hour before dawn and did not ask what had happened; they moved through the steam as they always do, clipping, dusting, turning each pot a quarter turn so the light falls evenly. Each carried their little notebook, and in it they wrote two things and two things only: the case and the shelf.",
+ "echo": "Italian ladies once dropped belladonna in their eyes to look beautiful.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hardening Off",
+   "flavor": "Two forward, one across. Half a turn of the wheel and you'd have it.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "JYGJPHDB",
+      "HJZWIZDT",
+      "ECUKXFET",
+      "HWRLZWTS",
+      "IPRPBURD",
+      "LOMVUHZZ",
+      "OCJBURJV",
+      "ANDCWYDH"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from b2: Nd1 Ne3 Nf1 Nd2 Nc4 Ne5."
+    }
+   ],
+   "hash": "e1c29fa4cf2e22fc4951340302656ab857632e0dd0eb683433cdd3d10649ff81",
+   "partials": {
+    "2c511e78272b5f5865013eeccb68e8344da15190b5d25933e437970b2c570d1e": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Photoperiod",
+   "flavor": "The picture is worth exactly one word.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       5,
+       4,
+       3,
+       1,
+       1,
+       5,
+       3
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       4,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       5
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       5,
+       4,
+       3,
+       1,
+       1,
+       5,
+       1,
+       1
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ]
+     ],
+     "givens": [
+      [
+       4,
+       22,
+       0
+      ],
+      [
+       4,
+       37,
+       0
+      ],
+      [
+       3,
+       21,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "9690e86df972d45dcca0551636173778f1a4d5c640b1d2c548b4418a010f2e5b",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Germination",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "A",
+      "HTE",
+      "GRUHNEESOE",
+      "TNO",
+      "RO",
+      "IRECDAR",
+      "SSERTCE",
+      "ISENLG",
+      "ODLG",
+      "UBT",
+      "RICOERU",
+      "SWA",
+      "AHTW",
+      "DWOR"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "20ac54f208a427f7842568738a26d509823327bdd8af23d14907389a30155cef",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Seed Bank",
+   "flavor": "The pipes have been knocking all night, and not at random.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "taps",
+     "groups": [
+      [
+       4,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       4
+      ]
+     ]
+    }
+   ],
+   "hash": "987a8ccc9307fefe2fe18f01ef197aa0b83a8a470d11fc1d6c4c00cf585b212d",
+   "partials": {},
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Hothouse",
+   "flavor": "Not a single letter on the page, and yet it says something.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "●☆▲■ ■☆♠ △▼♫○✚♠○ △▲○○✚♠☂ ●▲◇ ✿▼■ ★▼⚑☂ ▼○ ◇♠△○♠■◇ ▽♫■ ▲ ◇✚✿★⚑♠ ●▼○☂ ◇♠♠☂",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "e3f014735cf2a74372f052ad8974ce93b98704735f3636de1fa92e2d3d7f4722",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Glasshouse",
+  "flavor": "The porter only ever noted where each passenger boarded.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Platform 2, car 5",
+     "Platform 2, car 6",
+     "Platform 2, car 3",
+     "Platform 3, car 6",
+     "Platform 4, car 4",
+     "Platform 3, car 9",
+     "Platform 1, car 2",
+     "Platform 2, car 7",
+     "Platform 5, car 4",
+     "Platform 5, car 2"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 10,
+  "hash": "bd6dba28dd32a7dfb673099fc3703813a32b305975aa73428f98f650a651038e",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

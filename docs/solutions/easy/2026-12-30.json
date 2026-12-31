@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-30",
+ "number": 95,
+ "difficulty": "easy",
+ "final": "MUTANT",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Central Dogma",
+   "answer": "MITOCHONDRIA",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "MITOCHONDRIA",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Silent Substitution",
+   "answer": "GAMETE",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "GAMETE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Gel Electrophoresis",
+   "answer": "CENTROMERE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "CENTROMERE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Stop Codon",
+   "answer": "NUCLEUS",
+   "mechanism": "Punched tape",
+   "transform": null,
+   "encoded": "NUCLEUS",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Reading Frame",
+   "answer": "CYTOPLASM",
+   "mechanism": "Tap code",
+   "transform": null,
+   "encoded": "CYTOPLASM",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Wild Type",
+   "answer": "PROMOTER",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "PROMOTER",
+   "mutated": null
+  }
+ ]
+}

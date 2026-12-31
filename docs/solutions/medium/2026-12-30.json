@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-30",
+ "number": 95,
+ "difficulty": "medium",
+ "final": "PHENOTYPE",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Backup Copy",
+   "answer": "MITOSIS",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "MITOSIS",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Crossover Event",
+   "answer": "MITOCHONDRIA",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "MITOCHONDRIA",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Point Mutation",
+   "answer": "HELICASE",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "HELICASE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Knockout",
+   "answer": "POLYMERASE",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "POLYMERASE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Primer Dimer",
+   "answer": "VECTOR",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "VECTOR",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Open Reading",
+   "answer": "REPLICATION",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "REPLICATION",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Stop Codon",
+   "answer": "PETRIDISH",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "PETRIDISH",
+   "mutated": null
+  },
+  {
+   "id": 8,
+   "title": "Gel Electrophoresis",
+   "answer": "TRAIT",
+   "mechanism": "Knight's path",
+   "transform": null,
+   "encoded": "TRAIT",
+   "mutated": null
+  },
+  {
+   "id": 9,
+   "title": "Transcription Factor",
+   "answer": "EXON",
+   "mechanism": "Nonogram",
+   "transform": "ROT13",
+   "encoded": "RKBA",
+   "mutated": null
+  }
+ ]
+}

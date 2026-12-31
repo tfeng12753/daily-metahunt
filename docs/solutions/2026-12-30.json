@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-30",
+ "number": 95,
+ "difficulty": "hard",
+ "final": "HELIX",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Reading Frame",
+   "answer": "EXON",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "EXON",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Central Dogma",
+   "answer": "LIGASE",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "LIGASE",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Backup Copy",
+   "answer": "HISTONE",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "HISTONE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Silent Substitution",
+   "answer": "MICROSCOPE",
+   "mechanism": "Pigpen cipher",
+   "transform": "Reversal",
+   "encoded": "EPOCSORCIM",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Open Reading",
+   "answer": "TELOMERE",
+   "mechanism": "Hex colour ASCII",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "GVOLNVIV",
+   "mutated": null
+  }
+ ]
+}

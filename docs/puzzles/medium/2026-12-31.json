@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-31",
+ "difficulty": "medium",
+ "salt": "2026-12-31/medium",
+ "number": 96,
+ "round": "The Glasshouse",
+ "intro": "Every plant in the botanic garden's glasshouse bloomed on the same night, and when the first gardener came in at dawn the labels in the pots had all been rewritten. In the glasshouse office, the head gardener keeps an old compositor's case, its trays shallow and each cell cut for one sort, and she has always returned every letter to its own cell before she sleeps. This morning the labels in the pots were new, and the case on her desk was open with every cell filled and not one letter standing where it had not been the night before. She lifted the lid slowly and found the nearest word still dry, while the heat from the glasshouse had curled only the edge of the card beside it. She said the names would hold; all that mattered was that each piece stayed where it belonged. The glass rattled once in the frame, though the air had gone still.",
+ "echo": "The Victorians sent collectors to die in jungles for a single rare bloom.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Deadheading",
+   "flavor": "Shaken, one word at a time.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "FI",
+      "OYU",
+      "CNA",
+      "DERA",
+      "TSIH",
+      "ENEESNTC",
+      "ETHN",
+      "OUY",
+      "VHEA",
+      "ADAYLRE",
+      "NFODU",
+      "ETH",
+      "AENRSW",
+      "HIWCH",
+      "SI",
+      "NIEV"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "3609e36724909d26ce9f469a0ddc098273978e13ee6c0c6e48358857d20ca78e",
+   "partials": {},
+   "hints": [
+    "Each word is complete but shuffled. Start with the shortest ones: does a sentence appear?",
+    "Unscramble each word where it stands; the sentence tells you what to submit."
+   ],
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "Pollinator",
+   "flavor": "An inventory, tangled.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 9 words to do with the glasshouse."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "LASSOMV",
+      "COMPOST",
+      "MNREBUT",
+      "ERESEED",
+      "LENBARK",
+      "YFDSTEM",
+      "XERROOT"
+     ],
+     "plain": true,
+     "words": [
+      "BARK",
+      "COMPOST",
+      "FERN",
+      "MOSS",
+      "ROOT",
+      "SEED",
+      "STEM",
+      "TUBER",
+      "XYLEM"
+     ]
+    }
+   ],
+   "hash": "29ef917a5ff59c9d1e43af77a952fc16e379b37f69b336e86e5850ca9d2808df",
+   "partials": {},
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer.",
+    "The hidden words are: BARK, COMPOST, FERN, MOSS, ROOT, SEED, STEM, TUBER, XYLEM."
+   ],
+   "length": 8
+  },
+  {
+   "id": 3,
+   "title": "Photoperiod",
+   "flavor": "A sentence that came loose from its lines.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "NNTY",
+      "GHH",
+      "EISS",
+      "AADI",
+      "DGMNY",
+      "DEEHS",
+      "NST",
+      "IST",
+      "AAHIT",
+      "GLNO",
+      "ELRS",
+      "INP",
+      "ALMW",
+      "AALP",
+      "ILOS"
+     ],
+     "mask": [
+      "...#.......#...",
+      "#......#..#....",
+      ".#.....#...#...",
+      "..#...#..#.....",
+      ".#....#.....###"
+     ]
+    }
+   ],
+   "hash": "1b51239ae4a0790342dc01251c5b9387fce82c4463255cb21e4216e7c072596b",
+   "partials": {},
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Hothouse",
+   "flavor": "Bunting on the halyard, and not for a celebration.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "G",
+      "R",
+      "E",
+      "E",
+      "N",
+      "H",
+      "O",
+      "U",
+      "S",
+      "E"
+     ]
+    }
+   ],
+   "hash": "7ddde8427cd73c6206e0ab40a33beda93cd326ea90311c7fb57128ba56e63789",
+   "partials": {},
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them?",
+    "International maritime signal flags: one letter each, left to right."
+   ],
+   "length": 10
+  },
+  {
+   "id": 5,
+   "title": "Cross-Pollination",
+   "flavor": "Walk the fence; don't read it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "YESSN OEOIO WRIPI SETNT HOHWT TUSFH UEULB OTTTS YORNO TZLCU UDELH ROGAR ZCTLE U",
+     "wide": true,
+     "rails": 5
+    }
+   ],
+   "hash": "0670eed8e69bc5cc57aeee68eb8ff071b7de894e969d6ef2c6a602f870fa7a88",
+   "partials": {},
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 9
+  },
+  {
+   "id": 6,
+   "title": "Grafting",
+   "flavor": "An inventory of the stores, in order of arrival.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "lithium",
+      "oxygen",
+      "magnesium",
+      "phosphorus",
+      "argon",
+      "phosphorus",
+      "sulfur",
+      "oxygen",
+      "manganese",
+      "magnesium",
+      "magnesium"
+     ]
+    }
+   ],
+   "hash": "c0f6086d7a0d7f43d4d182a0e73f2036b914e26b583f17735d303a29a229bfd4",
+   "partials": {},
+   "hints": [
+    "Everything here has a number in a famous chemical line-up. What number does each one have?",
+    "Atomic numbers, then count through the alphabet (hydrogen = 1 = A)."
+   ],
+   "length": 11
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Glasshouse",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 5,
+      "shade": 2
+     },
+     {
+      "len": 10,
+      "shade": 1
+     },
+     {
+      "len": 9,
+      "shade": 3
+     },
+     {
+      "len": 11,
+      "shade": 7
+     },
+     {
+      "len": 4,
+      "shade": 1
+     },
+     {
+      "len": 8,
+      "shade": 5
+     }
+    ]
+   }
+  ],
+  "length": 6,
+  "hash": "a3c13f56861bb9642c0ae60dc73f8ee14db9013f05c359672c97f624095dfbd7",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers.",
+   "Put each answer in the row its length fits; read the shaded squares top to bottom."
+  ]
+ },
+ "described": true
+}

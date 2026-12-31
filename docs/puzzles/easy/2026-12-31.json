@@ -1,0 +1,576 @@
+{
+ "date": "2026-12-31",
+ "difficulty": "easy",
+ "salt": "2026-12-31/easy",
+ "number": 96,
+ "round": "The Glasshouse",
+ "intro": "When dawn came to the botanic garden's glasshouse, every plant had flowered on the same night, and the labels in the pots had all been rewritten. The head gardener only nodded and led us to the old timber type case behind the potting bench, where each shallow drawer is cut for one word and nothing else. A word too long jams the drawer shut; a word too short lets the light through the crack. She ran her finger along the blackened lead strips between the drawers and said those strips are the only part of the case that keeps its own counsel. The rewritten labels are not the mystery, she said, but the case is where the night will be accounted for.",
+ "echo": "In Kyoto they hold parties just to watch the trees flower.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Photoperiod",
+   "flavor": "Fill in the blanks, literally. Some squares have been given to you for free.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       5,
+       3,
+       1,
+       1,
+       4,
+       1,
+       3,
+       1,
+       1,
+       5
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       1,
+       1,
+       1,
+       1,
+       2,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3,
+       1,
+       1,
+       4,
+       5,
+       3,
+       1,
+       5
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       1,
+       7,
+       0
+      ],
+      [
+       1,
+       30,
+       1
+      ],
+      [
+       4,
+       14,
+       0
+      ],
+      [
+       4,
+       34,
+       0
+      ],
+      [
+       4,
+       15,
+       0
+      ],
+      [
+       3,
+       12,
+       0
+      ],
+      [
+       4,
+       16,
+       1
+      ],
+      [
+       1,
+       13,
+       1
+      ],
+      [
+       0,
+       36,
+       1
+      ],
+      [
+       2,
+       12,
+       0
+      ],
+      [
+       3,
+       40,
+       0
+      ],
+      [
+       3,
+       6,
+       1
+      ],
+      [
+       0,
+       16,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "7defd52b893ea24168f13044b788fb6539ef8deb843d58f5e979a1b38f4fb21f",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with F."
+   ],
+   "technique": "Nonogram",
+   "length": 8
+  },
+  {
+   "id": 2,
+   "title": "Germination",
+   "flavor": "Up and down, up and down: four rows, one long sentence, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "STTIE HLOHC PHDHO ELNHW GAPEF RTEDH OHOLI NFLTT RNNSA EGTWR LRYLU SAOOD SEOOL",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "5cd07233ff0ea34cd5d5ff266a2491226cd0d121ccc121a25e3039da7fc5b928",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 11
+  },
+  {
+   "id": 3,
+   "title": "Deadheading",
+   "flavor": "Everything in the glasshouse got thrown in the tumble dryer, and every item came out with a little something extra.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "HOTXNR",
+      "YSEALP",
+      "KLMEHOCL",
+      "TEIILSP",
+      "OLSTMU"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "afdcbfccc307e81eea9aad06f4e7c3e3d29378fa409428e4a3a81e5411b40a40",
+   "partials": {},
+   "hints": [
+    "Each jumble is an anagram of a word from this round's theme plus one extra letter. The extra letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with X."
+   ],
+   "technique": "Anagrams with an extra letter",
+   "length": 5
+  },
+  {
+   "id": 4,
+   "title": "Bolting",
+   "flavor": "Short, long, short: no spaces. Match each run to a word from the list, then count along it.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": ".....--.-.-.-...-.-...-.-",
+       "len": 9,
+       "index": 3
+      },
+      {
+       "code": "...------.-",
+       "len": 5,
+       "index": 3
+      },
+      {
+       "code": ".--......-..---.--",
+       "len": 6,
+       "index": 6
+      },
+      {
+       "code": "-..-.-.....--.",
+       "len": 5,
+       "index": 5
+      },
+      {
+       "code": ".--.---.-...-...-.",
+       "len": 6,
+       "index": 2
+      },
+      {
+       "code": "...-.---.-.",
+       "len": 6,
+       "index": 1
+      },
+      {
+       "code": ".-..----..-...",
+       "len": 5,
+       "index": 3
+      }
+     ],
+     "bank": [
+      "BONSAI",
+      "BRAMBLE",
+      "LEAF",
+      "LOTUS",
+      "PHLOEM",
+      "POLLEN",
+      "STAMEN",
+      "STOMA",
+      "SUCCULENT",
+      "TULIP",
+      "VINE"
+     ]
+    }
+   ],
+   "hash": "c47a7f59f38b50cfa8dadc676d29e3bf58e3ecc37bb03412cd5914d88979c13f",
+   "partials": {},
+   "hints": [
+    "Each line is a word from this round's theme in Morse code with the gaps between letters lost. Work out which word fits the dots, dashes and letter count, then take the letter at the position shown.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Gapless Morse",
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Cross-Pollination",
+   "flavor": "Fill the gaps. What you fill them with is the point.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "BRAM_LE",
+      "BEGONI_",
+      "G_EENHOUSE",
+      "SPRIN_LER"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "9effa1223b42c6d2d4dca8122fd79b2f74a98a821d2b37311b847e509633b90e",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with B."
+   ],
+   "technique": "Missing letters",
+   "length": 4
+  },
+  {
+   "id": 6,
+   "title": "Hardening Off",
+   "flavor": "Somebody shook the sentence and all the letters fell to the bottom of their columns.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "CHKOTT",
+      "AAEHN",
+      "CFGIPT",
+      "OSTT",
+      "RSTU",
+      "EIIPS",
+      "AACMT",
+      "EGRS",
+      "EEV",
+      "AEST",
+      "EHNR",
+      "ACDIY",
+      "RSS",
+      "ELT"
+     ],
+     "mask": [
+      "....#....#...#",
+      "....#...#.....",
+      ".#...#.#....#.",
+      "...#....#...#.",
+      "...#......#..#",
+      "......########"
+     ]
+    }
+   ],
+   "hash": "0d00ee995191e2bcc217bda0ada96c48ca9b34d3b2efb0e37cc542ca9c3273e3",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Drop quote",
+   "length": 6
+  },
+  {
+   "id": 7,
+   "title": "Hothouse",
+   "flavor": "Some numbers here are far too big for the alphabet. They're not too big for the periodic table.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      16,
+      92,
+      7,
+      114,
+      8,
+      74,
+      68
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "a0f26d11478f654ac5a2f12cd3a0ec0fcfb3642b86a7bf095ca72c8747e63d84",
+   "partials": {},
+   "hints": [
+    "Each number is an atomic number. Write down each element's chemical symbol and read the symbols together as one word.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Element spelling",
+   "length": 9
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Glasshouse",
+  "flavor": "Everything in the glasshouse has a place, and every place is exactly the right size.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 4,
+      "shade": 0
+     },
+     {
+      "len": 8,
+      "shade": 4
+     },
+     {
+      "len": 11,
+      "shade": 5
+     },
+     {
+      "len": 7,
+      "shade": 5
+     },
+     {
+      "len": 6,
+      "shade": 5
+     },
+     {
+      "len": 9,
+      "shade": 5
+     },
+     {
+      "len": 5,
+      "shade": 4
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "9462d942b4424949a427e0f80aaf933307ac5b5349a6c1532769f9d19ae11849",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with B."
+  ]
+ },
+ "described": true
+}
