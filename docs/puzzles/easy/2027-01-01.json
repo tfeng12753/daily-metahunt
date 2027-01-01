@@ -1,0 +1,180 @@
+{
+ "date": "2027-01-01",
+ "difficulty": "easy",
+ "salt": "2027-01-01/easy",
+ "number": 97,
+ "round": "Capture The Flag",
+ "intro": "The honeypot caught something at 03:14, and by dawn the red team had it in the server room: not an attacker, but the message, split across every protocol the intruder could find. The room smelt of ozone and cold metal, and someone had left the duty ledger open beside the rack where the recovered fragments had been laid out and numbered in the margin. Every entry in that ledger was two numbers, inked evenly, and the intruder's last page had been filled in the same habit. The watch-keepers had long trusted that a pair like that was a complete address, not a partial clue. Tonight the final word will come from reading that page the way the ledger reads everything: as paired numbers with nowhere to hide.",
+ "echo": "Software with bad intentions, which is all its name means.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Null Byte",
+   "flavor": "The navigator keeps pointing two ways at once.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "W & SW",
+      "SW & S",
+      "W & SE",
+      "W & SW"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "ee49c723256341e232acf16581cb9e7a7c407436dab9844019151e536be3dd3c",
+   "partials": {},
+   "hints": [
+    "Flag semaphore, with each arm given as a compass direction as you face the signaller (N = straight up).",
+    "To check you're on track: the answer begins with H."
+   ],
+   "technique": "Semaphore (compass bearings)",
+   "length": 4
+  },
+  {
+   "id": 2,
+   "title": "Man In The Middle",
+   "flavor": "Every line is a word you'd expect in the server room, keyed without a single gap. Find the word, then take the letter the number points to.",
+   "blocks": [
+    {
+     "type": "morselines",
+     "items": [
+      {
+       "code": "--..--..--.--.--",
+       "len": 7,
+       "index": 5
+      },
+      {
+       "code": ".--..-.......-----.-.-..",
+       "len": 8,
+       "index": 6
+      },
+      {
+       "code": "-.-..-.-...-..",
+       "len": 6,
+       "index": 3
+      },
+      {
+       "code": "-...-.------.",
+       "len": 6,
+       "index": 4
+      }
+     ],
+     "bank": [
+      "DAEMON",
+      "GATEWAY",
+      "HANDSHAKE",
+      "KERNEL",
+      "PASSWORD",
+      "PATCH",
+      "SHELL",
+      "TOKEN"
+     ]
+    }
+   ],
+   "hash": "0d9bf60dba34df721947f931babb7c389b7e5142ca7e63a534b1e2cd6861c49a",
+   "partials": {},
+   "hints": [
+    "Each line is a word from this round's theme in Morse code with the gaps between letters lost. Work out which word fits the dots, dashes and letter count, then take the letter at the position shown.",
+    "To check you're on track: the answer begins with W."
+   ],
+   "technique": "Gapless Morse",
+   "length": 4
+  },
+  {
+   "id": 3,
+   "title": "Rubber Ducky",
+   "flavor": "Beeps, pauses and more beeps, from a payphone that should be disconnected.",
+   "blocks": [
+    {
+     "type": "audio",
+     "kind": "dtmf",
+     "groups": [
+      "7777",
+      "2",
+      "555",
+      "8"
+     ]
+    }
+   ],
+   "hash": "29b679dd7959a6454a70f4d8273ff5afc7edc5b7bd1e3c6649712a3fa55d0784",
+   "partials": {},
+   "hints": [
+    "Touch-tone (DTMF) key presses, played as sound. Identify each key; repeated presses pick the letter, multi-tap style.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "DTMF multi-tap (audio)",
+   "length": 4
+  },
+  {
+   "id": 4,
+   "title": "Heap Spray",
+   "flavor": "An inventory of the server room, tangled up. Whatever is left over when every item is accounted for is yours.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 8 words to do with the server room (lengths 4, 5, 5, 6, 6, 6, 6, 6), running in any direction."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "TEKCOSD",
+      "NEKOTNA",
+      "NAJORTE",
+      "OPATCHM",
+      "NTROPCO",
+      "KERNELN",
+      "EBUFFER"
+     ],
+     "plain": true,
+     "words": [
+      "BUFFER",
+      "DAEMON",
+      "KERNEL",
+      "PATCH",
+      "PORT",
+      "SOCKET",
+      "TOKEN",
+      "TROJAN"
+     ]
+    }
+   ],
+   "hash": "cb535aca3c4272e2f8a8edc2003a7505b3545d02a182fd73efbac7563a99d9ee",
+   "partials": {},
+   "hints": [
+    "Find every hidden word (any of 8 directions). The unused letters, read left-to-right, top-to-bottom, spell the answer.",
+    "The hidden words are: BUFFER, DAEMON, KERNEL, PATCH, PORT, SOCKET, TOKEN, TROJAN.",
+    "To check you're on track: the answer begins with N."
+   ],
+   "technique": "Word search leftovers",
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: Capture The Flag",
+  "flavor": "Tonight's seating chart. Every seat is one letter wide.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Row 2, seat 4",
+     "Row 1, seat 2",
+     "Row 3, seat 3",
+     "Row 2, seat 1",
+     "Row 1, seat 2",
+     "Row 2, seat 3",
+     "Row 4, seat 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 7,
+  "hash": "afdcb6f65549393206258e957e40f3f12e90e329b80b63cd461719d53916f208",
+  "hints": [
+   "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+   "To check you're on track: the final answer begins with M."
+  ]
+ },
+ "described": true
+}

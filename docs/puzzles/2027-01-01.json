@@ -1,0 +1,236 @@
+{
+ "date": "2027-01-01",
+ "difficulty": "hard",
+ "salt": "2027-01-01",
+ "number": 97,
+ "round": "Capture The Flag",
+ "intro": "The honeypot caught something at 03:14. It was not an attacker. It was a message, split across every protocol the intruder could find, and now the red team has it spread across the long bench in the server room, each fragment laid out where the light from the emergency strip can find it. Maya does not touch them all at once; she likes to file things as she finds them, into the old sorting rack she keeps beside the PSU graveyard, a rack of wooden hollows cut deliberately uneven, every recess shaped for one particular object and no other.",
+ "echo": "The intruder didn't just get in. They moved in, and hid the furniture.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rainbow Table",
+   "flavor": "One horseman, and a field full of noise. Whoever copied it out was standing in front of a mirror.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "SKSRQYVB",
+      "DQUIFVMY",
+      "XHPVPVJS",
+      "ZVUCVFFO",
+      "LSVRBGEA",
+      "RMXVKBEU",
+      "OINQCXZT",
+      "PFZFIUMQ"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from d5: Nf4 Nd3 Ne1 Nc2 Nd4 Nb3 Nc1 Na2."
+    }
+   ],
+   "hash": "a4daab647973361d10582259186c9cbe1ecb637c1148c6225db0555bcbcb64bc",
+   "partials": {
+    "841b606ceff63dc57e7fbf43d0ae926b23f40c7a8c275e6eccb79a21e6b5ccc1": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Those are chess moves. Which squares does the piece land on, and what's written there? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Man In The Middle",
+   "flavor": "Read the heading twice: once to learn what this is called, and once to open it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "EOPSRM",
+     "big": true
+    }
+   ],
+   "hash": "6ba90def2fb4cd27dde8309cad12d5a7e4a6b977f40d987834c30be9e4e7a682",
+   "partials": {},
+   "hints": [
+    "A cipher with a word for a key. Which famous one works like that, and what word on this page could open it?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Dead Drop",
+   "flavor": "Some of these are far too big to be letters.",
+   "blocks": [
+    {
+     "type": "numbers",
+     "items": [
+      91,
+      43,
+      1
+     ],
+     "tray": 2
+    }
+   ],
+   "hash": "d0e2326f81cf5aa2a89910218325244b9fd5102f685dc5b9d8bca6adadbbc00f",
+   "partials": {},
+   "hints": [
+    "Several of these numbers are bigger than 26, so they can't be letter positions. What else has a number that high?"
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Replay Attack",
+   "flavor": "Some visitors stayed briefly; others lingered.",
+   "blocks": [
+    {
+     "type": "glyphs",
+     "groups": [
+      "1000",
+      "010",
+      "001",
+      "1",
+      "0",
+      "0010",
+      "111",
+      "010",
+      "1010",
+      "0"
+     ],
+     "legend": [
+      "0",
+      "1"
+     ]
+    }
+   ],
+   "hash": "6c0d097ae4e9ee8c463f54d15767c802a844693df02298b3d22d62b70f692f0c",
+   "partials": {},
+   "hints": [
+    "Only two kinds of mark, in groups of one to four. Which old alphabet is built from exactly that?"
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Privilege Escalation",
+   "flavor": "Every flag on this line means something on its own. Together they mean one more thing. Something in here has been through the looking glass.",
+   "blocks": [
+    {
+     "type": "flags",
+     "items": [
+      "X",
+      "V",
+      "I",
+      "G",
+      "R",
+      "U",
+      "R",
+      "X",
+      "Z",
+      "G",
+      "V"
+     ]
+    }
+   ],
+   "hash": "7a193f8b6aa8196bb1a6ab6fafa8116c963ff0762eb313e3562ff3fab27fecf4",
+   "partials": {
+    "1d94159504c9dfba296d54195f9028e29a250555a053fe2be8d30dd95844a059": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Ships carry a flag for every letter of the alphabet. Do you know them? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Heap Spray",
+   "flavor": "A sentence in disguise, and not a very good disguise.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "PUO NOVVXKO QXV UYFFOC YC DJXYC VYKUP XJJ XJHCK XCF YP VYNDJB VXBV DXBJHXF",
+     "wide": true,
+     "solver": "substitution"
+    }
+   ],
+   "hash": "010704342c9c06d95f075f83aa1aba69c1cced750e51e5c340aaa66332d792cb",
+   "partials": {},
+   "hints": [
+    "Which short words are most common in English? Could any of them be hiding here?"
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Zero Day",
+   "flavor": "The spy always carried a novel. This page will have to do.",
+   "blocks": [
+    {
+     "type": "prose",
+     "text": "The honeypot caught something at 03:14. It was not an attacker. It was a message, split across every protocol the intruder could find.",
+     "paper": true
+    },
+    {
+     "type": "list",
+     "items": [
+      "11.6",
+      "4.4",
+      "2.5",
+      "22.4",
+      "19.5",
+      "15.6",
+      "15.6",
+      "18.1",
+      "21.4"
+     ],
+     "inline": true
+    }
+   ],
+   "hash": "aed91e9c3ca802f9cf98b51ff1d87b680c6752537743fa3c54dad44dcf09a92e",
+   "partials": {},
+   "hints": [
+    "The first number in each pair never goes past the number of words on the page. What does the second count?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: Capture The Flag",
+  "flavor": "Pigeonholes, each cut to fit one thing only.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 10,
+      "shade": 7
+     },
+     {
+      "len": 9,
+      "shade": 4
+     },
+     {
+      "len": 7,
+      "shade": 4
+     },
+     {
+      "len": 5,
+      "shade": 2
+     },
+     {
+      "len": 6,
+      "shade": 3
+     },
+     {
+      "len": 11,
+      "shade": 4
+     },
+     {
+      "len": 8,
+      "shade": 0
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "9d025db59f7660246790b675bb2b1b21e1622ae1a4e0ffba4a335b71c689b672",
+  "hints": [
+   "The grid's rows are all different lengths. So are your answers."
+  ]
+ },
+ "described": true
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-31",
+ "number": 96,
+ "difficulty": "easy",
+ "final": "BLOSSOM",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Photoperiod",
+   "answer": "FOXGLOVE",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "FOXGLOVE",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Germination",
+   "answer": "CHLOROPHYLL",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "CHLOROPHYLL",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Deadheading",
+   "answer": "XYLEM",
+   "mechanism": "Anagrams with an extra letter",
+   "transform": null,
+   "encoded": "XYLEM",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Bolting",
+   "answer": "COMPOST",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "COMPOST",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Cross-Pollination",
+   "answer": "BARK",
+   "mechanism": "Missing letters",
+   "transform": null,
+   "encoded": "BARK",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Hardening Off",
+   "answer": "CACTUS",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "CACTUS",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Hothouse",
+   "answer": "SUNFLOWER",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "SUNFLOWER",
+   "mutated": null
+  }
+ ]
+}

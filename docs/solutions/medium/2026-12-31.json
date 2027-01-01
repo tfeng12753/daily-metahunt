@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-31",
+ "number": 96,
+ "difficulty": "medium",
+ "final": "ORCHID",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Deadheading",
+   "answer": "VINE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "VINE",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Pollinator",
+   "answer": "LAVENDER",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "LAVENDER",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Photoperiod",
+   "answer": "THORN",
+   "mechanism": "Drop quote",
+   "transform": null,
+   "encoded": "THORN",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Hothouse",
+   "answer": "GREENHOUSE",
+   "mechanism": "Maritime signal flags",
+   "transform": null,
+   "encoded": "GREENHOUSE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Cross-Pollination",
+   "answer": "SUCCULENT",
+   "mechanism": "Rail fence (cluephrase)",
+   "transform": null,
+   "encoded": "SUCCULENT",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Grafting",
+   "answer": "CHLOROPHYLL",
+   "mechanism": "Atomic numbers",
+   "transform": null,
+   "encoded": "CHLOROPHYLL",
+   "mutated": null
+  }
+ ]
+}

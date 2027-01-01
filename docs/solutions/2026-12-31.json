@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-31",
+ "number": 96,
+ "difficulty": "hard",
+ "final": "NIGHTSHADE",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Hardening Off",
+   "answer": "PHLOEM",
+   "mechanism": "Knight's path",
+   "transform": "ROT13",
+   "encoded": "CUYBRZ",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Photoperiod",
+   "answer": "BEGONIA",
+   "mechanism": "Nonogram",
+   "transform": null,
+   "encoded": "BEGONIA",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Germination",
+   "answer": "GREENHOUSE",
+   "mechanism": "Scrambled sentence",
+   "transform": null,
+   "encoded": "GREENHOUSE",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Seed Bank",
+   "answer": "ROOT",
+   "mechanism": "Tap code (audio)",
+   "transform": null,
+   "encoded": "ROOT",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Hothouse",
+   "answer": "SEED",
+   "mechanism": "Symbol cryptogram",
+   "transform": null,
+   "encoded": "SEED",
+   "mutated": null
+  }
+ ]
+}

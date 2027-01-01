@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-31",
+ "latest": "2027-01-01",
  "puzzles": [
   {
    "date": "2026-09-27",
@@ -1146,6 +1146,18 @@
     "hard": 5,
     "medium": 6,
     "easy": 7
+   },
+   "medium": true,
+   "easy": true
+  },
+  {
+   "date": "2027-01-01",
+   "number": 97,
+   "round": "Capture The Flag",
+   "count": {
+    "hard": 7,
+    "medium": 8,
+    "easy": 4
    },
    "medium": true,
    "easy": true
