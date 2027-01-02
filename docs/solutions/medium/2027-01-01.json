@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-01",
+ "number": 97,
+ "difficulty": "medium",
+ "final": "HONEYPOT",
+ "metaType": "stowaway",
+ "explain": "Each feeder decodes to its answer plus one inserted letter. The inserted letters, in puzzle order, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Dead Drop",
+   "answer": "CIPHER",
+   "mechanism": "Number trivia",
+   "transform": null,
+   "encoded": "CIPHERH",
+   "mutated": "CIPHERH"
+  },
+  {
+   "id": 2,
+   "title": "Side Channel",
+   "answer": "VIRUS",
+   "mechanism": "Shredded sentence",
+   "transform": null,
+   "encoded": "VIROUS",
+   "mutated": "VIROUS"
+  },
+  {
+   "id": 3,
+   "title": "Zero Day",
+   "answer": "PACKET",
+   "mechanism": "Maritime signal flags",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "KZXPMVG",
+   "mutated": "PACKNET"
+  },
+  {
+   "id": 4,
+   "title": "Cold Boot",
+   "answer": "KEYLOGGER",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "KEYLOGGEER",
+   "mutated": "KEYLOGGEER"
+  },
+  {
+   "id": 5,
+   "title": "Replay Attack",
+   "answer": "DAEMON",
+   "mechanism": "Seating plan (logic)",
+   "transform": null,
+   "encoded": "DAEMYON",
+   "mutated": "DAEMYON"
+  },
+  {
+   "id": 6,
+   "title": "Heap Spray",
+   "answer": "ENCRYPTION",
+   "mechanism": "Letter sudoku",
+   "transform": null,
+   "encoded": "ENPCRYPTION",
+   "mutated": "ENPCRYPTION"
+  },
+  {
+   "id": 7,
+   "title": "Rainbow Table",
+   "answer": "ROUTER",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "ROUTEOR",
+   "mutated": "ROUTEOR"
+  },
+  {
+   "id": 8,
+   "title": "Privilege Escalation",
+   "answer": "BRUTEFORCE",
+   "mechanism": "Keyboard shift",
+   "transform": null,
+   "encoded": "BRUTTEFORCE",
+   "mutated": "BRUTTEFORCE"
+  }
+ ]
+}

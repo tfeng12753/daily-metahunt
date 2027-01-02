@@ -1,0 +1,363 @@
+{
+ "date": "2027-01-02",
+ "difficulty": "medium",
+ "salt": "2027-01-02/medium",
+ "number": 98,
+ "round": "The Oracle Is Closed",
+ "intro": "The Pythia has shut the inner chamber and left seven riddles, each sworn upon a different god: the Apple Of Discord, the Golden Fleece, Ambrosia, the Styx, Tartarus, Elysian Fields, the Laurel Wreath. Pilgrims copy them onto lead tablets before the tripod, but the temple steward keeps a quieter census. For every tablet he moves one bead along the counting rail, and when the last name is read the rail always shows one bead left over. The old women at the fountain say the bead has been waiting since the first answer was lost; the younger pilgrims have begun pocketing it.",
+ "echo": "The gods live nearly three thousand metres up, above the clouds of Thessaly.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Apple Of Discord",
+   "flavor": "Everything here has been weighed, not counted.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "18.998",
+      "6.94",
+      "1.008",
+      "30.974",
+      "39.95",
+      "44.956",
+      "39.098"
+     ],
+     "inline": true,
+     "variant": "masses"
+    }
+   ],
+   "hash": "7aef60e1f5d600b8ae5572d038361a6e888d5e3e675991647eb6a2b50d3db91c",
+   "partials": {
+    "eeebb78dcf05f3fcdb5db5ea105af9910b5c21bba6998e5407a51725a982c4a5": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Everything here has a number in a famous chemical line-up. What number does each one have?",
+    "Atomic numbers, then count through the alphabet (hydrogen = 1 = A)."
+   ],
+   "length": 6
+  },
+  {
+   "id": 2,
+   "title": "The Golden Fleece",
+   "flavor": "No duplicates anywhere. It was written down last letter first.",
+   "blocks": [
+    {
+     "type": "sudoku",
+     "size": 9,
+     "rows": [
+      "..E.S...Q",
+      "....PHR..",
+      "......ON.",
+      "..R..E.SN",
+      "...S.P..O",
+      ".L.....R.",
+      "H.SN.....",
+      ".O.......",
+      "...Q....P"
+     ],
+     "alphabet": "EHLNOPQRS",
+     "marks": [
+      [
+       7,
+       4
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       0,
+       7
+      ]
+     ]
+    }
+   ],
+   "hash": "be531f26c47df4495f0e1c3b10a1b39ad1399097ccaad530d5b9ffd537b5c9d7",
+   "partials": {
+    "4c27818f97728e955ef76271c2319f6326ca6cb98f1a130d045ab463ba642b29": "You've decoded it, but it's not finished. One more layer.",
+    "d74fec01399884478da23544d1768d7967019a2addc80a7d6af8095f1e8b1097": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "A familiar grid puzzle in unfamiliar clothes. Once it's done, are some squares more important than others? And if what you get still isn't a word, reread the flavour text.",
+    "Solve it like a sudoku, then read the numbered squares in order. Then one more layer: Read what you get backwards."
+   ],
+   "length": 10
+  },
+  {
+   "id": 3,
+   "title": "Ambrosia",
+   "flavor": "Everything that belongs is in there somewhere. Some things don't belong. Start from the end; that's where it started.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Hidden in the grid: 8 words to do with Delphi."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "SUEZANP",
+      "RSERAEE",
+      "EYORTRR",
+      "SEDAHIS",
+      "MIHYCSE",
+      "NECTARU",
+      "MEDUSAS"
+     ],
+     "plain": true,
+     "words": [
+      "ARES",
+      "HADES",
+      "MEDUSA",
+      "NECTAR",
+      "PERSEUS",
+      "SIREN",
+      "TROY",
+      "ZEUS"
+     ]
+    }
+   ],
+   "hash": "431f937dd75812768fe7d373b4dfef1d1aee51ce72da99ad5aa311c6a1a9e7da",
+   "partials": {
+    "8582f634652dc2c8aa3118be19c2d9930879bc7b998d5034642796191c1ade6b": "You've decoded it, but it's not finished. One more layer.",
+    "4385e07c7f6c59d34bbc7fdf72f1aa512d127b33fd0d3cfcde6fcb2fb083cf29": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "Find the theme words; the letters no word uses, read row by row, are the answer. Then one more layer: Read what you get backwards.",
+    "The hidden words are: ARES, HADES, MEDUSA, NECTAR, PERSEUS, SIREN, TROY, ZEUS."
+   ],
+   "length": 7
+  },
+  {
+   "id": 4,
+   "title": "The Styx",
+   "flavor": "Up and down, up and down, and not a single space left.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "IYUAR ATISN ECTEY UAELE DFUDH ASEWI HSEMT RFOCN EDHSE TNEHN OHVAR AYONT ENWRH CIDME E",
+     "wide": true,
+     "rails": 2
+    }
+   ],
+   "hash": "5584db59ade0644e6f1ecc131de2be0813b1ba6c068cdc80747997d6895f47ba",
+   "partials": {
+    "955cff14af4d13bdf9ab9ff0df9989c8967436e57647ce2d0ab48a278b4e0c5c": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "All the right letters are here, just out of order. Could they have been written along a path that goes up and down?",
+    "Rail fence: written in a zigzag over a few rows, then copied out row by row. Try two to five rows."
+   ],
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Tartarus",
+   "flavor": "Through the wall: bursts of knocks, always in pairs.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "•",
+       "•"
+      ],
+      [
+       "•••",
+       "•••••"
+      ],
+      [
+       "••",
+       "•••"
+      ],
+      [
+       "••••",
+       "••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•",
+       "••••"
+      ],
+      [
+       "••",
+       "••••"
+      ],
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "•••",
+       "•••••"
+      ]
+     ]
+    }
+   ],
+   "hash": "d5f46e4ce31841c8ea5dd019023d436792db890bc80babb4820f88780cb05b99",
+   "partials": {
+    "7e8346210027d91179c75de3db98955d53bc9349ee7b893dce29acbe579c7b29": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?",
+    "Tap code: the first count is the row, the second the column, in a 5×5 alphabet with no K."
+   ],
+   "length": 9
+  },
+  {
+   "id": 6,
+   "title": "Elysian Fields",
+   "flavor": "Everyone has a place. Everyone pays for it in their own name.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Aidan",
+      "Alexis",
+      "Albert",
+      "Darius",
+      "Gilbert",
+      "Stephanie"
+     ],
+     "clues": [
+      "Alexis sits immediately to the right of Darius.",
+      "Stephanie sits somewhere between Albert and Darius.",
+      "Gilbert sits somewhere between Darius and Stephanie.",
+      "Exactly 2 people sit between Alexis and Gilbert."
+     ],
+     "logic": [
+      [
+       "right_of",
+       "ALEXIS",
+       "DARIUS"
+      ],
+      [
+       "between",
+       "ALBERT",
+       "STEPHANIE",
+       "DARIUS"
+      ],
+      [
+       "between",
+       "DARIUS",
+       "GILBERT",
+       "STEPHANIE"
+      ],
+      [
+       "gap",
+       "ALEXIS",
+       "GILBERT",
+       2
+      ]
+     ]
+    }
+   ],
+   "hash": "2a54f5bab724bce2e1348c504e1167a12531645f62550b2f8036dbcce0c23623",
+   "partials": {
+    "2ea5d7481da49bea6958b9c2af069b183dd099a4a4a601f7eaaf5806673998a1": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Only one arrangement satisfies every clue; start from whoever has an end seat or a fixed neighbour. Once they're seated, why might the seat numbers matter?",
+    "Solve the seating, then take the k-th letter of the name in seat k, left to right."
+   ],
+   "length": 5
+  },
+  {
+   "id": 7,
+   "title": "Laurel Wreath",
+   "flavor": "A sentence that came loose from its lines.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "ADMNOW",
+      "AEEOSTV",
+      "ELORWY",
+      "LNT",
+      "ENQT",
+      "DHMOTU",
+      "EHIIOW",
+      "EENS",
+      "ENTW",
+      "AELRW",
+      "INOXYY",
+      "DORTT",
+      "DEOU",
+      "MNO"
+     ],
+     "mask": [
+      "....#....#...#",
+      "...#...#.....#",
+      "....#...#....#",
+      "........#...#.",
+      "...#.......#..",
+      "#..#...#....#.",
+      "..############"
+     ]
+    }
+   ],
+   "hash": "713a1a089d339df32ca64a9494103d96418161d021a2bbe3d844cd4508a38386",
+   "partials": {
+    "439900d5c86dedf7d4adad86e03b8670549fab7b713f0371ad13555166b6d65d": "Nearly. There's a stowaway aboard: one letter too many. Put it ashore, but remember who it was."
+   },
+   "hints": [
+    "Black squares are spaces. Which two- and three-letter words fit, using only the letters each column allows?",
+    "Each column's letters drop into that column of the grid; cross them off as you place them. The sentence tells you what to submit."
+   ],
+   "length": 7
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Oracle Is Closed",
+  "flavor": "Count heads at the gangway.",
+  "blocks": [],
+  "length": 7,
+  "hash": "08eac6dbc920bc0c487077746f46a98e1bcaf8c684d45c899f2ab049274e58f8",
+  "hints": [
+   "Did every answer come out the right size the first time? Each had one letter too many. Did you keep them?",
+   "Take the extra letter from each feeder, in puzzle order."
+  ]
+ },
+ "described": true
+}

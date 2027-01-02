@@ -1,0 +1,530 @@
+{
+ "date": "2027-01-02",
+ "difficulty": "hard",
+ "salt": "2027-01-02",
+ "number": 98,
+ "round": "The Oracle Is Closed",
+ "intro": "The Oracle at Delphi has stopped answering questions. Instead she has left a set of riddles, each one sworn upon a different god. The pilgrims strip their sandals at the threshold and press their palms to the cool threshold stone, each one hoping the silence will break for them. In the inner chamber, the incense has not been lit for three days, and the bronze tripods stand cold. The senior handmaid, who has served the Pythia for forty years, still comes each morning to sweep the ash from the hearth and to fold the white peplos exactly as she always has, though nobody asks her to. She does not look at the riddles. She does not need to. She has heard every kind of asking there is, and she knows the difference between a question and a door.",
+ "echo": "Every hero's story begins with someone who already knows how it ends.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Laurel Wreath",
+   "flavor": "Some squares have been given to you for free.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       1,
+       1,
+       5,
+       4,
+       1,
+       1,
+       3,
+       5,
+       4,
+       5,
+       1,
+       1,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       5,
+       4,
+       4,
+       5,
+       5,
+       4,
+       3,
+       1,
+       1,
+       1,
+       3
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       5,
+       1,
+       1,
+       1,
+       1,
+       1,
+       5,
+       4,
+       1,
+       3,
+       4
+      ]
+     ],
+     "cols": [
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       4
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       4
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       0,
+       52,
+       1
+      ],
+      [
+       4,
+       54,
+       1
+      ],
+      [
+       4,
+       36,
+       1
+      ],
+      [
+       1,
+       16,
+       1
+      ],
+      [
+       4,
+       25,
+       0
+      ],
+      [
+       1,
+       58,
+       0
+      ],
+      [
+       0,
+       36,
+       0
+      ]
+     ]
+    }
+   ],
+   "hash": "1e4a7fc9c1089924a8fd527e882f433ebacab887a62e2dea0dac2a04cbc2149b",
+   "partials": {},
+   "hints": [
+    "The numbers describe runs of filled squares. What picture could they be drawing?"
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Judgement Of Paris",
+   "flavor": "Lord Playfair's friend got the credit, but the square is built from whatever is written above it.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "TR ZN HQ RM AI FM HE UR AU DI IM KH HE IM ZN TE FX MK YL MK NV SD IO FD EI RM PZ IA HG HL EU FA SN AM HE IT AZ",
+     "wide": true
+    }
+   ],
+   "hash": "ae85d4bd59f8674ed4a5dab4e71104b1f04f6d0735683b8ca5029b6a038645d9",
+   "partials": {},
+   "hints": [
+    "An even number of letters, read in pairs, and no pair is ever a double. Which cipher works on pairs, and where's its key?"
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Apple Of Discord",
+   "flavor": "A paint chart for a room nobody will ever decorate. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "swatches",
+     "items": [
+      "#53454C",
+      "#554352",
+      "#454820"
+     ]
+    }
+   ],
+   "hash": "e99cc0cf19fbbae12db0108d45463da8a95b3679410aeafbb80d7e27ff6421d8",
+   "partials": {
+    "5871aa6699605ce01ddacf4fb1dd1e786393c736333a4e09b54b8fee872b7d1e": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Split each colour code into three pairs of hex digits. What else is a two-digit hex number? And if what you get still isn't a word, reread the flavour text."
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Ambrosia",
+   "flavor": "Everything that belongs is in there somewhere. Some things don't belong. Whatever you find, it was said on the way out, not the way in.",
+   "blocks": [
+    {
+     "type": "caption",
+     "text": "Somewhere in here: things to do with Delphi."
+    },
+    {
+     "type": "board",
+     "rows": [
+      "SUESREPA",
+      "SATRAPST",
+      "UHADESSL",
+      "YXNIHPSA",
+      "RATCENNS",
+      "OCHIMERA",
+      "NODIESOP",
+      "IICARUSD"
+     ],
+     "plain": true,
+     "words": [
+      "ATLAS",
+      "CHIMERA",
+      "HADES",
+      "ICARUS",
+      "NECTAR",
+      "PERSEUS",
+      "POSEIDON",
+      "SPARTA",
+      "SPHINX"
+     ]
+    }
+   ],
+   "hash": "3d75e82800d8ed79d8963ea5358b84cf2f2fd9ef6787b0204a8b60a637354e97",
+   "partials": {
+    "3ea742ea2d229b1a4b1d8a8c08edb0475b05c634b1498180512c2f8afc989658": "You've decoded it, but it's not finished. One more layer."
+   },
+   "hints": [
+    "Once every theme word is found, is anything left unclaimed? Read it in order. And if what you get still isn't a word, reread the flavour text.",
+    "The hidden words are: ATLAS, CHIMERA, HADES, ICARUS, NECTAR, PERSEUS, POSEIDON, SPARTA, SPHINX."
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Elysian Fields",
+   "flavor": "Bumps on a lift button, copied carefully.",
+   "blocks": [
+    {
+     "type": "braille",
+     "items": [
+      "011100",
+      "010100",
+      "111010",
+      "100010",
+      "101110"
+     ]
+    }
+   ],
+   "hash": "6b919c45d9a2b0689288d74d40c62a21c84cbefd5b9566c45cc3a6db818bf356",
+   "partials": {},
+   "hints": [
+    "Write each number in binary. Six yes-or-no choices: is there an alphabet built from exactly that?"
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Tartarus",
+   "flavor": "Knock, knock. Pause. Knock knock knock.",
+   "blocks": [
+    {
+     "type": "taps",
+     "groups": [
+      [
+       "••••",
+       "••••"
+      ],
+      [
+       "••",
+       "•••"
+      ],
+      [
+       "••••",
+       "•••••"
+      ],
+      [
+       "•••",
+       "•••"
+      ],
+      [
+       "•",
+       "••••"
+      ],
+      [
+       "•",
+       "•••••"
+      ],
+      [
+       "••••",
+       "••"
+      ],
+      [
+       "•",
+       "••"
+      ],
+      [
+       "•••",
+       "••••"
+      ],
+      [
+       "•••",
+       "•"
+      ],
+      [
+       "••••",
+       "••••"
+      ]
+     ]
+    }
+   ],
+   "hash": "47f7ce5ca8f96952d0e6ddc67a2c19e6ceeac5340e0ff163d212290616987737",
+   "partials": {},
+   "hints": [
+    "Always two numbers, never more than five. How would two prisoners spell through a wall with a 5×5 grid?"
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Oracle Is Closed",
+  "flavor": "Tonight's seating chart.",
+  "blocks": [
+   {
+    "type": "list",
+    "items": [
+     "Row 1, seat 3",
+     "Row 3, seat 3",
+     "Row 6, seat 9",
+     "Row 2, seat 1",
+     "Row 6, seat 2",
+     "Row 5, seat 4",
+     "Row 3, seat 4",
+     "Row 4, seat 5"
+    ],
+    "ordered": true
+   }
+  ],
+  "length": 8,
+  "hash": "d6023c3ab57d1f0f3244934c258dbbc74c6d7a79c7073eab69ffddc6b99203b7",
+  "hints": [
+   "Every entry has two numbers. What in this round is numbered, and what could the second number count?"
+  ]
+ },
+ "described": true
+}

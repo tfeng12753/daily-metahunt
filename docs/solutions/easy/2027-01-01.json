@@ -1,0 +1,46 @@
+{
+ "date": "2027-01-01",
+ "number": 97,
+ "difficulty": "easy",
+ "final": "MALWARE",
+ "metaType": "logbook",
+ "explain": "Each entry is (puzzle number, letter number): index into that puzzle's answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Null Byte",
+   "answer": "HASH",
+   "mechanism": "Semaphore (compass bearings)",
+   "transform": null,
+   "encoded": "HASH",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Man In The Middle",
+   "answer": "WORM",
+   "mechanism": "Gapless Morse",
+   "transform": null,
+   "encoded": "WORM",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Rubber Ducky",
+   "answer": "SALT",
+   "mechanism": "DTMF multi-tap (audio)",
+   "transform": null,
+   "encoded": "SALT",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Heap Spray",
+   "answer": "NONCE",
+   "mechanism": "Word search leftovers",
+   "transform": null,
+   "encoded": "NONCE",
+   "mutated": null
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2027-01-01",
+ "number": 97,
+ "difficulty": "hard",
+ "final": "ROOTKIT",
+ "metaType": "fitin",
+ "explain": "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Rainbow Table",
+   "answer": "TERMINAL",
+   "mechanism": "Knight's path",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "GVINRMZO",
+   "mutated": null
+  },
+  {
+   "id": 2,
+   "title": "Man In The Middle",
+   "answer": "SOCKET",
+   "mechanism": "Vigenère keyed by the title",
+   "transform": null,
+   "encoded": "SOCKET",
+   "mutated": null
+  },
+  {
+   "id": 3,
+   "title": "Dead Drop",
+   "answer": "PATCH",
+   "mechanism": "Element spelling",
+   "transform": null,
+   "encoded": "PATCH",
+   "mutated": null
+  },
+  {
+   "id": 4,
+   "title": "Replay Attack",
+   "answer": "BRUTEFORCE",
+   "mechanism": "Morse code",
+   "transform": null,
+   "encoded": "BRUTEFORCE",
+   "mutated": null
+  },
+  {
+   "id": 5,
+   "title": "Privilege Escalation",
+   "answer": "CERTIFICATE",
+   "mechanism": "Maritime signal flags",
+   "transform": "Atbash (A↔Z mirror)",
+   "encoded": "XVIGRURXZGV",
+   "mutated": null
+  },
+  {
+   "id": 6,
+   "title": "Heap Spray",
+   "answer": "PAYLOAD",
+   "mechanism": "Cryptogram (cluephrase)",
+   "transform": null,
+   "encoded": "PAYLOAD",
+   "mutated": null
+  },
+  {
+   "id": 7,
+   "title": "Zero Day",
+   "answer": "KEYLOGGER",
+   "mechanism": "Book cipher",
+   "transform": null,
+   "encoded": "KEYLOGGER",
+   "mutated": null
+  }
+ ]
+}

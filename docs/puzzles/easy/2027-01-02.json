@@ -1,0 +1,566 @@
+{
+ "date": "2027-01-02",
+ "difficulty": "easy",
+ "salt": "2027-01-02/easy",
+ "number": 98,
+ "round": "The Oracle Is Closed",
+ "intro": "The Oracle at Delphi has stopped answering questions, and in her place she has left seven riddles, each sworn upon a different god. The pilgrims gather at the temple steps at dawn, but the Pythia will not speak—not today, not ever again. Instead she has left a row of small stone pigeonholes cut into the wall beside the omphalos, each one just wide enough for a single offering, and each one already holding a folded papyrus scroll. The pilgrims move down the row slowly, reading each one aloud, and the Pythia watches them from behind a veil, saying nothing. The pilgrims notice that every scroll fits its hole exactly, and no hole holds more than one scroll, and no scroll fits any hole but its own.",
+ "echo": "The journey home took ten years, and every long journey since has borrowed its name.",
+ "puzzles": [
+  {
+   "id": 1,
+   "title": "Apple Of Discord",
+   "flavor": "Moths got into the inventory: one letter eaten out of every entry.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "_OSEIDON",
+      "HERCUL_S",
+      "CERBE_US",
+      "HADE_",
+      "C_NTAUR",
+      "A_HRODITE",
+      "AT_ENA",
+      "MIN_TAUR",
+      "_ECTAR",
+      "H_PHAESTUS"
+     ],
+     "ordered": true,
+     "mono": true
+    }
+   ],
+   "hash": "699fb3a09f57acd9d1f22691dd26679bbf8dd6651aac0e160bb475a6761a4957",
+   "partials": {},
+   "hints": [
+    "Each theme word is missing one letter. The missing letters, in order, spell the answer.",
+    "To check you're on track: the answer begins with P."
+   ],
+   "technique": "Missing letters",
+   "length": 10
+  },
+  {
+   "id": 2,
+   "title": "Elysian Fields",
+   "flavor": "Seat them correctly first. Then each guest owes you the letter of their name that matches their seat number.",
+   "blocks": [
+    {
+     "type": "seating",
+     "seats": 6,
+     "names": [
+      "Geoffrey",
+      "Penelope",
+      "Ophelia",
+      "Anthony",
+      "Ashley",
+      "Camilla"
+     ],
+     "clues": [
+      "Camilla and Penelope sit side by side.",
+      "Ophelia is not in seat 1.",
+      "Camilla sits somewhere between Ophelia and Penelope.",
+      "Ophelia sits somewhere to the left of Camilla.",
+      "Geoffrey is not in seat 4.",
+      "Ashley sits somewhere between Ophelia and Penelope.",
+      "Geoffrey sits somewhere between Camilla and Ophelia."
+     ],
+     "logic": [
+      [
+       "beside",
+       "CAMILLA",
+       "PENELOPE"
+      ],
+      [
+       "not_at",
+       "OPHELIA",
+       1
+      ],
+      [
+       "between",
+       "OPHELIA",
+       "CAMILLA",
+       "PENELOPE"
+      ],
+      [
+       "left_of",
+       "OPHELIA",
+       "CAMILLA"
+      ],
+      [
+       "not_at",
+       "GEOFFREY",
+       4
+      ],
+      [
+       "between",
+       "OPHELIA",
+       "ASHLEY",
+       "PENELOPE"
+      ],
+      [
+       "between",
+       "CAMILLA",
+       "GEOFFREY",
+       "OPHELIA"
+      ]
+     ]
+    }
+   ],
+   "hash": "c512b92b3345d94669cf274bd4cb230f0d68f29a8c87bd22f22786808d7491e2",
+   "partials": {},
+   "hints": [
+    "A logic puzzle: use the clues to find the one seating that works (seats are numbered 1 to n from the left). Then the guest in seat k gives the k-th letter of their name.",
+    "To check you're on track: the answer begins with A."
+   ],
+   "technique": "Seating plan (logic)",
+   "length": 6
+  },
+  {
+   "id": 3,
+   "title": "Know Thyself",
+   "flavor": "Two forward, one across. Remember where you land.",
+   "blocks": [
+    {
+     "type": "board",
+     "rows": [
+      "PKMEQBHU",
+      "YEWZHEVF",
+      "TVBTBNNL",
+      "WWTRWNUV",
+      "SDQFEKDF",
+      "BDUNBNBP",
+      "SWIREUWH",
+      "VUYGOMCB"
+     ]
+    },
+    {
+     "type": "prose",
+     "text": "The knight sets out from a6: Nb4 Nc2 Ne1 Nd3 Nc1 Na2 Nc3 Na4."
+    }
+   ],
+   "hash": "2af32a6e09f397c1ddf2e73eb1547b05a810993808a5235a05818321e86bab4b",
+   "partials": {},
+   "hints": [
+    "Start on the given square and follow the knight moves; read the letter on each square it lands on.",
+    "To check you're on track: the answer begins with D."
+   ],
+   "technique": "Knight's path",
+   "length": 8
+  },
+  {
+   "id": 4,
+   "title": "Laurel Wreath",
+   "flavor": "A mosaic at Delphi was taken apart tile by tile, and all that was kept was the count of each run.",
+   "blocks": [
+    {
+     "type": "nonogram",
+     "rows": [
+      [
+       4,
+       1,
+       1,
+       4,
+       1,
+       3,
+       4,
+       4
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       3
+      ],
+      [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       4,
+       1,
+       4,
+       5,
+       3,
+       1,
+       4
+      ]
+     ],
+     "cols": [
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       3
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       3
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       3
+      ],
+      [],
+      [
+       5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1
+      ],
+      [],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "givens": [
+      [
+       1,
+       12,
+       1
+      ],
+      [
+       0,
+       40,
+       1
+      ],
+      [
+       1,
+       28,
+       1
+      ],
+      [
+       4,
+       6,
+       0
+      ],
+      [
+       4,
+       40,
+       0
+      ],
+      [
+       1,
+       34,
+       1
+      ],
+      [
+       0,
+       28,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       6,
+       1
+      ],
+      [
+       3,
+       8,
+       1
+      ],
+      [
+       4,
+       9,
+       0
+      ],
+      [
+       0,
+       10,
+       1
+      ]
+     ]
+    }
+   ],
+   "hash": "51291aac82363c7f02afa945f9e42635436feaf0e45510bb2580831cdf1262a7",
+   "partials": {},
+   "hints": [
+    "A nonogram (paint-by-numbers). The filled picture is the answer written in 5×5 block letters.",
+    "To check you're on track: the answer begins with C."
+   ],
+   "technique": "Nonogram",
+   "length": 7
+  },
+  {
+   "id": 5,
+   "title": "Wine-Dark Sea",
+   "flavor": "Someone wrote this out in a zigzag across four lines of the ledger, then copied each line out in turn.",
+   "blocks": [
+    {
+     "type": "mono",
+     "text": "NEENT AEIOD EOYXT DOEET FRHPE STNRT DRTBD PCAYT GHSST RZJSE OHNBL OENOI OIUWU O",
+     "wide": true,
+     "rails": 4
+    }
+   ],
+   "hash": "3dd294204a07eab2e5763ea6986869a5dbe37f6ab3ee090359aba19f7c2d0568",
+   "partials": {},
+   "hints": [
+    "Rail-fence transposition of a sentence with the spaces removed. Try 2 to 5 rails; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Rail fence (cluephrase)",
+   "length": 11
+  },
+  {
+   "id": 6,
+   "title": "Pandora's Jar",
+   "flavor": "Somebody shook the sentence and all the letters fell to the bottom of their columns.",
+   "blocks": [
+    {
+     "type": "dropquote",
+     "cols": [
+      "IRTY",
+      "OSTTT",
+      "HRTU",
+      "EHIOR",
+      "LOSY",
+      "ALW",
+      "BNP",
+      "STUUY",
+      "HOTWZ",
+      "EEUZ",
+      "DLR",
+      "EGOO",
+      "FOT",
+      "HINOT",
+      "EORS"
+     ],
+     "mask": [
+      "....#......#...",
+      "#....#......#..",
+      "#....#...#..#..",
+      ".#....#...#....",
+      "..#...#...#...#",
+      "..#############"
+     ]
+    }
+   ],
+   "hash": "65a2f807145d9070976fa5d874bc98e5b43eff983aa899f8120fa7dadcc4ce66",
+   "partials": {},
+   "hints": [
+    "A drop quote: each column's letters (shown alphabetised above it) drop into that column of the grid below. Black squares are spaces; words can wrap between rows. The sentence tells you the answer.",
+    "To check you're on track: the answer begins with T."
+   ],
+   "technique": "Drop quote",
+   "length": 4
+  },
+  {
+   "id": 7,
+   "title": "Nothing In Excess",
+   "flavor": "All the right letters, all in the right words, none in the right places.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "DOBYNO",
+      "PDETEXEC",
+      "EYAONN",
+      "OT",
+      "EGT",
+      "ITHS",
+      "AFR",
+      "OS",
+      "ETH",
+      "IZERP",
+      "SI",
+      "UJTS",
+      "NEO",
+      "DOWR",
+      "EINSR"
+     ],
+     "inline": true,
+     "tray": "word"
+    }
+   ],
+   "hash": "470a17849ff69a1991641179ef97a7be9c0843fabd12c24da0af7447efc64386",
+   "partials": {},
+   "hints": [
+    "Each word of a sentence has had its letters shuffled. Unscramble them; the sentence tells you the answer.",
+    "To check you're on track: the answer begins with S."
+   ],
+   "technique": "Scrambled sentence",
+   "length": 5
+  }
+ ],
+ "meta": {
+  "title": "Meta: The Oracle Is Closed",
+  "flavor": "Pigeonholes, each cut to fit one thing, and some of them marked.",
+  "blocks": [
+   {
+    "type": "fitgrid",
+    "rows": [
+     {
+      "len": 6,
+      "shade": 5
+     },
+     {
+      "len": 8,
+      "shade": 0
+     },
+     {
+      "len": 7,
+      "shade": 1
+     },
+     {
+      "len": 10,
+      "shade": 3
+     },
+     {
+      "len": 5,
+      "shade": 0
+     },
+     {
+      "len": 11,
+      "shade": 5
+     },
+     {
+      "len": 4,
+      "shade": 3
+     }
+    ]
+   }
+  ],
+  "length": 7,
+  "hash": "77bbb229ac57a5291ba2f9f5c7594d40633db0f3862f54973d1d8bd20ec0ad68",
+  "hints": [
+   "Each answer fits exactly one row of the grid by length; the shaded squares, top to bottom, spell the final answer.",
+   "To check you're on track: the final answer begins with O."
+  ]
+ },
+ "described": true
+}
